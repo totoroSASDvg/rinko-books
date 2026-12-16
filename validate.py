@@ -19,3 +19,15 @@ for k,(price,note,date) in s['values'].items():
 for _,_,url in s['chart']+s['week']:assert url.startswith(('https://www.kingstone.com.tw/','https://www.sanmin.com.tw/'))
 assert not re.search(r'localhost|chatgpt\.site|/api/shelf|大夜班|雲林|代購網站',read('index.html')+read('app.js'))
 print('Validated',len(s['values']),'offers')
+
+radar=json.loads(read('radar.json'))
+source_ids={s['id'] for s in radar['sources']}
+assert len(source_ids)==len(radar['sources'])
+assert len({b['id'] for b in radar['books']})==len(radar['books'])
+for source in radar['sources']:
+ assert source['url'].startswith('https://')
+for b in radar['books']:
+ assert b['mentions'] and all(m['source'] in source_ids and m['url'].startswith('https://') for m in b['mentions'])
+ if b.get('chinese'):assert b.get('bookId') or b.get('chineseUrl','').startswith('https://')
+for n in radar.get('news',[]):assert n['source'] in source_ids and n['url'].startswith('https://')
+print('Radar validated',len(source_ids),'sources',len(radar['books']),'books')

@@ -29,6 +29,9 @@ jobs:
           else
             python3 global_refresh.py
           fi
+      - name: Update global reading radar
+        if: github.event_name != 'push'
+        run: python3 radar_refresh.py
       - name: Validate catalog
         run: python3 validate.py
       - name: Save price history
@@ -36,7 +39,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/state.json docs/global.json
+          git add docs/state.json docs/global.json docs/radar.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh prices and reading lists'
             git push

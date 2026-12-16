@@ -56,6 +56,7 @@ sets.push(books.map((b,i)=>i+1),[])
 lead.push('共 '+books.length+' 部作品，包含原榜和已核對中文版本的全球選書。','按勾選時間排列。取消勾選會從清單移除。匯入時合併清單，保留原有選擇。')
 sets.push([...globalData.books.map(b=>b.id),...books.slice(0,120).map((b,i)=>i+1)]);
 lead.push('跨地區、語言與領域的中文選書庫。新增書目以微信讀書官方資料核對，含簡體版。地區指作者或作品的文化關聯，跨國作家可能不只一地；原文語言為策選資料。這是持續擴充的選書，不代表全球全部出版品或全球銷量排名。')
+sets.push([]);lead.push('全球代表性來源與推薦書，先核對中文版本再選讀。');
 const labels=['紙本','電子書']
 const region=$('#region'),language=$('#language'),sort=$('#sort');
 for(const v of new Set(globalData.books.map(b=>b.region)))region.add(new Option(v,v));
@@ -123,6 +124,15 @@ function filter(){
  if(mode===7&&!picks.size)$('#info').textContent='先到書單勾選「想讀」，這裡就會顯示。'
 }
 function display(keep=false){
+ document.body.classList.toggle('radar-mode',mode===9)
+ $('#radar').hidden=mode!==9
+ if(mode===9){
+  $('section').hidden=true;$('#backup').hidden=true;$('#more').hidden=true
+  $('#lead').textContent=lead[9];$('#info').textContent='海外書店、書評、獎項與中文版本'
+  shelves.forEach((b,i)=>{b.classList.toggle('on',i===9);b.setAttribute('aria-pressed',i===9)})
+  active=[];list.replaceChildren();status();return
+ }
+
  $('section').hidden=mode!==0;$('#backup').hidden=mode!==7;$('#lead').textContent=lead[mode]
  for(const [arr,idx] of [[tabs,stage],[shelves,mode]])arr.forEach((b,i)=>{b.classList.toggle('on',i===idx);b.setAttribute('aria-pressed',i===idx)})
  if(!keep){q.value=cat.value=shop.value=fmt.value=region.value=language.value=sort.value='';priced.checked=false}
@@ -193,6 +203,10 @@ async function reload(){
  try{const r=await fetch('state.json',{cache:'no-store'});if(!r.ok)throw Error();report(await r.json())}
  catch{$('#updated').textContent='無法取得最新價格，請稍後重試'}
 }
+window.addEventListener('shelf:book',e=>{
+ const id=Number(e.detail?.id);if(!books[id-1])return
+ mode=6;stage=0;display();q.value=title(books[id-1]);filter();$('nav').scrollIntoView()
+})
 $('#reload').onclick=reload
 await reload()
 setInterval(()=>{if(!document.hidden&&mode!==7)reload()},1800000)
