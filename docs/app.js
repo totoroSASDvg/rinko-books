@@ -119,7 +119,9 @@ function filter(){
  if(sort.value==='new')matches.sort((a,b)=>+b.dataset.id-+a.dataset.id)
  list.replaceChildren(...matches.slice(0,shown))
  for(const b of matches.slice(0,shown)){b.hidden=false;market(+b.dataset.id)}
- $('#more').hidden=matches.length<=shown;$('#more').textContent='再顯示 '+Math.min(60,matches.length-shown)+' 本'
+ const remaining=Math.max(0,matches.length-shown),more=$('#more')
+ more.hidden=remaining===0;more.disabled=remaining===0
+ more.textContent=remaining?'再顯示 '+Math.min(60,remaining)+' 本':'已顯示全部'
  $('#info').textContent=matches.length+' / '+active.length+' 本符合條件'+(matches.length>shown?' · 已顯示 '+shown+' 本':'')+(matches.length?'':' · 請調整條件，未核實不代表無販售。')
  if(mode===7&&!picks.size)$('#info').textContent='先到書單勾選「想讀」，這裡就會顯示。'
 }
@@ -162,7 +164,7 @@ $('#file').onchange=async e=>{
 }
 shelves.forEach((b,i)=>b.onclick=()=>{mode=i;stage=0;display();$('nav').scrollIntoView()})
 tabs.forEach((b,i)=>b.onclick=()=>{stage=i;display();$('nav').scrollIntoView()})
-$('#more').onclick=()=>{shown+=60;filter()};q.oninput=cat.onchange=shop.onchange=fmt.onchange=priced.onchange=region.onchange=language.onchange=sort.onchange=()=>{shown=60;filter()};display()
+$('#more').onclick=()=>{if($('#more').hidden||$('#more').disabled)return;shown+=60;filter()};q.oninput=cat.onchange=shop.onchange=fmt.onchange=priced.onchange=region.onchange=language.onchange=sort.onchange=()=>{shown=60;filter()};display()
 
 function report(s){
  latest=s.date
