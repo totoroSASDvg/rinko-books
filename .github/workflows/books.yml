@@ -1,0 +1,51 @@
+name: Rinko Books
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 23 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: rinko-pages
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh book prices
+        if: github.event_name != 'push'
+        run: python3 refresh.py
+      - name: Validate catalog
+        run: python3 validate.py
+      - name: Save price history
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh prices and reading lists'
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+  publish:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
