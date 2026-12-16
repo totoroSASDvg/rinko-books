@@ -21,6 +21,14 @@ jobs:
       - name: Refresh book prices
         if: github.event_name != 'push'
         run: python3 refresh.py
+      - name: Expand verified Chinese catalog
+        if: github.event_name != 'push'
+        run: |
+          if python3 -c 'import datetime,json; d=json.load(open("docs/global.json")).get("lastAttempt"); assert d and (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date()-datetime.date.fromisoformat(d)).days < 7'; then
+            echo "Catalog checked within seven days"
+          else
+            python3 global_refresh.py
+          fi
       - name: Validate catalog
         run: python3 validate.py
       - name: Save price history
@@ -28,7 +36,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/state.json
+          git add docs/state.json docs/global.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh prices and reading lists'
             git push

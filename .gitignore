@@ -1,0 +1,4 @@
+__pycache__/
+.global-cache/
+*.before-global
+base-works.json
