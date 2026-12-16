@@ -55,8 +55,8 @@ stores.forEach((p,i)=>shop.add(new Option(p,i)))
 sets.push(books.map((b,i)=>i+1),[])
 // Keep the original cross-topic recommendations first, then include the full catalog.
 sets[3]=[...new Set([...sets[3],...books.map((b,i)=>({b,id:i+1})).filter(({b})=>!['投資','交易','理財'].includes(b.dataset.c)).map(({id})=>id)])]
-lead[3]='現有書庫中，投資、交易、理財以外的 '+sets[3].length+' 本。涵蓋科技、工作、學習、旅行、健康、歷史與文學；原本精選 10 本排在前面，可再用類型篩選。'
-shelves[3].textContent='跨領域 ('+sets[3].length+')'
+lead[3]='投資、交易、理財以外的閱讀選擇，共 '+sets[3].length+' 本。包含文學、歷史、科技、工作、學習、旅行與健康等類型；原本精選 10 本排在前面。請用「全部類型」挑選想看的主題，這些書並非每本都結合多個領域。'
+shelves[3].textContent='其他值得讀 ('+sets[3].length+')'
 lead.push('共 '+books.length+' 部作品，包含原榜和已核對中文版本的全球選書。','按勾選時間排列。取消勾選會從清單移除。匯入時合併清單，保留原有選擇。')
 sets.push([...globalData.books.map(b=>b.id),...books.slice(0,120).map((b,i)=>i+1)]);
 lead.push('跨地區、語言與領域的中文選書庫。新增書目以微信讀書官方資料核對，含簡體版。地區指作者或作品的文化關聯，跨國作家可能不只一地；原文語言為策選資料。這是持續擴充的選書，不代表全球全部出版品或全球銷量排名。')
