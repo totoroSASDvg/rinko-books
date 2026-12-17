@@ -44,7 +44,7 @@ for(const b of globalData.books){
 
 const books=Array.from(document.querySelectorAll('article')),tabs=Array.from(document.querySelectorAll('section button')),shelves=Array.from(document.querySelectorAll('#shelves button')),q=document.querySelector('input'),cat=document.querySelector('select'),list=document.querySelector('#list');
 const sets=[Array.from({length:100},(_,i)=>i+1),[2,102,101,15,25,106,18,4,21,33],[1,103,5,3,110,11,19,38,31,48],[12,6,16,13,105,24,104,26,7,10],[107,14,28,108,49,58,32,67,109,44],Array.from({length:10},(_,i)=>111+i)]
-const originals=['Shoe Dog','Chip War','Project Hail Mary','Good Strategy/Bad Strategy','The Art of Travel','容疑者Xの献身','Deep Work','Why Fish Don’t Exist','ノルウェイの森','Factfulness'];
+const originalNames=new Map([[107,'Shoe Dog'],[14,'Chip War'],[28,'Project Hail Mary'],[108,'Good Strategy/Bad Strategy'],[49,'The Art of Travel'],[58,'容疑者Xの献身'],[32,'Deep Work'],[67,'Why Fish Don’t Exist'],[109,'ノルウェイの森'],[44,'Factfulness']]);
 const lead=['按名次縮小範圍，再用類型或關鍵字篩選。','從交易紀律讀到半導體研究。先拿最近一筆交易練習，分開記錄決策品質和損益。','先估算退休支出，再比較三桶金與長期配置。第 1、2 本適合搭配閱讀。','給日常生活、IT 工作與旅行的書單。忙碌時先讀《清單革命》，休假可帶《單車失竊記》。','精選海外作者的作品，附原文書名方便找原版。書名連到繁體中文版。','2026/12/16 已核對微信讀書官方書頁。保留平台簡體書名，也可用繁體短書名搜尋。閱讀權限、費用與地區限制以登入後為準。']
 const levels=[100,50,30,10];let mode=3,stage=0,active=[],latest="",topic='';
 const offers=await (await fetch("catalog.json")).json();
@@ -94,6 +94,23 @@ for(const [id,category] of [[28,'科幻'],[67,'科普'],[88,'經濟'],[90,'歷�
  const b=books[id-1];b.dataset.c=category;
  const tag=b.querySelector('.tag');tag.textContent=tag.textContent.replace(/^[^·]+/,category+' ')
 }
+// Derive category shelves from the whole loaded catalog, preserving the original
+// highlighted order. These lists must not be capped at the ten initial examples.
+const mergeIds=(first,more)=>[...new Set([...first,...more])];
+const idsWhere=predicate=>books.flatMap((b,i)=>predicate(b,i+1)?[i+1]:[]);
+sets[1]=mergeIds(sets[1],idsWhere(b=>['投資','交易','經濟'].includes(b.dataset.c)));
+sets[2]=mergeIds(sets[2],idsWhere(b=>b.dataset.c==='理財'));
+// Initial 120 records predate language metadata. Their Chinese-original works
+// are explicitly excluded; subsequent records use their verified original language.
+const chineseOriginalIds=new Set([3,4,9,10,15,22,24,35,45,51,56,60,68,71,74,79,81,86,92,99,103,104,110,111,113,114,115,116,117,119,120]);
+sets[4]=mergeIds(sets[4],idsWhere((b,id)=>id<=120?!chineseOriginalIds.has(id):Boolean(globalById.get(id)?.originalLanguage)&&globalById.get(id).originalLanguage!=='中文'));
+sets[5]=idsWhere((b,id)=>(offers[id]||[]).some(o=>o[0]===8));
+for(const [idx,name] of [[1,'投資'],[2,'理財'],[4,'國外好書'],[5,'微信讀書']])shelves[idx].textContent=name+' ('+sets[idx].length+')';
+lead[1]='依目前書庫自動收錄投資、交易與經濟類作品，保留原有精選順序。新書符合分類便會加入；可再按類型、書名與通路篩選。';
+lead[2]='依目前書庫自動收錄理財類作品，保留原有精選順序。新書符合分類便會加入；閱讀時比較各書的支出、儲蓄與退休假設。';
+lead[4]='依目前書庫自動收錄海外作品與原文非中文的作品，顯示已核對的中文版本。新書符合條件便會加入；已知的原文書名一併保留。';
+lead[5]='依已核對的微信讀書書目自動收錄，保留平台簡體書名，也可用繁體搜尋。新核實書目會加入；全文權限、費用及地區限制以登入平台後為準。';
+for(const b of celebrityData.books)if(!originalNames.has(b.bookId)&&/[A-Za-z]/.test(b.original)&&!/[\u4e00-\u9fff]/.test(b.original))originalNames.set(b.bookId,b.original);
 const assignedCategories=new Set(topicGroups.flatMap(([,categories])=>categories));
 const extraCategories=[...new Set(books.map(b=>b.dataset.c))].filter(c=>!assignedCategories.has(c));
 if(extraCategories.length)topicGroups.push(['其他主題',extraCategories]);
@@ -163,7 +180,7 @@ books.forEach((b,j)=>{
  const box=label.firstChild;box.setAttribute('aria-label','想讀 '+title(b));box.checked=picks.has(i)
  box.onchange=()=>{if(box.checked)picks.add(i);else picks.delete(i);persist();if(mode===7)display(true)}
  left.append(label)
- b.dataset.words=normalize(b.textContent+' '+(b.dataset.alias||'')+' '+(wx?.[5]||'')+' '+(globalById.get(i)?.query||''))
+ b.dataset.words=normalize(b.textContent+' '+(b.dataset.alias||'')+' '+(originalNames.get(i)||'')+' '+(wx?.[5]||'')+' '+(globalById.get(i)?.query||''))
  if(wx&&j<110){const p=document.createElement('p');p.className='quiet';p.textContent='微信讀書 · '+wx[5]+'（'+wx[4]+'）';body.append(p)}
  let p=document.createElement('p');p.className='low hint';body.append(p)
  const det=document.createElement('details');det.className='market';det.innerHTML=cells(i);body.append(det)
@@ -226,7 +243,7 @@ function display(keep=false){
  shown=60;active=sets[mode].slice(0,mode?books.length:levels[stage]).map(id=>books[id-1])
  list.replaceChildren(...active)
  active.forEach((b,i)=>{b.querySelector('em').textContent=String(i+1).padStart(2,'0');b.querySelector('.orig')?.remove();b.querySelector('.wish input').checked=picks.has(+b.dataset.id)
- if(mode===4){const el=document.createElement('span');el.className='orig';el.textContent=originals[i];b.querySelector('aside').before(el)}})
+ if(mode===4&&originalNames.has(+b.dataset.id)){const el=document.createElement('span');el.className='orig';el.textContent=originalNames.get(+b.dataset.id);b.querySelector('aside').before(el)}})
  const old=cat.value;cat.length=1;for(const c of new Set(active.map(b=>b.dataset.c)))cat.add(new Option(c,c))
  if(keep&&[...cat.options].some(o=>o.value===old))cat.value=old
  status();filter()
