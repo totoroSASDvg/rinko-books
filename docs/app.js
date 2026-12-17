@@ -46,7 +46,7 @@ const books=Array.from(document.querySelectorAll('article')),tabs=Array.from(doc
 const sets=[Array.from({length:100},(_,i)=>i+1),[2,102,101,15,25,106,18,4,21,33],[1,103,5,3,110,11,19,38,31,48],[12,6,16,13,105,24,104,26,7,10],[107,14,28,108,49,58,32,67,109,44],Array.from({length:10},(_,i)=>111+i)]
 const originalNames=new Map([[107,'Shoe Dog'],[14,'Chip War'],[28,'Project Hail Mary'],[108,'Good Strategy/Bad Strategy'],[49,'The Art of Travel'],[58,'容疑者Xの献身'],[32,'Deep Work'],[67,'Why Fish Don’t Exist'],[109,'ノルウェイの森'],[44,'Factfulness']]);
 const lead=['按名次縮小範圍，再用類型或關鍵字篩選。','從交易紀律讀到半導體研究。先拿最近一筆交易練習，分開記錄決策品質和損益。','先估算退休支出，再比較三桶金與長期配置。第 1、2 本適合搭配閱讀。','給日常生活、IT 工作與旅行的書單。忙碌時先讀《清單革命》，休假可帶《單車失竊記》。','精選海外作者的作品，附原文書名方便找原版。書名連到繁體中文版。','2026/12/16 已核對微信讀書官方書頁。保留平台簡體書名，也可用繁體短書名搜尋。閱讀權限、費用與地區限制以登入後為準。']
-const levels=[100,50,30,10];let mode=3,stage=0,active=[],latest="",topic='';
+const levels=[100,50,30,10];let mode=6,stage=0,active=[],latest="",topic='';
 const offers=await (await fetch("catalog.json")).json();
 for(const b of globalData.books)offers[b.id]=[[8,1,b.url,0,'平台收錄',b.title,b.checked]];
 const $=s=>document.querySelector(s), stores=['博客來','誠品','金石堂','三民','TAAZE','讀墨','Kobo','HyRead','微信讀書','京東讀書','BOOK☆WALKER','Pubu','Google Play 圖書','momoBOOK','Hami書城','Kindle','Apple Books'], shop=$('#shop'),fmt=$('#fmt'),priced=$('#priced'),key='rinko.wish.2026.v1';
@@ -59,8 +59,8 @@ stores.forEach((p,i)=>shop.add(new Option(p,i)))
 sets.push(books.map((b,i)=>i+1),[])
 // Explicit editorial picks: catalog expansion must never append to this shelf.
 sets[3]=[12,6,16,13,105,24,104,26,7,10,14,17,20,22,23,27,28,30,32,34,35,37,44,49,52,58,67,72,83,108]
-lead[3]='精選 30 本生活、工作與休閒閱讀，每本附具體閱讀理由。投資與理財另有專區；新收錄書目不會自動加入精選。想找其他作品，可直接點下方主題，或開啟全部書庫。'
-shelves[3].textContent='精選推薦 ('+sets[3].length+')'
+lead[3]='目前有 '+sets[3].length+' 本編輯選書，每本附具體閱讀理由；這是選書結果，不是收錄上限。找其他作品可用主題或全部書庫；新書入庫不等同編輯推薦。'
+shelves[3].textContent='編輯精選 ('+sets[3].length+')'
 lead.push('共 '+books.length+' 部作品，包含原榜和已核對中文版本的全球選書。','按勾選時間排列。取消勾選會從清單移除。匯入時合併清單，保留原有選擇。')
 sets.push([...globalData.books.map(b=>b.id),...books.slice(0,120).map((b,i)=>i+1)]);
 lead.push('跨地區、語言與領域的中文選書庫。新增書目以微信讀書官方資料核對，含簡體版。地區指作者或作品的文化關聯，跨國作家可能不只一地；原文語言為策選資料。這是持續擴充的選書，不代表全球全部出版品或全球銷量排名。')
@@ -265,7 +265,14 @@ $('#file').onchange=async e=>{
 }
 shelves.forEach((b,i)=>b.onclick=()=>{mode=i;stage=0;display();$('nav').scrollIntoView()})
 tabs.forEach((b,i)=>b.onclick=()=>{stage=i;display();$('nav').scrollIntoView()})
-$('#more').onclick=()=>{if($('#more').hidden||$('#more').disabled)return;shown+=60;filter()};q.oninput=cat.onchange=shop.onchange=fmt.onchange=priced.onchange=region.onchange=language.onchange=sort.onchange=()=>{shown=60;filter()};display()
+const showMore=()=>{if($('#more').hidden||$('#more').disabled)return;shown+=60;filter()};
+$('#more').onclick=showMore;
+q.closest('form')?.addEventListener('submit',e=>{e.preventDefault();shown=60;filter()});
+if('IntersectionObserver' in window){
+ const moreObserver=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting))showMore()},{rootMargin:'500px 0px'});
+ moreObserver.observe($('#more'));
+}
+q.oninput=cat.onchange=shop.onchange=fmt.onchange=priced.onchange=region.onchange=language.onchange=sort.onchange=()=>{shown=60;filter()};display()
 
 function report(s){
  latest=s.date
