@@ -16,6 +16,8 @@ try{const r=await fetch('global.json');if(r.ok)globalData=await r.json()}catch{}
 let celebrityData={people:[],books:[]},celebrityLoadFailed=false;
 try{const r=await fetch('celebrities.json');if(!r.ok)throw Error();celebrityData=await r.json()}catch{celebrityLoadFailed=true}
 let celebrityHistory={books:[],sources:[]};try{const r=await fetch('celebrity-history.json');if(r.ok)celebrityHistory=await r.json()}catch{}
+let recommendationData={books:[],sources:[]},recommendationLoadFailed=false;
+try{const r=await fetch('radar.json');if(!r.ok)throw Error();recommendationData=await r.json()}catch{recommendationLoadFailed=true}
 const guidance={
  '投資':'適合檢查選股依據、估值與企業品質。閱讀時把書中市場和台股制度分開比較。',
  '交易':'適合搭配交易紀錄表。先驗證方法的前提、交易成本和回撤。',
@@ -42,6 +44,7 @@ for(const b of globalData.books){
  document.querySelector('#list').append(item)
 }
 
+if(!document.querySelector('#shelves .foreignworkstab')){const button=document.createElement('button');button.className='foreignworkstab';button.textContent='國外作品';document.querySelector('#shelves').append(button)}
 const books=Array.from(document.querySelectorAll('article')),tabs=Array.from(document.querySelectorAll('section button')),shelves=Array.from(document.querySelectorAll('#shelves button')),q=document.querySelector('input'),cat=document.querySelector('select'),list=document.querySelector('#list');
 const sets=[Array.from({length:100},(_,i)=>i+1),[2,102,101,15,25,106,18,4,21,33],[1,103,5,3,110,11,19,38,31,48],[12,6,16,13,105,24,104,26,7,10],[107,14,28,108,49,58,32,67,109,44],Array.from({length:10},(_,i)=>111+i)]
 const originalNames=new Map([[107,'Shoe Dog'],[14,'Chip War'],[28,'Project Hail Mary'],[108,'Good Strategy/Bad Strategy'],[49,'The Art of Travel'],[58,'容疑者Xの献身'],[32,'Deep Work'],[67,'Why Fish Don’t Exist'],[109,'ノルウェイの森'],[44,'Factfulness']]);
@@ -103,12 +106,45 @@ sets[2]=mergeIds(sets[2],idsWhere(b=>b.dataset.c==='理財'));
 // Initial 120 records predate language metadata. Their Chinese-original works
 // are explicitly excluded; subsequent records use their verified original language.
 const chineseOriginalIds=new Set([3,4,9,10,15,22,24,35,45,51,56,60,68,71,74,79,81,86,92,99,103,104,110,111,113,114,115,116,117,119,120]);
-sets[4]=mergeIds(sets[4],idsWhere((b,id)=>id<=120?!chineseOriginalIds.has(id):Boolean(globalById.get(id)?.originalLanguage)&&globalById.get(id).originalLanguage!=='中文'));
+const overseasWorks=mergeIds(sets[4],idsWhere((b,id)=>id<=120?!chineseOriginalIds.has(id):Boolean(globalById.get(id)?.originalLanguage)&&globalById.get(id).originalLanguage!=='中文'));
+const overseasWorkIds=new Set(overseasWorks),overseasEvidence=new Map();
+const addOverseasEvidence=(id,evidence)=>{
+ if(!overseasWorkIds.has(id)||!books[id-1])return;
+ const rows=overseasEvidence.get(id)||[];
+ if(!rows.some(row=>row.kind===evidence.kind&&row.label===evidence.label&&row.url===evidence.url))rows.push(evidence);
+ overseasEvidence.set(id,rows);
+};
+// Only explicitly selected works receive an editorial reason. Generic category
+// guidance, a platform listing, nationality and original language are not evidence.
+for(const id of new Set([...sets[3],...originalNames.keys()])){
+ const reason=id<=120?books[id-1]?.lastElementChild.textContent.trim():globalById.get(id)?.editorialReason;
+ if(reason&&reason.length>=12)addOverseasEvidence(id,{kind:'本站編輯選書',label:'選讀理由',reason});
+}
+const recommendationKinds=new Set(['夏季書單','年終書單','年度書單','年度最愛書單','年度喜愛書單','股東信','股東信推薦','出版社薦語','演講提及並肯定','蒙格與編者考夫曼共同列名的附錄選書','讀書會選書','歐普拉書會選書','推薦書目彙編','新書推薦']);
+for(const b of celebrityData.books){
+ for(const m of b.mentions||[]){
+  if(!recommendationKinds.has(m.kind)||!m.url?.startsWith('https://'))continue;
+  addOverseasEvidence(b.bookId,{kind:m.kind,label:(celebrityPeople.get(m.person)?.name||m.person)+(m.year?' · '+m.year+'年':' · 推薦年份未註明'),url:m.url,note:m.note});
+ }
+}
+const recommendationSources=new Map(recommendationData.sources.map(s=>[s.id,s]));
+for(const b of recommendationData.books){
+ if(!b.bookId)continue;
+ for(const m of b.mentions||[]){
+  if(m.url?.startsWith('https://')&&m.claim)addOverseasEvidence(b.bookId,{kind:'獲獎／選書紀錄',label:(recommendationSources.get(m.source)?.name||m.source)+' · '+m.claim,url:m.url});
+ }
+ if(!originalNames.has(b.bookId)&&b.original)originalNames.set(b.bookId,b.original);
+}
+sets[4]=overseasWorks.filter(id=>overseasEvidence.has(id));
+sets.push(overseasWorks);
+lead.push('依目前書庫收錄海外作品與原文非中文作品。這是作品分類，不代表每本都經過推薦評選；想看附推薦依據的選書，請開啟「國外好書」。新作品符合分類就會加入，不設固定本數上限。');
+shelves[12].textContent='國外作品 ('+overseasWorks.length+')';
+
 sets[5]=idsWhere((b,id)=>(offers[id]||[]).some(o=>o[0]===8));
 for(const [idx,name] of [[1,'投資'],[2,'理財'],[4,'國外好書'],[5,'微信讀書']])shelves[idx].textContent=name+' ('+sets[idx].length+')';
 lead[1]='依目前書庫自動收錄投資、交易與經濟類作品，保留原有精選順序。新書符合分類便會加入；可再按類型、書名與通路篩選。';
 lead[2]='依目前書庫自動收錄理財類作品，保留原有精選順序。新書符合分類便會加入；閱讀時比較各書的支出、儲蓄與退休假設。';
-lead[4]='依目前書庫自動收錄海外作品與原文非中文的作品，顯示已核對的中文版本。新書符合條件便會加入；已知的原文書名一併保留。';
+lead[4]='從國外作品中收錄有明確推薦紀錄、獲獎來源或本站具體選書理由的書，每本均顯示入選依據。新書有合格依據便會加入，不設固定本數上限。想看所有海外作品，請開啟「國外作品」。'+((celebrityLoadFailed||recommendationLoadFailed)?'部分推薦資料載入失敗，暫顯示已載入的依據。':'');
 lead[5]='依已核對的微信讀書書目自動收錄，保留平台簡體書名，也可用繁體搜尋。新核實書目會加入；全文權限、費用及地區限制以登入平台後為準。';
 for(const b of celebrityData.books)if(!originalNames.has(b.bookId)&&/[A-Za-z]/.test(b.original)&&!/[\u4e00-\u9fff]/.test(b.original))originalNames.set(b.bookId,b.original);
 const assignedCategories=new Set(topicGroups.flatMap(([,categories])=>categories));
@@ -168,6 +204,12 @@ function cells(i){
 }
 books.forEach((b,j)=>{
  const i=j+1;b.dataset.id=i
+ const evidence=overseasEvidence.get(i);
+ if(evidence){
+  const notes=document.createElement('div');notes.className='overseas-evidence';
+  notes.innerHTML='<p><strong>為什麼入選國外好書？</strong></p><ul>'+evidence.map(row=>'<li><strong>'+h(row.kind)+'</strong> · '+h(row.label)+(row.reason?'<br>'+h(row.reason):'')+(row.url?'<br><a class="source" href="'+h(row.url)+'" target="_blank" rel="noopener">查看原始來源</a>':'')+(row.note?'<br><span class="hint">'+h(row.note)+'</span>':'')+'</li>').join('')+'</ul>';
+  b.lastElementChild.append(notes);
+ }
  const celebrityBook=celebrityBooks.get(i);
  if(celebrityBook){
   const notes=document.createElement('div');notes.className='celebrity-notes';
@@ -223,6 +265,7 @@ function filter(){
 }
 function display(keep=false){
  document.body.classList.toggle('celebrity-mode',mode===10);
+ document.body.classList.toggle('overseas-good-mode',mode===4);
  celebrityPanel.hidden=mode!==10;
  if(!keep)celebrityPerson='';
  if(!keep)topic='';
@@ -243,7 +286,7 @@ function display(keep=false){
  shown=60;active=sets[mode].slice(0,mode?books.length:levels[stage]).map(id=>books[id-1])
  list.replaceChildren(...active)
  active.forEach((b,i)=>{b.querySelector('em').textContent=String(i+1).padStart(2,'0');b.querySelector('.orig')?.remove();b.querySelector('.wish input').checked=picks.has(+b.dataset.id)
- if(mode===4&&originalNames.has(+b.dataset.id)){const el=document.createElement('span');el.className='orig';el.textContent=originalNames.get(+b.dataset.id);b.querySelector('aside').before(el)}})
+ if((mode===4||mode===12)&&originalNames.has(+b.dataset.id)){const el=document.createElement('span');el.className='orig';el.textContent=originalNames.get(+b.dataset.id);b.querySelector('aside').before(el)}})
  const old=cat.value;cat.length=1;for(const c of new Set(active.map(b=>b.dataset.c)))cat.add(new Option(c,c))
  if(keep&&[...cat.options].some(o=>o.value===old))cat.value=old
  status();filter()
