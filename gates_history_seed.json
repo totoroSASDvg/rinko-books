@@ -1,0 +1,1273 @@
+[
+  {
+    "original": "Origin Story",
+    "author": "David Christian",
+    "authorMatch": "克里斯蒂安",
+    "aliases": [
+      "起源"
+    ],
+    "category": "歷史",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Factfulness",
+    "author": "Hans Rosling",
+    "authorMatch": "罗斯林",
+    "aliases": [
+      "事实"
+    ],
+    "category": "思考",
+    "region": "瑞典",
+    "existing": 44,
+    "lists": [
+      {
+        "year": 2018,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Leonardo da Vinci",
+    "author": "Walter Isaacson",
+    "authorMatch": "艾萨克森",
+    "aliases": [
+      "达芬奇传",
+      "列奥纳多"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Lincoln in the Bardo",
+    "author": "George Saunders",
+    "authorMatch": "桑德斯",
+    "aliases": [
+      "林肯在中阴界",
+      "林肯在中陰界"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Everything Happens for a Reason",
+    "author": "Kate Bowler",
+    "authorMatch": "鲍勒",
+    "aliases": [
+      "一切都有原因",
+      "一切发生都有原因"
+    ],
+    "category": "生活",
+    "region": "加拿大",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Educated",
+    "author": "Tara Westover",
+    "authorMatch": "韦斯特弗",
+    "aliases": [
+      "你当像鸟飞往你的山"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "existing": 118,
+    "lists": [
+      {
+        "year": 2018,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2018"
+      },
+      {
+        "year": 2025,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Army of None",
+    "author": "Paul Scharre",
+    "authorMatch": "沙尔",
+    "aliases": [
+      "无人军队",
+      "无人之战"
+    ],
+    "category": "科技",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Bad Blood",
+    "author": "John Carreyrou",
+    "authorMatch": "卡雷鲁",
+    "aliases": [
+      "坏血"
+    ],
+    "category": "產業",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "authorMatch": "赫拉利",
+    "aliases": [
+      "今日简史"
+    ],
+    "category": "歷史",
+    "region": "以色列",
+    "existing": 457,
+    "lists": [
+      {
+        "year": 2018,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "The Headspace Guide to Meditation and Mindfulness",
+    "author": "Andy Puddicombe",
+    "authorMatch": "普迪科姆",
+    "aliases": [
+      "正念"
+    ],
+    "category": "生活",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2018,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2018"
+      }
+    ]
+  },
+  {
+    "original": "Upheaval",
+    "author": "Jared Diamond",
+    "authorMatch": "戴蒙德",
+    "aliases": [
+      "剧变"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "Nine Pints",
+    "author": "Rose George",
+    "authorMatch": "乔治",
+    "aliases": [
+      "血液",
+      "九品脱"
+    ],
+    "category": "科普",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "A Gentleman in Moscow",
+    "author": "Amor Towles",
+    "authorMatch": "托尔斯",
+    "aliases": [
+      "莫斯科绅士"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "Presidents of War",
+    "author": "Michael Beschloss",
+    "authorMatch": "贝施洛斯",
+    "aliases": [
+      "战争总统"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "The Future of Capitalism",
+    "author": "Paul Collier",
+    "authorMatch": "科利尔",
+    "aliases": [
+      "资本主义的未来"
+    ],
+    "category": "經濟",
+    "region": "英國",
+    "existing": 464,
+    "lists": [
+      {
+        "year": 2019,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "An American Marriage",
+    "author": "Tayari Jones",
+    "authorMatch": "琼斯",
+    "aliases": [
+      "美国式婚姻"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "These Truths",
+    "author": "Jill Lepore",
+    "authorMatch": "莱波雷",
+    "aliases": [
+      "这些真相"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "Growth",
+    "author": "Vaclav Smil",
+    "authorMatch": "斯米尔",
+    "aliases": [
+      "增长"
+    ],
+    "category": "科普",
+    "region": "加拿大",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "Prepared",
+    "author": "Diane Tavenner",
+    "authorMatch": "塔文纳",
+    "aliases": [
+      "准备"
+    ],
+    "category": "學習",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2019,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "Why We Sleep",
+    "author": "Matthew Walker",
+    "authorMatch": "沃克",
+    "aliases": [
+      "我们为什么要睡觉"
+    ],
+    "category": "健康",
+    "region": "英國",
+    "existing": 13,
+    "lists": [
+      {
+        "year": 2019,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2019"
+      }
+    ]
+  },
+  {
+    "original": "The Choice",
+    "author": "Edith Eva Eger",
+    "authorMatch": "埃格尔",
+    "aliases": [
+      "选择",
+      "拥抱可能"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "Cloud Atlas",
+    "author": "David Mitchell",
+    "authorMatch": "米切尔",
+    "aliases": [
+      "云图"
+    ],
+    "category": "文學",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "The Ride of a Lifetime",
+    "author": "Robert Iger",
+    "authorMatch": "艾格",
+    "aliases": [
+      "一生的旅程"
+    ],
+    "category": "產業",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "The Great Influenza",
+    "author": "John M. Barry",
+    "authorMatch": "巴里",
+    "aliases": [
+      "大流感"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "Good Economics for Hard Times",
+    "author": "Abhijit Banerjee and Esther Duflo",
+    "authorMatch": "班纳吉",
+    "aliases": [
+      "好的经济学"
+    ],
+    "category": "經濟",
+    "region": "美國",
+    "existing": 462,
+    "lists": [
+      {
+        "year": 2020,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "The New Jim Crow",
+    "author": "Michelle Alexander",
+    "authorMatch": "亚历山大",
+    "aliases": [
+      "新吉姆克劳",
+      "新种姓"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "Range",
+    "author": "David Epstein",
+    "authorMatch": "爱泼斯坦",
+    "aliases": [
+      "成长的边界"
+    ],
+    "category": "學習",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "The Splendid and the Vile",
+    "author": "Erik Larson",
+    "authorMatch": "拉森",
+    "aliases": [
+      "辉煌与罪恶",
+      "至暗与巅峰"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "The Spy and the Traitor",
+    "author": "Ben Macintyre",
+    "authorMatch": "麦金泰尔",
+    "aliases": [
+      "间谍与叛徒"
+    ],
+    "category": "歷史",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "Breath from Salt",
+    "author": "Bijal P. Trivedi",
+    "authorMatch": "特里维迪",
+    "aliases": [
+      "盐的呼吸",
+      "盐的秘密"
+    ],
+    "category": "科普",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2020,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2020"
+      }
+    ]
+  },
+  {
+    "original": "A Promised Land",
+    "author": "Barack Obama",
+    "authorMatch": "奥巴马",
+    "aliases": [
+      "应许之地"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "Under a White Sky",
+    "author": "Elizabeth Kolbert",
+    "authorMatch": "科尔伯特",
+    "aliases": [
+      "白色天空下"
+    ],
+    "category": "科普",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "Lights Out",
+    "author": "Thomas Gryta and Ted Mann",
+    "authorMatch": "格里塔",
+    "aliases": [
+      "熄灯",
+      "通用电气"
+    ],
+    "category": "產業",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "An Elegant Defense",
+    "author": "Matt Richtel",
+    "authorMatch": "里希特尔",
+    "aliases": [
+      "优雅的防御"
+    ],
+    "category": "健康",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "The Overstory",
+    "author": "Richard Powers",
+    "authorMatch": "鲍尔斯",
+    "aliases": [
+      "树语"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "A Thousand Brains",
+    "author": "Jeff Hawkins",
+    "authorMatch": "霍金斯",
+    "aliases": [
+      "千脑智能"
+    ],
+    "category": "科技",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "The Code Breaker",
+    "author": "Walter Isaacson",
+    "authorMatch": "艾萨克森",
+    "aliases": [
+      "解码者",
+      "基因编辑"
+    ],
+    "category": "科普",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "authorMatch": "石黑",
+    "aliases": [
+      "克拉拉与太阳"
+    ],
+    "category": "文學",
+    "region": "英國",
+    "existing": 311,
+    "lists": [
+      {
+        "year": 2021,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "Hamnet",
+    "author": "Maggie O'Farrell",
+    "authorMatch": "奥法雷尔",
+    "aliases": [
+      "哈姆奈特"
+    ],
+    "category": "文學",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2021,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "Project Hail Mary",
+    "author": "Andy Weir",
+    "authorMatch": "威尔",
+    "aliases": [
+      "挽救计划"
+    ],
+    "category": "科幻",
+    "region": "美國",
+    "existing": 28,
+    "lists": [
+      {
+        "year": 2021,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2021"
+      }
+    ]
+  },
+  {
+    "original": "The Lincoln Highway",
+    "author": "Amor Towles",
+    "authorMatch": "托尔斯",
+    "aliases": [
+      "林肯公路"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "Why We're Polarized",
+    "author": "Ezra Klein",
+    "authorMatch": "克莱因",
+    "aliases": [
+      "我们为何撕裂",
+      "为什么我们如此撕裂"
+    ],
+    "category": "思考",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "How the World Really Works",
+    "author": "Vaclav Smil",
+    "authorMatch": "斯米尔",
+    "aliases": [
+      "世界是如何运转的"
+    ],
+    "category": "科普",
+    "region": "加拿大",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "The Ministry for the Future",
+    "author": "Kim Stanley Robinson",
+    "authorMatch": "罗宾逊",
+    "aliases": [
+      "未来部"
+    ],
+    "category": "科幻",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "The Power",
+    "author": "Naomi Alderman",
+    "authorMatch": "阿尔德曼",
+    "aliases": [
+      "力量"
+    ],
+    "category": "文學",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "Stranger in a Strange Land",
+    "author": "Robert Heinlein",
+    "authorMatch": "海因莱因",
+    "aliases": [
+      "异乡异客"
+    ],
+    "category": "科幻",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "Surrender",
+    "author": "Bono",
+    "authorMatch": "波诺",
+    "aliases": [
+      "臣服",
+      "降服"
+    ],
+    "category": "生活",
+    "region": "愛爾蘭",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2022"
+      },
+      {
+        "year": 2025,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Team of Rivals",
+    "author": "Doris Kearns Goodwin",
+    "authorMatch": "古德温",
+    "aliases": [
+      "竞争的团队",
+      "无敌"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "The Inner Game of Tennis",
+    "author": "Timothy Gallwey",
+    "authorMatch": "加尔韦",
+    "aliases": [
+      "网球的内在游戏",
+      "身心合一"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "Mendeleyev's Dream",
+    "author": "Paul Strathern",
+    "authorMatch": "斯特拉森",
+    "aliases": [
+      "门捷列夫的梦"
+    ],
+    "category": "科普",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2022,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2022"
+      }
+    ]
+  },
+  {
+    "original": "Tomorrow, and Tomorrow, and Tomorrow",
+    "author": "Gabrielle Zevin",
+    "authorMatch": "泽文",
+    "aliases": [
+      "明日，明日，又明日"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2023,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer_list_2023"
+      }
+    ]
+  },
+  {
+    "original": "Born in Blackness",
+    "author": "Howard French",
+    "authorMatch": "弗伦奇",
+    "aliases": [
+      "生于黑暗",
+      "生于非洲"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2023,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer_list_2023"
+      }
+    ]
+  },
+  {
+    "original": "The Song of the Cell",
+    "author": "Siddhartha Mukherjee",
+    "authorMatch": "穆克吉",
+    "aliases": [
+      "细胞之歌"
+    ],
+    "category": "科普",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2023,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+      }
+    ]
+  },
+  {
+    "original": "Not the End of the World",
+    "author": "Hannah Ritchie",
+    "authorMatch": "里奇",
+    "aliases": [
+      "并非世界末日",
+      "世界还没完"
+    ],
+    "category": "科普",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2023,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+      }
+    ]
+  },
+  {
+    "original": "Invention and Innovation",
+    "author": "Vaclav Smil",
+    "authorMatch": "斯米尔",
+    "aliases": [
+      "发明与创新"
+    ],
+    "category": "科技",
+    "region": "加拿大",
+    "lists": [
+      {
+        "year": 2023,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+      }
+    ]
+  },
+  {
+    "original": "How to Know a Person",
+    "author": "David Brooks",
+    "authorMatch": "布鲁克斯",
+    "aliases": [
+      "深刻认识一个人",
+      "如何认识一个人"
+    ],
+    "category": "思考",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "Brave New Words",
+    "author": "Salman Khan",
+    "authorMatch": "可汗",
+    "aliases": [
+      "教育的未来",
+      "教育新语"
+    ],
+    "category": "學習",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "Infectious Generosity",
+    "author": "Chris Anderson",
+    "authorMatch": "安德森",
+    "aliases": [
+      "慷慨的力量",
+      "感染力"
+    ],
+    "category": "生活",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "The Women",
+    "author": "Kristin Hannah",
+    "authorMatch": "汉娜",
+    "aliases": [
+      "女人们"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "An Unfinished Love Story",
+    "author": "Doris Kearns Goodwin",
+    "authorMatch": "古德温",
+    "aliases": [
+      "未完成的爱情故事"
+    ],
+    "category": "歷史",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "The Anxious Generation",
+    "author": "Jonathan Haidt",
+    "authorMatch": "海特",
+    "aliases": [
+      "焦虑的一代",
+      "焦虑的世代"
+    ],
+    "category": "思考",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "Engineering in Plain Sight",
+    "author": "Grady Hillhouse",
+    "authorMatch": "希尔豪斯",
+    "aliases": [
+      "一目了然的工程学",
+      "工程就在眼前"
+    ],
+    "category": "科技",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "The Coming Wave",
+    "author": "Mustafa Suleyman",
+    "authorMatch": "苏莱曼",
+    "aliases": [
+      "浪潮将至"
+    ],
+    "category": "科技",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2024"
+      }
+    ]
+  },
+  {
+    "original": "Federer",
+    "author": "Doris Henkel",
+    "authorMatch": "亨克尔",
+    "aliases": [
+      "费德勒"
+    ],
+    "category": "生活",
+    "region": "德國",
+    "lists": [
+      {
+        "year": 2024,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2024",
+        "kind": "年終加碼選書",
+        "note": "年終文章加碼推薦的網球攝影書"
+      }
+    ]
+  },
+  {
+    "original": "Personal History",
+    "author": "Katharine Graham",
+    "authorMatch": "格雷厄姆",
+    "aliases": [
+      "个人历史"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Chasing Hope",
+    "author": "Nicholas Kristof",
+    "authorMatch": "纪思道",
+    "aliases": [
+      "追寻希望",
+      "追逐希望"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Born a Crime",
+    "author": "Trevor Noah",
+    "authorMatch": "诺亚",
+    "aliases": [
+      "天生有罪"
+    ],
+    "category": "生活",
+    "region": "南非",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "summer",
+        "url": "https://www.gatesnotes.com/summer-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Remarkably Bright Creatures",
+    "author": "Shelby Van Pelt",
+    "authorMatch": "范佩尔特",
+    "aliases": [
+      "明亮灿烂的你",
+      "非凡的生物"
+    ],
+    "category": "文學",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Clearing the Air",
+    "author": "Hannah Ritchie",
+    "authorMatch": "里奇",
+    "aliases": [
+      "清新的空气",
+      "拨云见日"
+    ],
+    "category": "科普",
+    "region": "英國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Who Knew",
+    "author": "Barry Diller",
+    "authorMatch": "迪勒",
+    "aliases": [
+      "谁知道"
+    ],
+    "category": "生活",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "When Everyone Knows That Everyone Knows",
+    "author": "Steven Pinker",
+    "authorMatch": "平克",
+    "aliases": [
+      "当每个人都知道",
+      "共同知识"
+    ],
+    "category": "思考",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2025"
+      }
+    ]
+  },
+  {
+    "original": "Abundance",
+    "author": "Ezra Klein and Derek Thompson",
+    "authorMatch": "克莱因",
+    "aliases": [
+      "丰裕",
+      "丰盛"
+    ],
+    "category": "經濟",
+    "region": "美國",
+    "lists": [
+      {
+        "year": 2025,
+        "season": "holiday",
+        "url": "https://www.gatesnotes.com/holiday-books-2025"
+      }
+    ]
+  }
+]

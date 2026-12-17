@@ -1,0 +1,1171 @@
+{
+  "checked": "2026-12-17",
+  "person": "gates",
+  "scope": "2018–2025夏季與年終書單",
+  "books": [
+    {
+      "original": "Origin Story",
+      "author": "David Christian",
+      "category": "歷史",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2018"
+        }
+      ],
+      "bookId": 540,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Factfulness",
+      "author": "Hans Rosling",
+      "category": "思考",
+      "region": "瑞典",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2018"
+        }
+      ],
+      "bookId": 44,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Leonardo da Vinci",
+      "author": "Walter Isaacson",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2018"
+        }
+      ],
+      "bookId": 541,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Lincoln in the Bardo",
+      "author": "George Saunders",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2018"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Everything Happens for a Reason",
+      "author": "Kate Bowler",
+      "category": "生活",
+      "region": "加拿大",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2018"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Educated",
+      "author": "Tara Westover",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2018"
+        },
+        {
+          "year": 2025,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2025"
+        }
+      ],
+      "bookId": 118,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Army of None",
+      "author": "Paul Scharre",
+      "category": "科技",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2018"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Bad Blood",
+      "author": "John Carreyrou",
+      "category": "產業",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2018"
+        }
+      ],
+      "bookId": 542,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "21 Lessons for the 21st Century",
+      "author": "Yuval Noah Harari",
+      "category": "歷史",
+      "region": "以色列",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2018"
+        }
+      ],
+      "bookId": 457,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Headspace Guide to Meditation and Mindfulness",
+      "author": "Andy Puddicombe",
+      "category": "生活",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2018,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2018"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Upheaval",
+      "author": "Jared Diamond",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2019"
+        }
+      ],
+      "bookId": 543,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Nine Pints",
+      "author": "Rose George",
+      "category": "科普",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2019"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "A Gentleman in Moscow",
+      "author": "Amor Towles",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2019"
+        }
+      ],
+      "bookId": 544,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Presidents of War",
+      "author": "Michael Beschloss",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2019"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Future of Capitalism",
+      "author": "Paul Collier",
+      "category": "經濟",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2019"
+        }
+      ],
+      "bookId": 464,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "An American Marriage",
+      "author": "Tayari Jones",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2019"
+        }
+      ],
+      "bookId": 557,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "These Truths",
+      "author": "Jill Lepore",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2019"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Growth",
+      "author": "Vaclav Smil",
+      "category": "科普",
+      "region": "加拿大",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2019"
+        }
+      ],
+      "bookId": 545,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Prepared",
+      "author": "Diane Tavenner",
+      "category": "學習",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2019"
+        }
+      ],
+      "bookId": 546,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Why We Sleep",
+      "author": "Matthew Walker",
+      "category": "健康",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2019,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2019"
+        }
+      ],
+      "bookId": 13,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Choice",
+      "author": "Edith Eva Eger",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2020"
+        }
+      ],
+      "bookId": 558,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Cloud Atlas",
+      "author": "David Mitchell",
+      "category": "文學",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2020"
+        }
+      ],
+      "bookId": 559,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Ride of a Lifetime",
+      "author": "Robert Iger",
+      "category": "產業",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2020"
+        }
+      ],
+      "bookId": 547,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Great Influenza",
+      "author": "John M. Barry",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2020"
+        }
+      ],
+      "bookId": 548,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Good Economics for Hard Times",
+      "author": "Abhijit Banerjee and Esther Duflo",
+      "category": "經濟",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2020"
+        }
+      ],
+      "bookId": 462,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The New Jim Crow",
+      "author": "Michelle Alexander",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2020"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Range",
+      "author": "David Epstein",
+      "category": "學習",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2020"
+        }
+      ],
+      "bookId": 549,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Splendid and the Vile",
+      "author": "Erik Larson",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2020"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Spy and the Traitor",
+      "author": "Ben Macintyre",
+      "category": "歷史",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2020"
+        }
+      ],
+      "bookId": 560,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Breath from Salt",
+      "author": "Bijal P. Trivedi",
+      "category": "科普",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2020,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2020"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "A Promised Land",
+      "author": "Barack Obama",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2021"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Under a White Sky",
+      "author": "Elizabeth Kolbert",
+      "category": "科普",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2021"
+        }
+      ],
+      "bookId": 561,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Lights Out",
+      "author": "Thomas Gryta and Ted Mann",
+      "category": "產業",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2021"
+        }
+      ],
+      "bookId": 562,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "An Elegant Defense",
+      "author": "Matt Richtel",
+      "category": "健康",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2021"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Overstory",
+      "author": "Richard Powers",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2021"
+        }
+      ],
+      "bookId": 563,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "A Thousand Brains",
+      "author": "Jeff Hawkins",
+      "category": "科技",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2021"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Code Breaker",
+      "author": "Walter Isaacson",
+      "category": "科普",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2021"
+        }
+      ],
+      "bookId": 550,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "category": "文學",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2021"
+        }
+      ],
+      "bookId": 311,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Hamnet",
+      "author": "Maggie O'Farrell",
+      "category": "文學",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2021"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Project Hail Mary",
+      "author": "Andy Weir",
+      "category": "科幻",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2021,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2021"
+        }
+      ],
+      "bookId": 28,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "The Lincoln Highway",
+      "author": "Amor Towles",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2022"
+        }
+      ],
+      "bookId": 551,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Why We're Polarized",
+      "author": "Ezra Klein",
+      "category": "思考",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "How the World Really Works",
+      "author": "Vaclav Smil",
+      "category": "科普",
+      "region": "加拿大",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Ministry for the Future",
+      "author": "Kim Stanley Robinson",
+      "category": "科幻",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Power",
+      "author": "Naomi Alderman",
+      "category": "文學",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Stranger in a Strange Land",
+      "author": "Robert Heinlein",
+      "category": "科幻",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2022"
+        }
+      ],
+      "bookId": 564,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Surrender",
+      "author": "Bono",
+      "category": "生活",
+      "region": "愛爾蘭",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2022"
+        },
+        {
+          "year": 2025,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Team of Rivals",
+      "author": "Doris Kearns Goodwin",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Inner Game of Tennis",
+      "author": "Timothy Gallwey",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Mendeleyev's Dream",
+      "author": "Paul Strathern",
+      "category": "科普",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2022,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2022"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Tomorrow, and Tomorrow, and Tomorrow",
+      "author": "Gabrielle Zevin",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2023,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer_list_2023"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Born in Blackness",
+      "author": "Howard French",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2023,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer_list_2023"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Song of the Cell",
+      "author": "Siddhartha Mukherjee",
+      "category": "科普",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2023,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Not the End of the World",
+      "author": "Hannah Ritchie",
+      "category": "科普",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2023,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Invention and Innovation",
+      "author": "Vaclav Smil",
+      "category": "科技",
+      "region": "加拿大",
+      "lists": [
+        {
+          "year": 2023,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday_list_2023"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "How to Know a Person",
+      "author": "David Brooks",
+      "category": "思考",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2024"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Brave New Words",
+      "author": "Salman Khan",
+      "category": "學習",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2024"
+        }
+      ],
+      "bookId": 552,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Infectious Generosity",
+      "author": "Chris Anderson",
+      "category": "生活",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2024"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Women",
+      "author": "Kristin Hannah",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2024"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "An Unfinished Love Story",
+      "author": "Doris Kearns Goodwin",
+      "category": "歷史",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2024"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "category": "思考",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2024"
+        }
+      ],
+      "bookId": 553,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Engineering in Plain Sight",
+      "author": "Grady Hillhouse",
+      "category": "科技",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2024"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "The Coming Wave",
+      "author": "Mustafa Suleyman",
+      "category": "科技",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2024"
+        }
+      ],
+      "bookId": 554,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Federer",
+      "author": "Doris Henkel",
+      "category": "生活",
+      "region": "德國",
+      "lists": [
+        {
+          "year": 2024,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2024",
+          "kind": "年終加碼選書",
+          "note": "年終文章加碼推薦的網球攝影書"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Personal History",
+      "author": "Katharine Graham",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Chasing Hope",
+      "author": "Nicholas Kristof",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Born a Crime",
+      "author": "Trevor Noah",
+      "category": "生活",
+      "region": "南非",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "summer",
+          "url": "https://www.gatesnotes.com/summer-books-2025"
+        }
+      ],
+      "bookId": 555,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Remarkably Bright Creatures",
+      "author": "Shelby Van Pelt",
+      "category": "文學",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Clearing the Air",
+      "author": "Hannah Ritchie",
+      "category": "科普",
+      "region": "英國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "Who Knew",
+      "author": "Barry Diller",
+      "category": "生活",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    },
+    {
+      "original": "When Everyone Knows That Everyone Knows",
+      "author": "Steven Pinker",
+      "category": "思考",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2025"
+        }
+      ],
+      "bookId": 556,
+      "checked": "2026-12-17",
+      "status": "已核實中文"
+    },
+    {
+      "original": "Abundance",
+      "author": "Ezra Klein and Derek Thompson",
+      "category": "經濟",
+      "region": "美國",
+      "lists": [
+        {
+          "year": 2025,
+          "season": "holiday",
+          "url": "https://www.gatesnotes.com/holiday-books-2025"
+        }
+      ],
+      "bookId": null,
+      "checked": "2026-12-17",
+      "status": "中文版本待核實"
+    }
+  ]
+}

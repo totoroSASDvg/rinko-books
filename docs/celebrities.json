@@ -5,7 +5,8 @@
       "id": "gates",
       "name": "比爾蓋茲",
       "about": "科學、科技、歷史與社會",
-      "url": "https://www.gatesnotes.com/books/reading-lists"
+      "url": "https://www.gatesnotes.com/books/reading-lists",
+      "coverage": "2018–2025 夏季與年終書單；含明示的加碼選書，未包含全部歷年單篇書評"
     },
     {
       "id": "buffett",
@@ -63,6 +64,22 @@
           "source": "Gates Notes 書評",
           "url": "https://www.gatesnotes.com/books/factfulness",
           "note": ""
+        },
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2018夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2018",
+          "note": ""
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
@@ -86,6 +103,22 @@
           "source": "原文出版社核對歐巴馬2018書單",
           "url": "https://global.penguinrandomhouse.com/announcements/becoming-tops-barack-obamas-favorite-books-of-2018-list/",
           "note": "出版社2019年1月回顧2018書單，附本人原始貼文連結"
+        },
+        {
+          "person": "gates",
+          "year": 2025,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2025夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2025",
+          "note": ""
+        },
+        {
+          "person": "waki",
+          "year": 2019,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2019-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
@@ -116,6 +149,14 @@
           "source": "原文出版社 PCA Publications",
           "url": "https://www.poorcharliesalmanack.com/",
           "note": "薦語原始發表年份未標明"
+        },
+        {
+          "person": "waki",
+          "year": 2024,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2024-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
@@ -131,6 +172,14 @@
           "source": "哈佛演講逐字稿，第三方存檔",
           "url": "https://www.rbcpa.com/wp-content/uploads/2017/01/Mungerspeech_june_95.pdf",
           "note": "逐字稿將演講日期標為約1995年6月；不是年度選書榜"
+        },
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
         }
       ]
     },
@@ -146,6 +195,14 @@
           "source": "Oprah 官方歷年讀書會名單",
           "url": "https://www.oprah.com/oprahsbookclub/complete-list-of-oprahs-book-club-books/3",
           "note": ""
+        },
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
         }
       ]
     },
@@ -161,6 +218,14 @@
           "source": "Oprah 官方歷年讀書會名單",
           "url": "https://www.oprah.com/oprahsbookclub/complete-list-of-oprahs-book-club-books/3",
           "note": ""
+        },
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
         }
       ]
     },
@@ -176,11 +241,19 @@
           "source": "《納瓦爾寶典》推薦閱讀",
           "url": "https://www.navalmanack.com/navals-recommended-reading",
           "note": "彙編頁標示2024更新；原推薦年份未註明"
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
     {
-      "bookId": 73,
+      "bookId": 135,
       "original": "Skin in the Game",
       "why": "檢查提出建議的人是否承擔後果，適合辨認投資與工作中的誘因。",
       "mentions": [
@@ -191,6 +264,14 @@
           "source": "《納瓦爾寶典》推薦閱讀",
           "url": "https://www.navalmanack.com/navals-recommended-reading",
           "note": ""
+        },
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
         }
       ]
     },
@@ -244,6 +325,22 @@
           "source": "原文出版社 PCA Publications",
           "url": "https://www.poorcharliesalmanack.com/",
           "note": "薦語原始發表年份未標明"
+        },
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        },
+        {
+          "person": "waki",
+          "year": 2019,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2019-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
@@ -259,6 +356,14 @@
           "source": "Macmillan 原文出版社書頁",
           "url": "https://us.macmillan.com/books/9780374159122/fourthousandweeks/",
           "note": "薦語原始發表年份未標明；不是年度書單"
+        },
+        {
+          "person": "waki",
+          "year": 2022,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2022-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
         }
       ]
     },
@@ -274,6 +379,1437 @@
           "source": "閱讀前哨站2025年度最愛",
           "url": "https://readingoutpost.com/2025-favorite-books/",
           "note": "書單年度為2025；頁面更新於2026年1月"
+        }
+      ]
+    },
+    {
+      "bookId": 540,
+      "original": "Origin Story",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2018夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2018",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 541,
+      "original": "Leonardo da Vinci",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2018夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2018",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 542,
+      "original": "Bad Blood",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "年終書單",
+          "source": "Gates Notes 2018年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2018",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 457,
+      "original": "21 Lessons for the 21st Century",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "年終書單",
+          "source": "Gates Notes 2018年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2018",
+          "note": ""
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 543,
+      "original": "Upheaval",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2019夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2019",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 544,
+      "original": "A Gentleman in Moscow",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2019夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2019",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 464,
+      "original": "The Future of Capitalism",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2019夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2019",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 545,
+      "original": "Growth",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "年終書單",
+          "source": "Gates Notes 2019年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2019",
+          "note": ""
+        },
+        {
+          "person": "obama",
+          "year": 2024,
+          "kind": "年度喜愛書單",
+          "source": "原始推薦書單",
+          "url": "https://www.obama.org/stories/favorites-2024/",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 546,
+      "original": "Prepared",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "年終書單",
+          "source": "Gates Notes 2019年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2019",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 13,
+      "original": "Why We Sleep",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "年終書單",
+          "source": "Gates Notes 2019年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2019",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 547,
+      "original": "The Ride of a Lifetime",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2020夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 548,
+      "original": "The Great Influenza",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2020夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 462,
+      "original": "Good Economics for Hard Times",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2020夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 549,
+      "original": "Range",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "年終書單",
+          "source": "Gates Notes 2020年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2020",
+          "note": ""
+        },
+        {
+          "person": "waki",
+          "year": 2020,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2020-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 550,
+      "original": "The Code Breaker",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "年終書單",
+          "source": "Gates Notes 2021年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 311,
+      "original": "Klara and the Sun",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "年終書單",
+          "source": "Gates Notes 2021年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 28,
+      "original": "Project Hail Mary",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "年終書單",
+          "source": "Gates Notes 2021年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 551,
+      "original": "The Lincoln Highway",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2022,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2022夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2022",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 552,
+      "original": "Brave New Words",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2024,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2024夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2024",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 553,
+      "original": "The Anxious Generation",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2024,
+          "kind": "年終書單",
+          "source": "Gates Notes 2024年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2024",
+          "note": ""
+        },
+        {
+          "person": "grant",
+          "year": 2024,
+          "kind": "新書推薦",
+          "source": "原始推薦書單",
+          "url": "https://adamgrant.substack.com/p/the-12-new-idea-books-to-launch-2024",
+          "note": ""
+        },
+        {
+          "person": "obama",
+          "year": 2024,
+          "kind": "年度喜愛書單",
+          "source": "原始推薦書單",
+          "url": "https://www.obama.org/stories/favorites-2024/",
+          "note": ""
+        },
+        {
+          "person": "waki",
+          "year": 2025,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2025-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 554,
+      "original": "The Coming Wave",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2024,
+          "kind": "年終書單",
+          "source": "Gates Notes 2024年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2024",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 555,
+      "original": "Born a Crime",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2025,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2025夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2025",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 556,
+      "original": "When Everyone Knows That Everyone Knows",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2025,
+          "kind": "年終書單",
+          "source": "Gates Notes 2025年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2025",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 557,
+      "original": "An American Marriage",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2019,
+          "kind": "年終書單",
+          "source": "Gates Notes 2019年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2019",
+          "note": ""
+        },
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 558,
+      "original": "The Choice",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2020夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 559,
+      "original": "Cloud Atlas",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2020夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 560,
+      "original": "The Spy and the Traitor",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2020,
+          "kind": "年終書單",
+          "source": "Gates Notes 2020年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2020",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 561,
+      "original": "Under a White Sky",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2021夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 562,
+      "original": "Lights Out",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2021夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 563,
+      "original": "The Overstory",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2021,
+          "kind": "夏季書單",
+          "source": "Gates Notes 2021夏季書單",
+          "url": "https://www.gatesnotes.com/summer-books-2021",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 564,
+      "original": "Stranger in a Strange Land",
+      "why": "可從原推薦來源了解蓋茲的選書理由，再按自己的興趣試讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2022,
+          "kind": "年終書單",
+          "source": "Gates Notes 2022年終書單",
+          "url": "https://www.gatesnotes.com/holiday-books-2022",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 238,
+      "original": "The Selfish Gene",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 429,
+      "original": "Guns, Germs, and Steel: The Fates of Human Societies",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 189,
+      "original": "Getting to Yes: Negotiating Agreement without Giving In",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 126,
+      "original": "Security Analysis",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2013,
+          "kind": "股東信推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+          "note": "2012會計年度股東信，次年發布；請參閱原信推薦段落。"
+        }
+      ]
+    },
+    {
+      "bookId": 107,
+      "original": "Shoe Dog",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2017,
+          "kind": "股東信推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.berkshirehathaway.com/letters/2016ltr.pdf",
+          "note": "2016會計年度股東信，次年發布；請參閱原信推薦段落。"
+        }
+      ]
+    },
+    {
+      "bookId": 326,
+      "original": "Siddhartha",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 180,
+      "original": "Man’s Search for Meanin g",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 401,
+      "original": "A Tale of Two Cities",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 345,
+      "original": "Love in the Time of Cholera",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 365,
+      "original": "Light in August",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 364,
+      "original": "The Sound and the Fury",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 363,
+      "original": "As I Lay Dying",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 332,
+      "original": "The Reader",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 50,
+      "original": "Fooled by Randomness: The Hidden Role of Chance in Life and Markets",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        },
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 472,
+      "original": "Meditations",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        },
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 458,
+      "original": "人類大命運",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 46,
+      "original": "漫步華爾街",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 48,
+      "original": "投資金律",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 158,
+      "original": "與成功有約",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2018,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2018-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 7,
+      "original": "原子習慣",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2019,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2019-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 85,
+      "original": "子彈思考整理術",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2019,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2019-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 62,
+      "original": "金錢超思考",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2020,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2020-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 32,
+      "original": "深度工作力",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2021,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2021-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 31,
+      "original": "致富心態",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2021,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2021-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 69,
+      "original": "蛤蟆先生去看心理師",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2022,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2022-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 61,
+      "original": "卡片盒筆記",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2022,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2022-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 20,
+      "original": "打造第二大腦",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 14,
+      "original": "晶片戰爭",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 38,
+      "original": "別把你的錢留到死",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 80,
+      "original": "原則:生活和工作",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 75,
+      "original": "我可能錯了",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2023,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2023-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 23,
+      "original": "一如既往",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2024,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2024-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 47,
+      "original": "隱性潛能",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2024,
+          "kind": "年度最愛書單",
+          "source": "原始推薦書單",
+          "url": "https://readingoutpost.com/2024-favorite-books/",
+          "note": "書名依瓦基中文原文；作者與版次另以出版書目核對。"
+        }
+      ]
+    },
+    {
+      "bookId": 566,
+      "original": "The Third Chimpanzee: The Evolution and Future of the Human Animal",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 567,
+      "original": "The Autobiography of Benjamin Franklin",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 568,
+      "original": "Deep Simplicity: Chaos, Complexity, and the Emergence of Life",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 569,
+      "original": "Only the Paranoid Survive: How to Exploit the Crisis Points that Challenge Every Company and Career",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 570,
+      "original": "Living within Limits: Ecology, Economics, and Population Taboos",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 571,
+      "original": "The Wealth and Poverty of Nations: Why Some Are So Rich and Some So Poor",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        }
+      ]
+    },
+    {
+      "bookId": 572,
+      "original": "Genome: The Autobiography of a Species in 23 Chapters",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": null,
+          "kind": "蒙格與編者考夫曼共同列名的附錄選書",
+          "source": "原始推薦書單",
+          "url": "https://stripe.press/poor-charlies-almanack/recommended-reading",
+          "note": "出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。"
+        },
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 565,
+      "original": "The Outsiders",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2013,
+          "kind": "股東信推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.berkshirehathaway.com/letters/2012ltr.pdf",
+          "note": "2012會計年度股東信，次年發布；請參閱原信推薦段落。"
+        }
+      ]
+    },
+    {
+      "bookId": 583,
+      "original": "The Underground Railroad",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 584,
+      "original": "Great Expectations",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 585,
+      "original": "The Good Earth",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。 中文書頁為《大地》三部曲合集；推薦作品對應首部，另含續作。"
+        }
+      ]
+    },
+    {
+      "bookId": 586,
+      "original": "The Heart Is a Lonely Hunter",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 587,
+      "original": "East of Eden",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 588,
+      "original": "The Bluest Eye",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 589,
+      "original": "Song of Solomon",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": null,
+          "kind": "歐普拉書會選書",
+          "source": "原始推薦書單",
+          "url": "https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/",
+          "note": "來源未逐本註明推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 573,
+      "original": "The Rational Optimist: How Prosperity Evolves",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 574,
+      "original": "The Origins of Virtue: Human Instincts and the Evolution of Cooperation",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 575,
+      "original": "The Evolution of Everything: How New Ideas Emerge",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 576,
+      "original": "The Lessons of History",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 577,
+      "original": "Reality Is Not What It Seems: The Journey to Quantum Gravity",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 578,
+      "original": "Seven Brief Lessons in Physics",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 579,
+      "original": "The Fabric of Reality: The Science of Parallel Universes - and Its Implications",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 580,
+      "original": "The Beginning of Infinity: Explanations That Transform the World",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 581,
+      "original": "The Evolution of Cooperation",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 582,
+      "original": "The Book of Life",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "《納瓦爾寶典》公開閱讀清單",
+          "source": "原始推薦書單",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
         }
       ]
     }

@@ -40,7 +40,7 @@ assert len({b['bookId'] for b in celebrities['books']})==len(celebrities['books'
 represented=set()
 for b in celebrities['books']:
  assert b['bookId'] in known_books and b['mentions'] and b['why']
- assert len({m['person'] for m in b['mentions']})==len(b['mentions'])
+ assert len({(m['person'],m['year'],m['url']) for m in b['mentions']})==len(b['mentions'])
  for m in b['mentions']:
   assert m['person'] in people and m['url'].startswith('https://')
   assert m['source'] and m['kind']
@@ -50,3 +50,25 @@ for b in celebrities['books']:
 assert represented==people
 print('Celebrity shelf validated',len(people),'people',len(celebrities['books']),'books')
 
+
+charts=json.loads(read('charts.json'))
+assert {s['country'] for s in charts['sources']}=={'台灣','日本','美國','英國'}
+for source in charts['sources']:
+ assert source['rankType'] in {'rank','order'} and source['url'].startswith('https://')
+ for chart in source['charts']:
+  assert chart['period'] and 5<=len(chart['items'])<=10
+  for i,b in enumerate(chart['items'],1):
+   assert b['position']==i and b['title'] and b['url'].startswith('https://') and b['workKey']
+   assert b['rank']==(i if source['rankType']=='rank' else None)
+   if b['chinese'].get('url'): assert b['chinese']['url'].startswith('https://')
+print('Charts validated',len(charts['sources']),'stores')
+
+history=json.loads(read('celebrity-history.json'))
+assert {s['id'] for s in history['sources']}==people
+assert history['lastAttempt']
+for b in history['books']:
+ assert b['person'] in people and b['original'] and b['url'].startswith('https://')
+ assert b['year'] is None or 1900<=b['year']<=int(celebrities['checked'][:4])
+ if b.get('bookId'):assert b['bookId'] in known_books
+assert len({b['original'] for b in history['books'] if b['person']=='oprah'})>=120
+print('Historical recommendation records validated',len(history['books']))
