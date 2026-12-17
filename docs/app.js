@@ -43,7 +43,7 @@ const books=Array.from(document.querySelectorAll('article')),tabs=Array.from(doc
 const sets=[Array.from({length:100},(_,i)=>i+1),[2,102,101,15,25,106,18,4,21,33],[1,103,5,3,110,11,19,38,31,48],[12,6,16,13,105,24,104,26,7,10],[107,14,28,108,49,58,32,67,109,44],Array.from({length:10},(_,i)=>111+i)]
 const originals=['Shoe Dog','Chip War','Project Hail Mary','Good Strategy/Bad Strategy','The Art of Travel','容疑者Xの献身','Deep Work','Why Fish Don’t Exist','ノルウェイの森','Factfulness'];
 const lead=['按名次縮小範圍，再用類型或關鍵字篩選。','從交易紀律讀到半導體研究。先拿最近一筆交易練習，分開記錄決策品質和損益。','先估算退休支出，再比較三桶金與長期配置。第 1、2 本適合搭配閱讀。','給日常生活、IT 工作與旅行的書單。忙碌時先讀《清單革命》，休假可帶《單車失竊記》。','精選海外作者的作品，附原文書名方便找原版。書名連到繁體中文版。','2026/12/16 已核對微信讀書官方書頁。保留平台簡體書名，也可用繁體短書名搜尋。閱讀權限、費用與地區限制以登入後為準。']
-const levels=[100,50,30,10];let mode=8,stage=0,active=[],latest="";
+const levels=[100,50,30,10];let mode=3,stage=0,active=[],latest="",topic='';
 const offers=await (await fetch("catalog.json")).json();
 for(const b of globalData.books)offers[b.id]=[[8,1,b.url,0,'平台收錄',b.title,b.checked]];
 const $=s=>document.querySelector(s), stores=['博客來','誠品','金石堂','三民','TAAZE','讀墨','Kobo','HyRead','微信讀書','京東讀書'], shop=$('#shop'),fmt=$('#fmt'),priced=$('#priced'),key='rinko.wish.2026.v1';
@@ -53,10 +53,10 @@ const title=b=>b.querySelector('a').textContent
 const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 stores.forEach((p,i)=>shop.add(new Option(p,i)))
 sets.push(books.map((b,i)=>i+1),[])
-// Keep the original cross-topic recommendations first, then include the full catalog.
-sets[3]=[...new Set([...sets[3],...books.map((b,i)=>({b,id:i+1})).filter(({b})=>!['投資','交易','理財'].includes(b.dataset.c)).map(({id})=>id)])]
-lead[3]='投資、交易、理財以外的閱讀選擇，共 '+sets[3].length+' 本。包含文學、歷史、科技、工作、學習、旅行與健康等類型；原本精選 10 本排在前面。請用「全部類型」挑選想看的主題，這些書並非每本都結合多個領域。'
-shelves[3].textContent='其他值得讀 ('+sets[3].length+')'
+// Explicit editorial picks: catalog expansion must never append to this shelf.
+sets[3]=[12,6,16,13,105,24,104,26,7,10,14,17,20,22,23,27,28,30,32,34,35,37,44,49,52,58,67,72,83,108]
+lead[3]='精選 30 本生活、工作與休閒閱讀，每本附具體閱讀理由。投資與理財另有專區；新收錄書目不會自動加入精選。想找其他作品，可直接點下方主題，或開啟全部書庫。'
+shelves[3].textContent='精選推薦 ('+sets[3].length+')'
 lead.push('共 '+books.length+' 部作品，包含原榜和已核對中文版本的全球選書。','按勾選時間排列。取消勾選會從清單移除。匯入時合併清單，保留原有選擇。')
 sets.push([...globalData.books.map(b=>b.id),...books.slice(0,120).map((b,i)=>i+1)]);
 lead.push('跨地區、語言與領域的中文選書庫。新增書目以微信讀書官方資料核對，含簡體版。地區指作者或作品的文化關聯，跨國作家可能不只一地；原文語言為策選資料。這是持續擴充的選書，不代表全球全部出版品或全球銷量排名。')
@@ -65,9 +65,39 @@ const labels=['紙本','電子書']
 const region=$('#region'),language=$('#language'),sort=$('#sort');
 for(const v of new Set(globalData.books.map(b=>b.region)))region.add(new Option(v,v));
 for(const v of new Set(globalData.books.map(b=>b.originalLanguage)))language.add(new Option(v,v));
-shelves[6].textContent='全部 '+books.length;
+shelves[6].textContent='全部書庫 '+books.length;
 $('#globalcount').textContent='現有 '+books.length+' 本 · 全球加選 '+globalData.books.length+' 本 · '+new Set(globalData.books.map(b=>b.region)).size+' 個文化地區 · '+new Set(globalData.books.map(b=>b.originalLanguage)).size+' 種原文語言';
 let shown=60;
+
+const topicGroups=[
+ ['投資理財',['投資','交易','理財','經濟']],
+ ['文學小說',['文學','科幻','奇幻','推理']],
+ ['歷史文化',['歷史']],
+ ['科技產業',['科技','產業','科普']],
+ ['心理思考',['思考']],
+ ['工作學習',['工作','學習']],
+ ['健康生活',['健康','生活']],
+ ['旅行攝影',['旅行']]
+];
+// Correct known subject labels without changing any book IDs or wish records.
+for(const [id,category] of [[28,'科幻'],[67,'科普'],[88,'經濟'],[90,'歷史'],[117,'歷史'],[120,'歷史']]){
+ const b=books[id-1];b.dataset.c=category;
+ const tag=b.querySelector('.tag');tag.textContent=tag.textContent.replace(/^[^·]+/,category+' ')
+}
+const assignedCategories=new Set(topicGroups.flatMap(([,categories])=>categories));
+const extraCategories=[...new Set(books.map(b=>b.dataset.c))].filter(c=>!assignedCategories.has(c));
+if(extraCategories.length)topicGroups.push(['其他主題',extraCategories]);
+const topicPanel=document.createElement('div');topicPanel.id='topic-panel';
+topicPanel.innerHTML='<p class="topic-heading">依主題找書 <span class="hint">主題收錄不等於精選推薦</span></p><div id="topics" role="group" aria-label="書庫主題"></div>';
+$('#lead').after(topicPanel);
+for(const [name,categories] of topicGroups){
+ const button=document.createElement('button');button.type='button';button.dataset.topic=name;
+ button.textContent=name+' ('+books.filter(b=>categories.includes(b.dataset.c)).length+')';
+ button.setAttribute('aria-pressed','false');
+ button.onclick=()=>{mode=6;stage=0;display();topic=name;shown=60;filter()};
+ $('#topics').append(button)
+}
+const topicMatches=b=>!topic||topicGroups.find(([name])=>name===topic)[1].includes(b.dataset.c);
 
 function status(msg=''){
  $('#mine').textContent='想讀清單 ('+picks.size+')'
@@ -111,12 +141,15 @@ books.forEach((b,j)=>{
 
 function filter(){
  let count=0;const word=normalize(q.value)
+ topicPanel.hidden=mode===9;
+ for(const button of $('#topics').children){const selected=button.dataset.topic===topic;button.classList.toggle('on',selected);button.setAttribute('aria-pressed',String(selected))}
+ if(mode!==9)$('#lead').textContent=topic?topic+'：從全部書庫按主題分類，可再用類型、書名與通路篩選。書目收錄不代表精選推薦。':lead[mode];
  $('#externalwx').href='https://weread.qq.com/web/search/books?keyword='+encodeURIComponent(q.value)
  $('#externalsan').href='https://www.sanmin.com.tw/search/index/?qu='+encodeURIComponent(q.value)
 
  let matches=active.filter(b=>{
  const id=+b.dataset.id
- return (!cat.value||cat.value===b.dataset.c)&&(!word||b.dataset.words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||(offers[id]||[]).some(selected))
+ return topicMatches(b)&&(!cat.value||cat.value===b.dataset.c)&&(!word||b.dataset.words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||(offers[id]||[]).some(selected))
  })
  if(sort.value==='title')matches.sort((a,b)=>title(a).localeCompare(title(b),'zh-Hant'))
  if(sort.value==='region')matches.sort((a,b)=>(a.dataset.region||'').localeCompare(b.dataset.region||'','zh-Hant')||title(a).localeCompare(title(b),'zh-Hant'))
@@ -126,10 +159,12 @@ function filter(){
  const remaining=Math.max(0,matches.length-shown),more=$('#more')
  more.hidden=remaining===0;more.disabled=remaining===0
  more.textContent=remaining?'再顯示 '+Math.min(60,remaining)+' 本':'已顯示全部'
- $('#info').textContent=matches.length+' / '+active.length+' 本符合條件'+(matches.length>shown?' · 已顯示 '+shown+' 本':'')+(matches.length?'':' · 請調整條件，未核實不代表無販售。')
+ $('#info').textContent=(topic?topic+' · ':'')+matches.length+' / '+active.filter(topicMatches).length+' 本符合條件'+(matches.length>shown?' · 已顯示 '+shown+' 本':'')+(matches.length?'':' · 請調整條件，未核實不代表無販售。')
  if(mode===7&&!picks.size)$('#info').textContent='先到書單勾選「想讀」，這裡就會顯示。'
 }
 function display(keep=false){
+ if(!keep)topic='';
+ topicPanel.hidden=mode===9;
  document.body.classList.toggle('radar-mode',mode===9)
  $('#radar').hidden=mode!==9
  if(mode===9){
@@ -218,3 +253,4 @@ await reload()
 setInterval(()=>{if(!document.hidden&&mode!==7)reload()},1800000)
 
 })().catch(e=>{document.getElementById('updated').textContent='書架資料載入失敗，請重新整理';console.error(e)})
+
