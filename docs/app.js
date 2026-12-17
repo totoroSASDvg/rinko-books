@@ -49,10 +49,11 @@ const lead=['按名次縮小範圍，再用類型或關鍵字篩選。','從交�
 const levels=[100,50,30,10];let mode=3,stage=0,active=[],latest="",topic='';
 const offers=await (await fetch("catalog.json")).json();
 for(const b of globalData.books)offers[b.id]=[[8,1,b.url,0,'平台收錄',b.title,b.checked]];
-const $=s=>document.querySelector(s), stores=['博客來','誠品','金石堂','三民','TAAZE','讀墨','Kobo','HyRead','微信讀書','京東讀書'], shop=$('#shop'),fmt=$('#fmt'),priced=$('#priced'),key='rinko.wish.2026.v1';
+const $=s=>document.querySelector(s), stores=['博客來','誠品','金石堂','三民','TAAZE','讀墨','Kobo','HyRead','微信讀書','京東讀書','BOOK☆WALKER','Pubu','Google Play 圖書','momoBOOK','Hami書城','Kindle','Apple Books'], shop=$('#shop'),fmt=$('#fmt'),priced=$('#priced'),key='rinko.wish.2026.v1';
 const picks=new Set();let saved=true;
 try{for(let n of JSON.parse(localStorage.getItem(key)||'[]'))if(Number.isInteger(n)&&n>0&&n<=books.length)picks.add(n)}catch{saved=false}
 const title=b=>b.querySelector('a').textContent
+const platformEntries=new Map([[10,'https://www.bookwalker.com.tw/'],[11,'https://www.pubu.com.tw/'],[12,'https://play.google.com/store/books?hl=zh_TW'],[13,'https://momobook.momoshop.com.tw/ebooks'],[14,'https://www.hamibook.com.tw/'],[15,'https://www.amazon.com/Kindle-eBooks/b?node=154606011'],[16,'https://www.apple.com/tw/apple-books/']]);
 const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 stores.forEach((p,i)=>shop.add(new Option(p,i)))
 sets.push(books.map((b,i)=>i+1),[])
@@ -141,6 +142,7 @@ function cells(i){
  const data=offers[i]||[]
  function cell(k,f){
  const x=data.find(x=>x[0]===k&&x[1]===f)
+ if(!x&&f===1&&platformEntries.has(k))return '<span><a href="'+esc(platformEntries.get(k))+'" target="_blank" rel="noopener">前往平台</a><span class="hint">此書上架待確認</span></span>'
  if(!x)return '<span class="unknown">'+(k>=5&&f===0?'—':'尚未確認')+'</span>'
  const [p,type,url,price,note]=x
  return '<span><a href="'+esc(url)+'" target="_blank" rel="noopener">'+(price?'NT$'+price+' · ':'')+esc(note)+'</a><span class="hint">'+(x[6]||'2026-12-16')+(x[7]?'<br>追蹤最低 $'+x[7]:'')+'</span></span>'
@@ -189,7 +191,7 @@ function filter(){
  let matches=active.filter(b=>{
  const id=+b.dataset.id
  const words=b.dataset.words+(mode===10?normalize(celebrityBooks.get(id)?.mentions.map(m=>celebrityPeople.get(m.person)?.name).join(' ')||''):'');
- return celebrityMatches(b)&&topicMatches(b)&&(!cat.value||cat.value===b.dataset.c)&&(!word||words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||(offers[id]||[]).some(selected))
+ return celebrityMatches(b)&&topicMatches(b)&&(!cat.value||cat.value===b.dataset.c)&&(!word||words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||((offers[id]||[]).some(selected)||(platformEntries.has(+shop.value)&&!priced.checked&&fmt.value!=='0')))
  })
  if(sort.value==='title')matches.sort((a,b)=>title(a).localeCompare(title(b),'zh-Hant'))
  if(sort.value==='region')matches.sort((a,b)=>(a.dataset.region||'').localeCompare(b.dataset.region||'','zh-Hant')||title(a).localeCompare(title(b),'zh-Hant'))
@@ -262,7 +264,7 @@ function report(s){
  $('#updated').textContent=s.date?'最近更新 '+s.date+' · '+s.count+' 筆':'初始資料 2026-12-16'
  $('#times').innerHTML=stores.map((name,p)=>{
  const a=dates.filter(([k])=>Number(k.split('-')[1])===p).map(x=>x[1][2]).sort()
- return '<span>'+name+'　'+(a.length?a.at(-1):p===9?'尚未核實':'初始資料')+'</span>'
+ return '<span>'+name+'　'+(a.length?a.at(-1):p>=10?'尚未確認':p===9?'尚未核實':'初始資料')+'</span>'
  }).join('')
  $('#week').innerHTML=s.week?.length?'<p>'+esc(s.weekDate)+'</p>'+s.week.map(([name,why,url])=>'<p><a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(name)+'</a> '+esc(why)+'</p>').join(''):'本週先讀《高勝算決策》和《有錢到老後》，分開檢視交易決策與退休支出。'
  for(const b of books){
