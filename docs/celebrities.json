@@ -1,0 +1,281 @@
+{
+  "checked": "2026-12-17",
+  "people": [
+    {
+      "id": "gates",
+      "name": "比爾蓋茲",
+      "about": "科學、科技、歷史與社會",
+      "url": "https://www.gatesnotes.com/books/reading-lists"
+    },
+    {
+      "id": "buffett",
+      "name": "巴菲特",
+      "about": "投資、企業經營與人物傳記",
+      "url": "https://www.berkshirehathaway.com/letters/letters.html"
+    },
+    {
+      "id": "munger",
+      "name": "查理．蒙格",
+      "about": "心理、商業與判斷",
+      "url": "https://www.rbcpa.com/wp-content/uploads/2017/01/Mungerspeech_june_95.pdf"
+    },
+    {
+      "id": "obama",
+      "name": "歐巴馬",
+      "about": "文學、歷史與社會議題",
+      "url": "https://www.obama.org/stories/obama-picks/"
+    },
+    {
+      "id": "oprah",
+      "name": "歐普拉",
+      "about": "小說、家庭與人生故事",
+      "url": "https://www.oprah.com/app/oprahs-book-club-book-list.html"
+    },
+    {
+      "id": "naval",
+      "name": "納瓦爾",
+      "about": "哲學、科學與人生選擇",
+      "url": "https://www.navalmanack.com/navals-recommended-reading"
+    },
+    {
+      "id": "grant",
+      "name": "亞當．格蘭特",
+      "about": "心理、工作與學習",
+      "url": "https://adamgrant.substack.com/"
+    },
+    {
+      "id": "waki",
+      "name": "瓦基",
+      "about": "中文閱讀、思考與生活",
+      "url": "https://readingoutpost.com/find-your-book/"
+    }
+  ],
+  "books": [
+    {
+      "bookId": 44,
+      "original": "Factfulness",
+      "why": "用數據檢查直覺，適合搭配新聞與產業資料閱讀。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "公開書評",
+          "source": "Gates Notes 書評",
+          "url": "https://www.gatesnotes.com/books/factfulness",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 118,
+      "original": "Educated",
+      "why": "從成長回憶錄思考家庭、教育與建立自己判斷的過程。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2018,
+          "kind": "年度書單",
+          "source": "Gates Notes 2018年終選書",
+          "url": "https://www.gatesnotes.com/holiday-books-2018",
+          "note": ""
+        },
+        {
+          "person": "obama",
+          "year": 2018,
+          "kind": "年度書單",
+          "source": "原文出版社核對歐巴馬2018書單",
+          "url": "https://global.penguinrandomhouse.com/announcements/becoming-tops-barack-obamas-favorite-books-of-2018-list/",
+          "note": "出版社2019年1月回顧2018書單，附本人原始貼文連結"
+        }
+      ]
+    },
+    {
+      "bookId": 125,
+      "original": "The Intelligent Investor",
+      "why": "適合建立投資風險與安全邊際觀念，不作為短線進出訊號。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2004,
+          "kind": "股東信",
+          "source": "波克夏2003年度股東信",
+          "url": "https://www.berkshirehathaway.com/letters/2003ltr.pdf",
+          "note": "2003年度股東信於2004年發布；PDF第20頁提到此書"
+        }
+      ]
+    },
+    {
+      "bookId": 18,
+      "original": "The Most Important Thing",
+      "why": "把風險、價格與市場情緒分開，對照自己的交易紀錄。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": null,
+          "kind": "出版社薦語",
+          "source": "原文出版社 PCA Publications",
+          "url": "https://www.poorcharliesalmanack.com/",
+          "note": "薦語原始發表年份未標明"
+        }
+      ]
+    },
+    {
+      "bookId": 148,
+      "original": "Influence",
+      "why": "辨認互惠、社會認同等說服機制，回看自己如何受到市場訊息影響。",
+      "mentions": [
+        {
+          "person": "munger",
+          "year": 1995,
+          "kind": "演講提及並肯定",
+          "source": "哈佛演講逐字稿，第三方存檔",
+          "url": "https://www.rbcpa.com/wp-content/uploads/2017/01/Mungerspeech_june_95.pdf",
+          "note": "逐字稿將演講日期標為約1995年6月；不是年度選書榜"
+        }
+      ]
+    },
+    {
+      "bookId": 344,
+      "original": "One Hundred Years of Solitude",
+      "why": "想拓展拉丁美洲文學時，可先試讀家族故事與敘事風格。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": 2004,
+          "kind": "讀書會選書",
+          "source": "Oprah 官方歷年讀書會名單",
+          "url": "https://www.oprah.com/oprahsbookclub/complete-list-of-oprahs-book-club-books/3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 335,
+      "original": "Anna Karenina",
+      "why": "透過人物關係讀社會與個人的拉扯，適合分段慢讀。",
+      "mentions": [
+        {
+          "person": "oprah",
+          "year": 2004,
+          "kind": "讀書會選書",
+          "source": "Oprah 官方歷年讀書會名單",
+          "url": "https://www.oprah.com/oprahsbookclub/complete-list-of-oprahs-book-club-books/3",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 90,
+      "original": "Sapiens",
+      "why": "建立人類歷史的整體框架，再與其他作者觀點對讀。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "推薦書目彙編",
+          "source": "《納瓦爾寶典》推薦閱讀",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "彙編頁標示2024更新；原推薦年份未註明"
+        }
+      ]
+    },
+    {
+      "bookId": 73,
+      "original": "Skin in the Game",
+      "why": "檢查提出建議的人是否承擔後果，適合辨認投資與工作中的誘因。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": 2018,
+          "kind": "推薦書目彙編",
+          "source": "《納瓦爾寶典》推薦閱讀",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 40,
+      "original": "The Black Swan",
+      "why": "思考少見事件與模型限制，避免把歷史常態當成未來保證。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "推薦書目彙編",
+          "source": "《納瓦爾寶典》推薦閱讀",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "彙編頁標示2024更新；原推薦年份未註明"
+        }
+      ]
+    },
+    {
+      "bookId": 65,
+      "original": "Antifragile",
+      "why": "從面對波動的方式切入，分辨哪些安排容易受傷、哪些能從變化學習。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "推薦書目彙編",
+          "source": "《納瓦爾寶典》推薦閱讀",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "彙編頁標示2024更新；原推薦年份未註明"
+        }
+      ]
+    },
+    {
+      "bookId": 29,
+      "original": "Poor Charlie's Almanack",
+      "why": "挑一篇演講練習反向思考，將觀點用在自己的判斷紀錄。",
+      "mentions": [
+        {
+          "person": "naval",
+          "year": null,
+          "kind": "推薦書目彙編",
+          "source": "《納瓦爾寶典》推薦閱讀",
+          "url": "https://www.navalmanack.com/navals-recommended-reading",
+          "note": "彙編頁標示2024更新；原推薦年份未註明"
+        },
+        {
+          "person": "buffett",
+          "year": null,
+          "kind": "出版社薦語",
+          "source": "原文出版社 PCA Publications",
+          "url": "https://www.poorcharliesalmanack.com/",
+          "note": "薦語原始發表年份未標明"
+        }
+      ]
+    },
+    {
+      "bookId": 17,
+      "original": "Four Thousand Weeks",
+      "why": "從有限時間出發，在工作、投資、旅行與休息之間安排取捨。",
+      "mentions": [
+        {
+          "person": "grant",
+          "year": null,
+          "kind": "出版社薦語",
+          "source": "Macmillan 原文出版社書頁",
+          "url": "https://us.macmillan.com/books/9780374159122/fourthousandweeks/",
+          "note": "薦語原始發表年份未標明；不是年度書單"
+        }
+      ]
+    },
+    {
+      "bookId": 3,
+      "original": "長期買進",
+      "why": "檢查長期資金配置，與短線交易分開訂規則。",
+      "mentions": [
+        {
+          "person": "waki",
+          "year": 2025,
+          "kind": "年度書單",
+          "source": "閱讀前哨站2025年度最愛",
+          "url": "https://readingoutpost.com/2025-favorite-books/",
+          "note": "書單年度為2025；頁面更新於2026年1月"
+        }
+      ]
+    }
+  ]
+}

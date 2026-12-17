@@ -13,6 +13,8 @@ const convert=window.OpenCC?.Converter({from:'tw',to:'cn'})||((s)=>s)
 const normalize=t=>convert(String(t).normalize('NFKC')).toLowerCase().replace(/[\s\p{P}]/gu,'')
 let globalData={books:[]};
 try{const r=await fetch('global.json');if(r.ok)globalData=await r.json()}catch{}
+let celebrityData={people:[],books:[]},celebrityLoadFailed=false;
+try{const r=await fetch('celebrities.json');if(!r.ok)throw Error();celebrityData=await r.json()}catch{celebrityLoadFailed=true}
 const guidance={
  '投資':'適合檢查選股依據、估值與企業品質。閱讀時把書中市場和台股制度分開比較。',
  '交易':'適合搭配交易紀錄表。先驗證方法的前提、交易成本和回撤。',
@@ -61,6 +63,11 @@ lead.push('共 '+books.length+' 部作品，包含原榜和已核對中文版本
 sets.push([...globalData.books.map(b=>b.id),...books.slice(0,120).map((b,i)=>i+1)]);
 lead.push('跨地區、語言與領域的中文選書庫。新增書目以微信讀書官方資料核對，含簡體版。地區指作者或作品的文化關聯，跨國作家可能不只一地；原文語言為策選資料。這是持續擴充的選書，不代表全球全部出版品或全球銷量排名。')
 sets.push([]);lead.push('全球代表性來源與推薦書，先核對中文版本再選讀。');
+const celebrityBooks=new Map(celebrityData.books.map(b=>[b.bookId,b]));
+const celebrityPeople=new Map(celebrityData.people.map(p=>[p.id,p]));
+sets.push([...celebrityBooks.keys()]);
+lead.push('先收錄8位人物、14本已核對的推薦作品，並非完整歷年書單。每本附來源及推薦類型；未註明推薦年份會如實標示。同書多人推薦合併顯示，原文推薦與中文版書頁分開。初始資料逐筆核對，尚未自動同步各人物的新推薦。');
+shelves[10].textContent='名人書單 ('+celebrityData.books.length+')';
 const labels=['紙本','電子書']
 const region=$('#region'),language=$('#language'),sort=$('#sort');
 for(const v of new Set(globalData.books.map(b=>b.region)))region.add(new Option(v,v));
@@ -98,6 +105,18 @@ for(const [name,categories] of topicGroups){
  $('#topics').append(button)
 }
 const topicMatches=b=>!topic||topicGroups.find(([name])=>name===topic)[1].includes(b.dataset.c);
+let celebrityPerson='';
+const celebrityPanel=document.createElement('div');celebrityPanel.id='celebrity-controls';celebrityPanel.hidden=true;
+celebrityPanel.innerHTML='<p class="topic-heading">跟誰找書？</p><div id="celebrity-people" role="group" aria-label="推薦人物"></div><p id="celebrity-person-info" class="hint"></p>';
+$('#lead').after(celebrityPanel);
+const celebrityMatches=b=>mode!==10||!celebrityPerson||celebrityBooks.get(+b.dataset.id)?.mentions.some(m=>m.person===celebrityPerson);
+for(const person of [{id:'',name:'全部人物'},...celebrityData.people]){
+ const button=document.createElement('button');button.type='button';button.dataset.person=person.id;
+ const count=person.id?celebrityData.books.filter(b=>b.mentions.some(m=>m.person===person.id)).length:celebrityData.books.length;
+ button.textContent=person.name+' ('+count+')';
+ button.onclick=()=>{celebrityPerson=person.id;shown=60;filter()};
+ $('#celebrity-people').append(button)
+}
 
 function status(msg=''){
  $('#mine').textContent='想讀清單 ('+picks.size+')'
@@ -127,6 +146,12 @@ function cells(i){
 }
 books.forEach((b,j)=>{
  const i=j+1;b.dataset.id=i
+ const celebrityBook=celebrityBooks.get(i);
+ if(celebrityBook){
+  const notes=document.createElement('div');notes.className='celebrity-notes';
+  notes.innerHTML='<p><strong>推薦紀錄</strong> · '+h(celebrityBook.original)+'</p><p class="hint">選讀提示：'+h(celebrityBook.why)+'</p>'+celebrityBook.mentions.map(m=>'<p><strong>'+h(celebrityPeople.get(m.person)?.name)+'</strong> · '+(m.year?h(m.year)+'年':'推薦年份未註明')+' · '+h(m.kind)+'<br><a class="source" href="'+h(m.url)+'" target="_blank" rel="noopener">'+h(m.source)+'</a>'+(m.note?'<br><span class="hint">'+h(m.note)+'</span>':'')+'</p>').join('')+'<p class="hint">推薦紀錄核對 '+h(celebrityData.checked)+'。下方通路為已收錄的中文版，未表示推薦者讀的是該中文版。</p>';
+  b.lastElementChild.append(notes)
+ }
  const wx=offers[i]?.find(x=>x[0]===8)
  const body=b.lastElementChild, left=b.querySelector('aside').parentElement
  const label=document.createElement('label');label.className='wish';label.innerHTML='<input type="checkbox">想讀'
@@ -141,6 +166,10 @@ books.forEach((b,j)=>{
 
 function filter(){
  let count=0;const word=normalize(q.value)
+ celebrityPanel.hidden=mode!==10;
+ for(const button of $('#celebrity-people').children){const selected=button.dataset.person===celebrityPerson;button.classList.toggle('on',selected);button.setAttribute('aria-pressed',String(selected))}
+ const person=celebrityPeople.get(celebrityPerson);
+ $('#celebrity-person-info').innerHTML=celebrityLoadFailed?'名人書單載入失敗，請重新整理。':person?h(person.about)+' · <a href="'+h(person.url)+'" target="_blank" rel="noopener">查看來源入口</a>':'按人物篩選，或搜尋書名、作者、推薦人。核對日期：'+h(celebrityData.checked);
  topicPanel.hidden=mode===9;
  for(const button of $('#topics').children){const selected=button.dataset.topic===topic;button.classList.toggle('on',selected);button.setAttribute('aria-pressed',String(selected))}
  if(mode!==9)$('#lead').textContent=topic?topic+'：從全部書庫按主題分類，可再用類型、書名與通路篩選。書目收錄不代表精選推薦。':lead[mode];
@@ -149,7 +178,8 @@ function filter(){
 
  let matches=active.filter(b=>{
  const id=+b.dataset.id
- return topicMatches(b)&&(!cat.value||cat.value===b.dataset.c)&&(!word||b.dataset.words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||(offers[id]||[]).some(selected))
+ const words=b.dataset.words+(mode===10?normalize(celebrityBooks.get(id)?.mentions.map(m=>celebrityPeople.get(m.person)?.name).join(' ')||''):'');
+ return celebrityMatches(b)&&topicMatches(b)&&(!cat.value||cat.value===b.dataset.c)&&(!word||words.includes(word))&&(!region.value||b.dataset.region===region.value)&&(!language.value||b.dataset.lang===language.value)&&(!(shop.value||fmt.value||priced.checked)||(offers[id]||[]).some(selected))
  })
  if(sort.value==='title')matches.sort((a,b)=>title(a).localeCompare(title(b),'zh-Hant'))
  if(sort.value==='region')matches.sort((a,b)=>(a.dataset.region||'').localeCompare(b.dataset.region||'','zh-Hant')||title(a).localeCompare(title(b),'zh-Hant'))
@@ -159,10 +189,13 @@ function filter(){
  const remaining=Math.max(0,matches.length-shown),more=$('#more')
  more.hidden=remaining===0;more.disabled=remaining===0
  more.textContent=remaining?'再顯示 '+Math.min(60,remaining)+' 本':'已顯示全部'
- $('#info').textContent=(topic?topic+' · ':'')+matches.length+' / '+active.filter(topicMatches).length+' 本符合條件'+(matches.length>shown?' · 已顯示 '+shown+' 本':'')+(matches.length?'':' · 請調整條件，未核實不代表無販售。')
+ $('#info').textContent=(topic?topic+' · ':'')+matches.length+' / '+active.filter(b=>topicMatches(b)&&celebrityMatches(b)).length+' 本符合條件'+(matches.length>shown?' · 已顯示 '+shown+' 本':'')+(matches.length?'':' · 請調整條件，未核實不代表無販售。')
  if(mode===7&&!picks.size)$('#info').textContent='先到書單勾選「想讀」，這裡就會顯示。'
 }
 function display(keep=false){
+ document.body.classList.toggle('celebrity-mode',mode===10);
+ celebrityPanel.hidden=mode!==10;
+ if(!keep)celebrityPerson='';
  if(!keep)topic='';
  topicPanel.hidden=mode===9;
  document.body.classList.toggle('radar-mode',mode===9)

@@ -31,3 +31,22 @@ for b in radar['books']:
  if b.get('chinese'):assert b.get('bookId') or b.get('chineseUrl','').startswith('https://')
 for n in radar.get('news',[]):assert n['source'] in source_ids and n['url'].startswith('https://')
 print('Radar validated',len(source_ids),'sources',len(radar['books']),'books')
+
+celebrities=json.loads(read('celebrities.json'))
+people={p['id'] for p in celebrities['people']}
+assert len(people)==len(celebrities['people'])==8
+known_books=set(range(1,121))|{b['id'] for b in g['books']}
+assert len({b['bookId'] for b in celebrities['books']})==len(celebrities['books'])
+represented=set()
+for b in celebrities['books']:
+ assert b['bookId'] in known_books and b['mentions'] and b['why']
+ assert len({m['person'] for m in b['mentions']})==len(b['mentions'])
+ for m in b['mentions']:
+  assert m['person'] in people and m['url'].startswith('https://')
+  assert m['source'] and m['kind']
+  assert m['year'] is None or 1900<=m['year']<=int(celebrities['checked'][:4])
+  if m['year'] is None: assert m['note']
+  represented.add(m['person'])
+assert represented==people
+print('Celebrity shelf validated',len(people),'people',len(celebrities['books']),'books')
+
