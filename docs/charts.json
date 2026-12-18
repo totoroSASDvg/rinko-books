@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-17",
+  "lastAttempt": "2026-12-18",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-17",
-      "lastSuccess": "2026-12-17",
+      "lastAttempt": "2026-12-18",
+      "lastSuccess": "2026-12-18",
       "status": "ok",
       "error": ""
     },
@@ -1694,8 +1694,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-17",
-      "lastSuccess": "2026-12-17",
+      "lastAttempt": "2026-12-18",
+      "lastSuccess": "2026-12-18",
       "status": "ok",
       "error": ""
     },
@@ -1710,7 +1710,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月10日 ～ 12月16日のベストセラー（來源未標年份，擷取日 2026-12-17）",
+          "period": "12月11日 ～ 12月17日のベストセラー（來源未標年份，擷取日 2026-12-18）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1752,27 +1752,27 @@
               }
             },
             {
-              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
-              "author": "背筋/町田そのこ",
+              "title": "萩原利久　３ｒｄ写真集「Ｃ」",
+              "author": "萩原利久/コザイリサ",
               "rank": 4,
               "position": 4,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
-              "isbn": "9784098021239",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
-              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784401623099",
+              "isbn": "9784401623099",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/44016/4401623096.jpg",
+              "workKey": "萩原利久3rd写真集c|萩原利久コザイリサ",
               "chinese": {
                 "status": "中文版本待核實"
               }
             },
             {
-              "title": "萩原利久　３ｒｄ写真集「Ｃ」",
-              "author": "萩原利久/コザイリサ",
+              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
+              "author": "背筋/町田そのこ",
               "rank": 5,
               "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784401623099",
-              "isbn": "9784401623099",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/44016/4401623096.jpg",
-              "workKey": "萩原利久3rd写真集c|萩原利久コザイリサ",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
+              "isbn": "9784098021239",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
+              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1804,36 +1804,10 @@
               }
             },
             {
-              "title": "パンどろぼうとさすらいラーメン",
-              "author": "柴田 ケイコ【著】",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
-              "isbn": "9784041174951",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
-              "workKey": "パンどろぼうとさすらいラーメン|柴田ケイコ著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "明るい暮らしの家計簿 〈２０２７年版〉",
-              "author": "ときわ総合サービス",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784887860940",
-              "isbn": "9784887860940",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48878/4887860943.jpg",
-              "workKey": "明るい暮らしの家計簿2027年版|ときわ総合サービス",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
               "title": "ボンボンドロップシールパーフェクトＢＯＯＫ公式ファンブック 〈２〉 - 限定いちごチョコボンボンつき ＡＳＡＨＩ　ＯＲＩＧＩＮＡＬ",
               "author": "朝日新聞出版",
-              "rank": 10,
-              "position": 10,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784022727718",
               "isbn": "9784022727718",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40227/4022727713.jpg",
@@ -1841,12 +1815,38 @@
               "chinese": {
                 "status": "中文版本待核實"
               }
+            },
+            {
+              "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
+              "author": "",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
+              "isbn": "9784838758586",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
+              "workKey": "ananspecialeditionno2524magazinehousemook|",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "パンどろぼうとさすらいラーメン",
+              "author": "柴田 ケイコ【著】",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
+              "isbn": "9784041174951",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
+              "workKey": "パンどろぼうとさすらいラーメン|柴田ケイコ著",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
             }
           ]
         }
       ],
-      "lastAttempt": "2026-12-17",
-      "lastSuccess": "2026-12-17",
+      "lastAttempt": "2026-12-18",
+      "lastSuccess": "2026-12-18",
       "status": "ok",
       "error": ""
     },
@@ -1996,10 +1996,10 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-17",
+      "lastAttempt": "2026-12-18",
       "lastSuccess": "2026-12-17",
-      "status": "ok",
-      "error": ""
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "water",
@@ -2151,10 +2151,10 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-17",
+      "lastAttempt": "2026-12-18",
       "lastSuccess": "2026-12-17",
-      "status": "ok",
-      "error": ""
+      "status": "failed",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ]
 }
