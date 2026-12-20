@@ -1528,5 +1528,265 @@
     "year": 2026,
     "kind": "作者本人新作",
     "note": "推薦者自己的新書，原文以 Some Bald Guy 自稱。"
+  },
+  {
+    "person": "gates",
+    "original": "The Body: A Guide for Occupants",
+    "author": "Bill Bryson",
+    "year": 2026,
+    "kind": "年終書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+    "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "Profits, Prophets, Coaches, and Kings: (When) Do Leaders Matter?",
+    "author": "Jared Diamond",
+    "year": 2026,
+    "kind": "年終書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+    "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "Steve Jobs in Exile: The Untold Story of NeXT and the Remaking of an American Visionary",
+    "author": "Geoffrey Cain",
+    "year": 2026,
+    "kind": "年終書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+    "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "Theo of Golden",
+    "author": "Allen Levi",
+    "year": 2026,
+    "kind": "年終書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+    "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "The Correspondent",
+    "author": "Virginia Evans",
+    "year": 2026,
+    "kind": "年終書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+    "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "Culpability",
+    "author": "Bruce Holsinger",
+    "year": 2026,
+    "kind": "夏季書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer-best-2026",
+    "note": "2026-07-17夏季綜合清單；僅收3本書，不將電視影集 The Pitt 收入書目。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "1929: Inside the Greatest Crash in Wall Street History—And How It Shattered a Nation",
+    "author": "Andrew Ross Sorkin",
+    "year": 2026,
+    "kind": "夏季書單",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer-best-2026",
+    "note": "2026-07-17夏季綜合清單；僅收3本書，不將電視影集 The Pitt 收入書目。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "gates",
+    "original": "Gray Matters: A Biography of Brain Surgery",
+    "author": "Theodore H. Schwartz",
+    "year": 2026,
+    "kind": "夏季有聲書推薦",
+    "url": "https://www.gatesnotes.com/books/reading-lists/reader/summer-best-2026",
+    "note": "2026-07-17夏季綜合清單；僅收3本書，不將電視影集 The Pitt 收入書目。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "Dedicated",
+    "author": "Pete Davis",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "Fear Less",
+    "author": "Pippa Grange",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "Noise",
+    "author": "Daniel Kahneman, Olivier Sibony, and Cass Sunstein",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "The Extended Mind",
+    "author": "Annie Murphy Paul",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "The Promises of Giants",
+    "author": "John Amaechi",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "The Heart of Business",
+    "author": "Hubert Joly",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "How to Change",
+    "author": "Katy Milkman",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "Subtract",
+    "author": "Leidy Klotz",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "Digital Body Language",
+    "author": "Erica Dhawan",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "The Way Out",
+    "author": "Peter T. Coleman",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "All In",
+    "author": "Billie Jean King",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "grant",
+    "original": "In the Heights",
+    "author": "Lin-Manuel Miranda, Quiara Alegría Hudes, and Jeremy McCarter",
+    "year": 2021,
+    "kind": "本人署名夏季新書推薦",
+    "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+    "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "buffett",
+    "original": "The Little Book of Common Sense Investing",
+    "author": "John C. Bogle",
+    "year": 2015,
+    "kind": "股東信推薦",
+    "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=18",
+    "note": "2014會計年度股東信，2015發布；印刷頁19明確建議大小投資者閱讀。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "buffett",
+    "original": "Limping on Water",
+    "author": "Phil Beuth",
+    "year": 2016,
+    "kind": "股東信推薦",
+    "url": "https://www.berkshirehathaway.com/letters/2015ltr.pdf#page=27",
+    "note": "2015會計年度股東信，2016發布；印刷頁27，推薦透過Tom Murphy等人的經歷學習。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "buffett",
+    "original": "Warren Buffett’s Ground Rules",
+    "author": "Jeremy C. Miller",
+    "year": 2016,
+    "kind": "股東信推薦",
+    "url": "https://www.berkshirehathaway.com/letters/2015ltr.pdf#page=27",
+    "note": "2015會計年度股東信，2016發布；印刷頁27明確稱投資理論與實務讀者會喜歡；作者為Jeremy Miller，不是巴菲特本人著作。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "buffett",
+    "original": "Common Stocks and Uncommon Profits",
+    "author": "Philip A. Fisher",
+    "year": 2004,
+    "kind": "股東會推薦",
+    "url": "https://buffett.cnbc.com/video/2004/05/01/buffett-on-phil-fisher-those-two-books-were-terrific-books.html",
+    "note": "2004-05-01股東會原始錄影存檔；CNBC片段頁明確列出巴菲特稱許的兩部Fisher著作，不把同場蒙格發言混歸巴菲特。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "buffett",
+    "original": "Paths to Wealth Through Common Stocks",
+    "author": "Philip A. Fisher",
+    "year": 2004,
+    "kind": "股東會推薦",
+    "url": "https://buffett.cnbc.com/video/2004/05/01/buffett-on-phil-fisher-those-two-books-were-terrific-books.html",
+    "note": "2004-05-01股東會原始錄影存檔；CNBC片段頁明確列出巴菲特稱許的兩部Fisher著作，不把同場蒙格發言混歸巴菲特。",
+    "verified": "2026-12-20"
+  },
+  {
+    "person": "oprah",
+    "original": "Solace in Winter",
+    "author": "Mary Lawson",
+    "year": 2026,
+    "kind": "歐普拉書會選書",
+    "url": "https://www.oprahdaily.com/entertainment/books/a74324987/oprah-book-club-solace-winter/",
+    "note": "官方公告2026-11-10；第126次書會選書，與未逐本標年份的總表分開保存。",
+    "verified": "2026-12-20"
   }
 ]

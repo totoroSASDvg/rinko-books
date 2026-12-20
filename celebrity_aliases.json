@@ -553,5 +553,46 @@
     ],
     "bookId": 589,
     "evidence": "https://weread.qq.com/web/bookDetail/c4e329305c760bc4e6d94a0"
+  },
+  {
+    "originals": [
+      "1929",
+      "1929: Inside the Greatest Crash in Wall Street History—And How It Shattered a Nation"
+    ],
+    "authorMatch": "Andrew Ross Sorkin",
+    "workKey": "1929-andrew-ross-sorkin",
+    "evidence": "https://www.gatesnotes.com/books/reading-lists/reader/summer-best-2026"
+  },
+  {
+    "originals": [
+      "The Body: A Guide for Occupants"
+    ],
+    "bookId": 590,
+    "evidence": "https://weread.qq.com/web/bookDetail/ef6321d0813ab8cf4g011fa3",
+    "editionNote": "已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "Noise"
+    ],
+    "bookId": 34,
+    "evidence": "https://weread.qq.com/web/bookDetail/d33327e0726c18a9d335459",
+    "editionNote": "已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "The Little Book of Common Sense Investing"
+    ],
+    "bookId": 39,
+    "evidence": "https://www.sanmin.com.tw/product/index/007079462",
+    "editionNote": "三民書目列明原文The Little Book of Common Sense Investing、作者John C. Bogle及寰宇出版，沿用39號《約翰柏格投資常識》；推薦對應作品，不代表讀過此增訂版。"
+  },
+  {
+    "originals": [
+      "Warren Buffett’s Ground Rules"
+    ],
+    "bookId": 591,
+    "evidence": "https://weread.qq.com/web/bookDetail/d6232430716aec97d620a10",
+    "editionNote": "已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
   }
 ]

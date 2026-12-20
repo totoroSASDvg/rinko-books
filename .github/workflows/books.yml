@@ -58,8 +58,10 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: python3 celebrity_refresh.py
-      - name: Validate catalog
-        run: python3 validate.py
+      - name: Validate catalog and source parsers
+        run: |
+          python3 -m unittest discover -s tests
+          python3 validate.py
       - name: Save price history
         if: github.event_name != 'push'
         run: |
@@ -86,4 +88,5 @@ jobs:
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v4
+
 

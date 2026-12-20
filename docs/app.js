@@ -170,7 +170,7 @@ const celebrityMatches=b=>mode!==10||!celebrityPerson||celebrityBooks.get(+b.dat
 for(const person of [{id:'',name:'全部人物'},...celebrityData.people]){
  const button=document.createElement('button');button.type='button';button.dataset.person=person.id;
  const count=person.id?celebrityData.books.filter(b=>b.mentions.some(m=>m.person===person.id)).length:celebrityData.books.length;
- const allCount=new Set(celebrityHistory.books.filter(b=>!person.id||b.person===person.id).map(b=>b.bookId?'book:'+b.bookId:normalize(b.original))).size;button.textContent=person.name+' ('+count+' 中文／'+allCount+' 部)';
+ const allCount=new Set(celebrityHistory.books.filter(b=>!person.id||b.person===person.id).map(b=>b.bookId?'book:'+b.bookId:(b.workKey||normalize(b.original)))).size;button.textContent=person.name+' ('+count+' 中文／'+allCount+' 部)';
  button.onclick=()=>{celebrityPerson=person.id;shown=60;filter()};
  $('#celebrity-people').append(button)
 }
@@ -237,9 +237,9 @@ function filter(){
  if(mode===10){
  const history=celebrityHistory.books.filter(b=>(!celebrityPerson||b.person===celebrityPerson)&&(!word||normalize(b.original+' '+b.author+' '+(celebrityPeople.get(b.person)?.name||'')+' '+(b.bookId?title(books[b.bookId-1]):'')).includes(word)));
  const sources=celebrityHistory.sources.filter(s=>!celebrityPerson||s.id===celebrityPerson);
- const grouped=new Map();for(const b of history){const k=b.bookId?'book:'+b.bookId:normalize(b.original);const a=grouped.get(k)||{...b,records:[]};a.records.push(b);if(b.bookId)a.bookId=b.bookId;grouped.set(k,a)}
+ const grouped=new Map();for(const b of history){const k=b.bookId?'book:'+b.bookId:(b.workKey||normalize(b.original));const a=grouped.get(k)||{...b,records:[]};a.records.push(b);if(b.bookId)a.bookId=b.bookId;grouped.set(k,a)}
  const chineseTitle=b=>b.bookId?title(books[b.bookId-1]):b.chinese?.title||'';
- historyPanel.innerHTML='<summary>展開全部推薦紀錄：'+grouped.size+' 部（含原文與待核實中文）</summary><p class="hint">'+h(celebrityHistory.schedule||'')+'。下方主書架顯示已核實中文的 '+(celebrityPerson?celebrityData.books.filter(b=>b.mentions.some(m=>m.person===celebrityPerson)).length:celebrityData.books.length)+' 本；原文紀錄保留在此。此處按作品合併，可能有同一本在不同年份獲選。</p>'+sources.map(s=>'<p class="hint"><strong>'+h(celebrityPeople.get(s.id)?.name)+'</strong> · '+h(s.scope)+'<br>最近成功 '+h(s.lastSuccess||'尚未成功自動擷取')+' · 最近嘗試 '+h(s.lastAttempt||'')+(s.status==='failed'?' · 本次擷取失敗，保留既有紀錄':'')+'</p>').join('')+'<ol>'+[...grouped.values()].sort((a,b)=>Number(Boolean(chineseTitle(b)))-Number(Boolean(chineseTitle(a)))).map(b=>'<li><strong>'+h(chineseTitle(b)||b.original)+'</strong>'+(chineseTitle(b)?'<br><span class="hint">'+h(b.original)+'</span>':'')+'<br><span class="hint">'+h(b.author||'作者待核對')+' · '+h(b.status)+(b.editionNote?' · '+h(b.editionNote):'')+'</span><br>'+b.records.map(r=>'<a class="source" href="'+h(r.url)+'" target="_blank" rel="noopener">'+h(celebrityPeople.get(r.person)?.name)+' · '+h(r.year||'年份未註明')+' · '+h(r.kind)+'</a>').join('<br>')+'</li>').join('')+'</ol>';
+ historyPanel.innerHTML='<summary>展開全部推薦紀錄：'+grouped.size+' 部（含原文與待核實中文）</summary><p class="hint">'+h(celebrityHistory.schedule||'')+'。下方主書架顯示已核實中文的 '+(celebrityPerson?celebrityData.books.filter(b=>b.mentions.some(m=>m.person===celebrityPerson)).length:celebrityData.books.length)+' 本；原文紀錄保留在此。此處按作品合併，可能有同一本在不同年份獲選。</p>'+sources.map(s=>'<p class="hint"><strong>'+h(celebrityPeople.get(s.id)?.name)+'</strong> · '+h(s.scope)+'<br>最近成功 '+h(s.lastSuccess||'尚未成功自動擷取')+' · 最近嘗試 '+h(s.lastAttempt||'')+(s.status==='failed'?' · 本次擷取失敗，保留既有紀錄':s.status==='partial'?' · 部分來源未擷取成功，保留既有紀錄':'')+(s.manualChecked?'<br>人工原始來源核對 '+h(s.manualChecked)+' · '+h(s.manualScope||''):'')+'</p>').join('')+'<ol>'+[...grouped.values()].sort((a,b)=>Number(Boolean(chineseTitle(b)))-Number(Boolean(chineseTitle(a)))).map(b=>'<li><strong>'+h(chineseTitle(b)||b.original)+'</strong>'+(chineseTitle(b)?'<br><span class="hint">'+h(b.original)+'</span>':'')+'<br><span class="hint">'+h(b.author||'作者待核對')+' · '+h(b.status)+(b.editionNote?' · '+h(b.editionNote):'')+'</span><br>'+b.records.map(r=>'<a class="source" href="'+h(r.url)+'" target="_blank" rel="noopener">'+h(celebrityPeople.get(r.person)?.name)+' · '+h(r.year||'年份未註明')+' · '+h(r.kind)+'</a>'+(r.note?'<br><span class="hint">'+h(r.note)+'</span>':'')).join('<br>')+'</li>').join('')+'</ol>';
 }
  topicPanel.hidden=mode===9||mode===11;
  for(const button of $('#topics').children){const selected=button.dataset.topic===topic;button.classList.toggle('on',selected);button.setAttribute('aria-pressed',String(selected))}
@@ -365,4 +365,5 @@ await reload()
 setInterval(()=>{if(!document.hidden&&mode!==7)reload()},1800000)
 
 })().catch(e=>{document.getElementById('updated').textContent='書架資料載入失敗，請重新整理';console.error(e)})
+
 

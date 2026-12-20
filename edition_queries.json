@@ -482,5 +482,45 @@
     "authorMatch": "莫里森",
     "category": "文學",
     "region": "美國"
+  },
+  {
+    "original": "The Body: A Guide for Occupants",
+    "aliases": [
+      "人体简史"
+    ],
+    "authorMatch": "布莱森|Bryson",
+    "category": "健康",
+    "region": "英國",
+    "originalLanguage": "英語"
+  },
+  {
+    "original": "Noise",
+    "aliases": [
+      "噪声"
+    ],
+    "authorMatch": "卡尼曼|Kahneman",
+    "category": "思考",
+    "region": "美國",
+    "originalLanguage": "英語"
+  },
+  {
+    "original": "The Little Book of Common Sense Investing",
+    "aliases": [
+      "长赢投资"
+    ],
+    "authorMatch": "博格|Bogle",
+    "category": "投資",
+    "region": "美國",
+    "originalLanguage": "英語"
+  },
+  {
+    "original": "Warren Buffett’s Ground Rules",
+    "aliases": [
+      "巴菲特致股东的信：投资原则篇"
+    ],
+    "authorMatch": "米勒|Miller",
+    "category": "投資",
+    "region": "美國",
+    "originalLanguage": "英語"
   }
 ]

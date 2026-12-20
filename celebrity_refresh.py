@@ -12,6 +12,7 @@ from charts_refresh import norm,core
 ROOT=Path(__file__).resolve().parent
 TODAY=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat()
 CACHE=ROOT/'.celebrity-cache';CACHE.mkdir(exist_ok=True)
+WARNINGS={} # Per-source partial fetch failures; never erase the last good snapshot.
 LOCAL={} # Used only by offline parser tests and the initial verified import.
 def fetch(url):
  if url in LOCAL:return Path(LOCAL[url]).read_text()
@@ -90,19 +91,49 @@ def waki(url):
  if not rows:raise ValueError('No annual book lists')
  return rows
 
+def numbered_books(body,link,year):
+ # Only numbered title/author lines inside the article, never sidebar links.
+ rows=[]
+ for p in BeautifulSoup(body,'html.parser').select('p,h2,h3,li'):
+  m=re.match(r'\d+[.)]\s*(.+?)\s+by\s+(.+?)(?:\s*\(|$)',txt(p))
+  if m:
+   author=m[2].strip()
+   own=bool(re.search(r'Adam Grant|Some Bald Guy',author,re.I))
+   rows.append(record(m[1].strip(),author,link,year,'作者本人新作' if own else '新書推薦',
+    '推薦者自己的著作，不當作對其他作者的獨立推薦。' if own else ''))
+ return rows
+
 def grant(url):
- # Public Substack RSS: only numbered book recommendations are accepted.
  import xml.etree.ElementTree as ET
- root=ET.fromstring(fetch(url));rows=[]
- for item in root.findall('.//item'):
-  title=item.findtext('title','');link=item.findtext('link','')
-  if not re.search(r'\bbooks?\b',title,re.I):continue
-  body=item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded','') or item.findtext('description','')
-  year=re.search(r'20\d{2}',item.findtext('pubDate',''));year=int(year[0]) if year else None
-  for p in BeautifulSoup(body,'html.parser').select('p,h2,h3'):
-   m=re.match(r'\d+\.\s*(.+?)\s+by\s+(.+?)(?:\s*\(|$)',txt(p))
-   if m:rows.append(record(m[1],m[2],link,year,'新書推薦'))
- if not rows:raise ValueError('No numbered book recommendations in current RSS')
+ rows=[];errors=[];links=set()
+ try:
+  root=ET.fromstring(fetch(url))
+  for item in root.findall('.//item'):
+   if not re.search(r'\bbooks?\b',item.findtext('title',''),re.I):continue
+   link=item.findtext('link','')
+   body=item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded','') or item.findtext('description','')
+   year=re.search(r'20\d{2}',item.findtext('pubDate',''));year=int(year[0]) if year else None
+   parsed=numbered_books(body,link,year);rows.extend(parsed)
+   if not parsed and link:links.add(link)
+  if not rows:errors.append('RSS 未提供可辨識的逐本書單')
+ except Exception as e:errors.append('RSS: '+str(e))
+ # Public archive is a separate fallback, not a replacement success for a failed RSS.
+ if errors or links:
+  try:
+   archive=BeautifulSoup(fetch('https://adamgrant.substack.com/archive'),'html.parser')
+   for a in archive.select('a[href]'):
+    link=urljoin(url,a['href'])
+    if link.startswith('https://adamgrant.substack.com/p/') and re.search(r'\bbooks?\b',txt(a),re.I):links.add(link)
+  except Exception as e:errors.append('公開 archive: '+str(e))
+  for link in sorted(links):
+   try:
+    page=BeautifulSoup(fetch(link),'html.parser');body=page.select_one('.body.markup') or page.select_one('.available-content')
+    date=page.select_one('time[datetime]');year=int(date['datetime'][:4]) if date else None
+    if not body or year is None:raise ValueError('缺少文章正文或發表年份')
+    rows.extend(numbered_books(str(body),link,year))
+   except Exception as e:errors.append(link+': '+str(e))
+ if not rows:raise ValueError('; '.join(errors)[:600] or 'No numbered book recommendations')
+ if errors:WARNINGS['grant']=errors
  return rows
 
 def munger(url):
@@ -110,7 +141,7 @@ def munger(url):
  # The publisher's accessible table uses title / author / publisher columns.
  for tr in s.select('tr'):
   cols=tr.select('td')
-  if len(cols)>=2 and txt(cols[0]):rows.append(record(txt(cols[0]),txt(cols[1]),url,kind='《窮查理的普通常識》推薦閱讀附錄'))
+  if len(cols)>=2 and txt(cols[0]):rows.append(record(txt(cols[0]),txt(cols[1]),url,kind='蒙格與編者考夫曼共同列名的附錄選書',note='出版社附錄署名 Charlie Munger and Peter Kaufman；不等同逐本有蒙格本人獨立背書。'))
  if not rows:
   # Public client bundle embeds the publisher's RecommendedReading component.
   for script in s.select('script[src]'):
@@ -124,31 +155,59 @@ def munger(url):
  if len(rows)<20:raise ValueError('Publisher reading appendix incomplete')
  return rows
 
+def gates_page(body,link,year,kind):
+ s=BeautifulSoup(body,'html.parser')
+ # Dynamic reader may contain many other articles. Refuse an unscoped document.
+ article=s.select_one('main article') or s.select_one('article')
+ if not article:
+  main=s.select_one('main')
+  if main and len(main.select('h1'))==1:article=main
+ if not article:raise ValueError('動態頁未提供可界定的文章正文；保留人工核實資料')
+ rows=[]
+ for p in article.select('p,h2,h3,li'):
+  text=txt(p);m=re.match(r'Best (?:Fiction|Nonfiction|Listen):\s*(.+?),?\s+by\s+(.+?)\.?$',text,re.I)
+  if not m:
+   # Official seasonal lists put title + author together in the leading link.
+   a=p.find('a',recursive=False) or p.find('strong',recursive=False)
+   lead=txt(a) if a else text if p.name in ['h2','h3'] else ''
+   m=re.match(r'(?:\d+[.)]\s*)?(.+?),?\s+by\s+(.+?)\.?$',lead,re.I)
+  if m:rows.append(record(m[1].rstrip(','),m[2],link,year,kind))
+ if not rows:raise ValueError('No explicitly identified book title/author lines')
+ return rows
+
 def gates(url):
- # New official seasonal pages discovered from the reading-list hub. Keep original
- # titles as candidates only when the page provides an explicit book heading.
- s=BeautifulSoup(fetch(url),'html.parser');links={urljoin(url,a['href']) for a in s.select('a[href]') if re.search(r'(?:summer|holiday)[-_](?:books|list)[-_]?20\d{2}',a['href'])};rows=[]
+ errors=[];links=set();rows=[]
+ try:
+  s=BeautifulSoup(fetch(url),'html.parser')
+  links={urljoin(url,a['href']) for a in s.select('a[href]') if re.search(r'(?:summer|holiday)[-_](?:books|list|best)[-_]?20\d{2}',a['href'])}
+  if not links:errors.append('官方入口為動態空殼，無季節書單連結')
+ except Exception as e:errors.append('官方入口: '+str(e))
+ # Retry individually verified recent URLs even when the JS-driven hub is empty.
+ seed=json.loads((ROOT/'celebrity_history_seed.json').read_text())
+ links.update(r['url'] for r in seed if r['person']=='gates' and (r.get('year') or 0)>=int(TODAY[:4])-1 and '/reading-lists/reader/' in r['url'])
  for link in sorted(links):
-  year=int(re.search(r'20\d{2}',link)[0]);p=BeautifulSoup(fetch(link),'html.parser')
-  for h in p.select('main h2,main h3,article h2,article h3'):
-   t=txt(h);m=re.match(r'(?:\d+[.)]\s*)?(.+?)\s+by\s+(.+)',t,re.I)
-   if m:rows.append(record(m[1],m[2],link,year,'夏季書單' if 'summer' in link else '年終書單'))
- if not rows:raise ValueError('No newly parseable seasonal book headings')
+  try:
+   year=int(re.search(r'20\d{2}',link)[0])
+   rows.extend(gates_page(fetch(link),link,year,'夏季書單' if 'summer' in link else '年終書單'))
+  except Exception as e:errors.append(link+': '+str(e))
+ if not rows:raise ValueError('; '.join(errors)[:600] or 'No seasonal book pages')
+ if errors:WARNINGS['gates']=errors
  return rows
 
 SOURCES=[
- dict(id='gates',url='https://www.gatesnotes.com/books/reading-lists',scope='2018–2025 夏季與年終書單；並檢查官方季節書單入口',parser=gates),
- dict(id='buffett',url='https://www.berkshirehathaway.com/letters/letters.html',scope='已核對股東信與出版社推薦；股東會歷年書單仍需補核',parser=None),
+ dict(id='gates',url='https://www.gatesnotes.com/books/reading-lists',scope='2018–2025 季節書單及已核實的2026夏季3本／年終5本；動態入口失敗保留人工核實資料',parser=gates),
+ dict(id='buffett',url='https://www.berkshirehathaway.com/letters/letters.html',scope='已核對股東信、出版社及2004股東會具體推薦；未涵蓋全部歷年股東會',parser=None),
  dict(id='munger',url='https://stripe.press/poor-charlies-almanack/recommended-reading',scope='出版社推薦閱讀附錄；另保留已核對演講推薦',parser=munger),
  dict(id='obama',url='https://www.obama.org/stories/obama-picks/',scope='基金會入口所列夏季與年度書單；不含入口未連結的舊年',parser=obama),
  dict(id='oprah',url='https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/',scope='官方書會總表；以逐本成功擷取數為準',parser=oprah),
  dict(id='naval',url='https://www.navalmanack.com/navals-recommended-reading',scope='公開版「Books」區；不包含 Blogs／Other Recommendations',parser=naval),
- dict(id='grant',url='https://adamgrant.substack.com/feed',scope='公開電子報書單與已核對歷史清單；付費或無法擷取文章未宣稱齊全',parser=grant),
+ dict(id='grant',url='https://adamgrant.substack.com/feed',scope='公開RSS及archive備援；另核實2021本人署名書單，未涵蓋付費或全部歷年文章',parser=grant),
  dict(id='waki',url='https://readingoutpost.com/tag/yearly-favorite/',scope='年度最愛選書分類；其他專家受訪推薦不歸到瓦基本人',parser=waki)]
 
-def run(force=False):
+def run(force=False, refresh_sources=True):
  p=ROOT/'docs/celebrity-history.json';data=json.loads(p.read_text()) if p.exists() else dict(books=[],sources=[])
- if not force and data.get('lastAttempt') and (datetime.date.fromisoformat(TODAY)-datetime.date.fromisoformat(data['lastAttempt'])).days<7:return
+ if refresh_sources and not force and data.get('lastAttempt') and (datetime.date.fromisoformat(TODAY)-datetime.date.fromisoformat(data['lastAttempt'])).days<7:return
+ WARNINGS.clear()
  old={s['id']:s for s in data['sources']};allrows=data['books'];keys={(r['person'],core(r['original']),r['year'],r['url']) for r in allrows}
  def add(person,row):
   key=(person,core(row['original']),row['year'],row['url'])
@@ -169,17 +228,24 @@ def run(force=False):
    person=row['person'];add(person,{k:v for k,v in row.items() if k!='person'})
  def update(source):
   src={k:v for k,v in source.items() if k!='parser'};prev=old.get(src['id'],{})
+  for k in ('manualChecked','manualScope'):
+   if k in prev:src[k]=prev[k]
   try:
    if source['parser'] is None:
     # Historical scope is explicit; changes to the archive are detected by checksum.
     body=fetch(src['url']);digest=hashlib.sha256(body.encode()).hexdigest()
     src.update(archiveChanged=bool(prev.get('digest') and digest!=prev['digest']),digest=digest)
     rows=[];status='archive-checked'
-   else:rows=source['parser'](src['url']);status='ok'
-   src.update(lastAttempt=TODAY,lastSuccess=TODAY,status=status,error='');return src,rows
+   else:
+    rows=source['parser'](src['url']);status='partial' if WARNINGS.get(src['id']) else 'ok'
+   src.update(lastAttempt=TODAY,lastSuccess=TODAY,status=status,error='; '.join(WARNINGS.get(src['id'],[]))[:500]);return src,rows
   except Exception as e:
-   src.update(lastAttempt=TODAY,lastSuccess=prev.get('lastSuccess'),status='failed',error=type(e).__name__+': '+str(e)[:180]);return src,[]
- with cf.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(update,SOURCES))
+   for k in ('digest','archiveChanged'):
+    if k in prev:src[k]=prev[k]
+   src.update(lastAttempt=TODAY,lastSuccess=prev.get('lastSuccess'),status='failed',error=type(e).__name__+': '+str(e)[:500]);return src,[]
+ if refresh_sources:
+  with cf.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(update,SOURCES))
+ else:results=[(dict(old[s['id']]),[]) for s in SOURCES]
  for src,rows in results:
   for row in rows:add(src['id'],row)
  # Verified title aliases only. A match never derives a Chinese title by translation.
@@ -188,8 +254,8 @@ def run(force=False):
  for row in allrows:
   row['bookId']=row.get('bookId') or original_ids.get(core(row['original']))
   for a in aliases:
-   if core(row['original']) in [core(t) for t in a['originals']]:
-    row['bookId']=a.get('bookId',row['bookId']);row['chinese']=a.get('chinese');row['editionNote']=a.get('editionNote','');break
+   if core(row['original']) in [core(t) for t in a['originals']] and (not a.get('authorMatch') or re.search(a['authorMatch'],row['author'],re.I)):
+    row['workKey']=a.get('workKey',row.get('workKey'));row['bookId']=a.get('bookId',row['bookId']);row['chinese']=a.get('chinese');row['editionNote']=a.get('editionNote','');break
   if row.get('bookId'):row['status']='已核實中文版'
   elif row.get('chinese'):row['status']='中文書名已確認，出版版本待核實'
   elif row['person']=='waki' and re.search('[\u4e00-\u9fff]',row['original']):row['status']='中文原始選書，版次待核實'
@@ -204,13 +270,14 @@ def run(force=False):
  # reconstructed English alias copied from the shared book shelf.
  clean=[];seen_records=set()
  for row in sorted(allrows,key=lambda r: 0 if r['person']=='waki' and re.search('[\u4e00-\u9fff]',r['original']) else 1):
-  key=(row['person'],('id:'+str(row['bookId'])) if row.get('bookId') else core(row['original']),row['year'],row['url'])
+  key=(row['person'],('id:'+str(row['bookId'])) if row.get('bookId') else row.get('workKey') or core(row['original']),row['year'],row['url'])
   if key not in seen_records:clean.append(row);seen_records.add(key)
  allrows=clean
  for src,_ in results:
-  rows=[r for r in allrows if r['person']==src['id']];src['works']=len({('id:'+str(r['bookId'])) if r.get('bookId') else core(r['original']) for r in rows});src['chineseWorks']=len({r['bookId'] for r in rows if r.get('bookId')});print(src['id'],src['status'],src['works'],src['chineseWorks'],flush=True)
+  rows=[r for r in allrows if r['person']==src['id']];src['works']=len({('id:'+str(r['bookId'])) if r.get('bookId') else r.get('workKey') or core(r['original']) for r in rows});src['chineseWorks']=len({r['bookId'] for r in rows if r.get('bookId')});print(src['id'],src['status'],src['works'],src['chineseWorks'],flush=True)
  celebs['checked']=TODAY
  (ROOT/'docs/celebrities.json').write_text(json.dumps(celebs,ensure_ascii=False,indent=2)+'\n')
- data.update(lastAttempt=TODAY,schedule='每週檢查公開來源；失敗保留前次紀錄',books=allrows,sources=[s for s,_ in results])
+ data.update(lastAttempt=TODAY if refresh_sources else data.get('lastAttempt'),schedule='每週檢查公開來源；失敗保留前次紀錄',books=allrows,sources=[s for s,_ in results])
  p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':run()
+

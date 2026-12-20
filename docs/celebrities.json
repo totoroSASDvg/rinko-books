@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-20",
   "people": [
     {
       "id": "gates",
@@ -1810,6 +1810,66 @@
           "source": "原始推薦書單",
           "url": "https://www.navalmanack.com/navals-recommended-reading",
           "note": "來源頁標示 Updated 2024；此為清單更新年，並非每本推薦年份。"
+        }
+      ]
+    },
+    {
+      "bookId": 34,
+      "original": "Noise",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "grant",
+          "year": 2021,
+          "kind": "本人署名夏季新書推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.weforum.org/stories/leadership/here-are-12-new-leadership-book-recommendations-to-read-this-summer",
+          "note": "2021-05-21；WEF刊載Adam Grant本人署名文章，註明原刊LinkedIn；不是WEF編輯獨立選書。 已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
+        }
+      ]
+    },
+    {
+      "bookId": 590,
+      "original": "The Body: A Guide for Occupants",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2026,
+          "kind": "年終書單",
+          "source": "原始推薦書單",
+          "url": "https://www.gatesnotes.com/books/reading-lists/reader/holiday-books-2026",
+          "note": "2026年官方年終書單的5本；內文其他提及不列為本次選書。 已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
+        }
+      ]
+    },
+    {
+      "bookId": 39,
+      "original": "The Little Book of Common Sense Investing",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2015,
+          "kind": "股東信推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf#page=18",
+          "note": "2014會計年度股東信，2015發布；印刷頁19明確建議大小投資者閱讀。 三民書目列明原文The Little Book of Common Sense Investing、作者John C. Bogle及寰宇出版，沿用39號《約翰柏格投資常識》；推薦對應作品，不代表讀過此增訂版。"
+        }
+      ]
+    },
+    {
+      "bookId": 591,
+      "original": "Warren Buffett’s Ground Rules",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "buffett",
+          "year": 2016,
+          "kind": "股東信推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.berkshirehathaway.com/letters/2015ltr.pdf#page=27",
+          "note": "2015會計年度股東信，2016發布；印刷頁27明確稱投資理論與實務讀者會喜歡；作者為Jeremy Miller，不是巴菲特本人著作。 已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
         }
       ]
     }

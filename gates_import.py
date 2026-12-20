@@ -73,7 +73,7 @@ def run():
     if not any((m['person'],m['year'],m['url'])==key for m in item['mentions']):item['mentions'].append(mention)
  state['books']=sorted(known.values(),key=lambda b:b['id'])
  celebs.update(checked=DATE,books=list(mentions.values()))
- celebs['people'][0]['coverage']='2018–2025 夏季與年終書單；含明示的加碼選書，未包含全部歷年單篇書評'
+ celebs['people'][0]['coverage']='2018–2025 夏季與年終書單；另補核的季節選書見全部原文紀錄，未涵蓋全部歷年單篇書評'
  history_data=dict(checked=DATE,person='gates',scope='2018–2025夏季與年終書單',books=history)
  global_path.write_text(json.dumps(state,ensure_ascii=False,separators=(',',':')))
  celeb_path.write_text(json.dumps(celebs,ensure_ascii=False,indent=2)+'\n')
@@ -81,3 +81,4 @@ def run():
  print(json.dumps(dict(history=len(history),chinese=sum(bool(x['bookId']) for x in history),pending=[(x['original'],x['author']) for x in history if not x['bookId']],global_books=len(state['books'])+120),ensure_ascii=False),flush=True)
 
 if __name__=='__main__':run()
+
