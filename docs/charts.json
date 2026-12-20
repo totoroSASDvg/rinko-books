@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-18",
+  "lastAttempt": "2026-12-20",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "status": "ok",
       "error": ""
     },
@@ -1694,8 +1694,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "status": "ok",
       "error": ""
     },
@@ -1710,7 +1710,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月11日 ～ 12月17日のベストセラー（來源未標年份，擷取日 2026-12-18）",
+          "period": "12月13日 ～ 12月19日のベストセラー（來源未標年份，擷取日 2026-12-20）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1765,62 +1765,10 @@
               }
             },
             {
-              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
-              "author": "背筋/町田そのこ",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
-              "isbn": "9784098021239",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
-              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "未来宗教の使命 - 地球ユートピアの建設に向けて",
-              "author": "大川 隆法【著】",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784823304934",
-              "isbn": "9784823304934",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48233/4823304934.jpg",
-              "workKey": "未来宗教の使命地球ユートピアの建設に向けて|大川隆法著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "雨穴の家",
-              "author": "雨穴【著】",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
-              "isbn": "9784575249347",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
-              "workKey": "雨穴の家|雨穴著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "ボンボンドロップシールパーフェクトＢＯＯＫ公式ファンブック 〈２〉 - 限定いちごチョコボンボンつき ＡＳＡＨＩ　ＯＲＩＧＩＮＡＬ",
-              "author": "朝日新聞出版",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784022727718",
-              "isbn": "9784022727718",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40227/4022727713.jpg",
-              "workKey": "ボンボンドロップシールパーフェクトbook公式ファンブック2限定いちごチョコボンボンつきasahioriginal|朝日新聞出版",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
               "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
               "author": "",
-              "rank": 9,
-              "position": 9,
+              "rank": 5,
+              "position": 5,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
               "isbn": "9784838758586",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
@@ -1830,10 +1778,49 @@
               }
             },
             {
+              "title": "ボンボンドロップシールパーフェクトＢＯＯＫ公式ファンブック 〈２〉 - 限定いちごチョコボンボンつき ＡＳＡＨＩ　ＯＲＩＧＩＮＡＬ",
+              "author": "朝日新聞出版",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784022727718",
+              "isbn": "9784022727718",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40227/4022727713.jpg",
+              "workKey": "ボンボンドロップシールパーフェクトbook公式ファンブック2限定いちごチョコボンボンつきasahioriginal|朝日新聞出版",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
+              "author": "背筋/町田そのこ",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
+              "isbn": "9784098021239",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
+              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "雨穴の家",
+              "author": "雨穴【著】",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
+              "isbn": "9784575249347",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
+              "workKey": "雨穴の家|雨穴著",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
               "title": "パンどろぼうとさすらいラーメン",
               "author": "柴田 ケイコ【著】",
-              "rank": 10,
-              "position": 10,
+              "rank": 9,
+              "position": 9,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
               "isbn": "9784041174951",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
@@ -1841,12 +1828,25 @@
               "chinese": {
                 "status": "中文版本待核實"
               }
+            },
+            {
+              "title": "明るい暮らしの家計簿 〈２０２７年版〉",
+              "author": "ときわ総合サービス",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784887860940",
+              "isbn": "9784887860940",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48878/4887860943.jpg",
+              "workKey": "明るい暮らしの家計簿2027年版|ときわ総合サービス",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
             }
           ]
         }
       ],
-      "lastAttempt": "2026-12-18",
-      "lastSuccess": "2026-12-18",
+      "lastAttempt": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "status": "ok",
       "error": ""
     },
@@ -1996,7 +1996,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-18",
+      "lastAttempt": "2026-12-20",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2151,7 +2151,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-18",
+      "lastAttempt": "2026-12-20",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
