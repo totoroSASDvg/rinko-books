@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-20",
+  "lastAttempt": "2026-12-21",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-20",
-      "lastSuccess": "2026-12-20",
+      "lastAttempt": "2026-12-21",
+      "lastSuccess": "2026-12-21",
       "status": "ok",
       "error": ""
     },
@@ -1694,8 +1694,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-20",
-      "lastSuccess": "2026-12-20",
+      "lastAttempt": "2026-12-21",
+      "lastSuccess": "2026-12-21",
       "status": "ok",
       "error": ""
     },
@@ -1710,7 +1710,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月13日 ～ 12月19日のベストセラー（來源未標年份，擷取日 2026-12-20）",
+          "period": "12月14日 ～ 12月20日のベストセラー（來源未標年份，擷取日 2026-12-21）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1739,14 +1739,14 @@
               }
             },
             {
-              "title": "がんばれパンチ - 子ザルの成長物語",
-              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
+              "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
+              "author": "",
               "rank": 3,
               "position": 3,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
-              "isbn": "9784052064289",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
-              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
+              "isbn": "9784838758586",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
+              "workKey": "ananspecialeditionno2524magazinehousemook|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1765,14 +1765,14 @@
               }
             },
             {
-              "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
-              "author": "",
+              "title": "がんばれパンチ - 子ザルの成長物語",
+              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
               "rank": 5,
               "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
-              "isbn": "9784838758586",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
-              "workKey": "ananspecialeditionno2524magazinehousemook|",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
+              "isbn": "9784052064289",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
+              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1791,36 +1791,10 @@
               }
             },
             {
-              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
-              "author": "背筋/町田そのこ",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
-              "isbn": "9784098021239",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
-              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "雨穴の家",
-              "author": "雨穴【著】",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
-              "isbn": "9784575249347",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
-              "workKey": "雨穴の家|雨穴著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
               "title": "パンどろぼうとさすらいラーメン",
               "author": "柴田 ケイコ【著】",
-              "rank": 9,
-              "position": 9,
+              "rank": 7,
+              "position": 7,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
               "isbn": "9784041174951",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
@@ -1830,14 +1804,40 @@
               }
             },
             {
-              "title": "明るい暮らしの家計簿 〈２０２７年版〉",
-              "author": "ときわ総合サービス",
+              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
+              "author": "背筋/町田そのこ",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
+              "isbn": "9784098021239",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
+              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
+              "author": "齋藤ジン",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
+              "isbn": "9784166615537",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
+              "workKey": "逆流するマネーと日本の勝ち筋世界秩序が変わるとき2文春新書|齋藤ジン",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "ポケットモンスター　ビジュアルアートブック　３０ｔｈ　ａｎｎｉｖｅｒｓａｒｙ　Ａ 〈ＢＯＯＫ１〉 ポケモン",
+              "author": "ポケモン/ゲームフリーク【監修】/元宮 秀介【責任編集】",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784887860940",
-              "isbn": "9784887860940",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48878/4887860943.jpg",
-              "workKey": "明るい暮らしの家計簿2027年版|ときわ総合サービス",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784824018731",
+              "isbn": "9784824018731",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48240/4824018730.jpg",
+              "workKey": "ポケットモンスタービジュアルアートブック30thanniversaryabook1ポケモン|ポケモンゲームフリーク監修元宮秀介責任編集",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1845,8 +1845,8 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-20",
-      "lastSuccess": "2026-12-20",
+      "lastAttempt": "2026-12-21",
+      "lastSuccess": "2026-12-21",
       "status": "ok",
       "error": ""
     },
@@ -1996,7 +1996,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-20",
+      "lastAttempt": "2026-12-21",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2151,7 +2151,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-20",
+      "lastAttempt": "2026-12-21",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
