@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-21",
+  "lastAttempt": "2026-12-22",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -15,154 +15,138 @@
           "category": "總榜",
           "items": [
             {
-              "title": "第一百零一次的敲擊：引水人的築夢人生",
-              "author": "黃玉輝",
+              "title": "台灣有事，世界有事：處在大國衝突第一線，台灣人必須理解的國際關係與戰略思維",
+              "author": "王立 ; 沈伯洋",
               "rank": 1,
               "position": 1,
-              "url": "https://www.sanmin.com.tw/product/index/015999387",
+              "url": "https://www.sanmin.com.tw/product/index/015106876",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/957/957148085.jpg",
-              "workKey": "第一百零一次的敲擊|黃玉輝",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626433144.jpg",
+              "workKey": "台灣有事世界有事|王立沈伯洋",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "第一百零一次的敲擊：引水人的築夢人生",
-                "url": "https://www.sanmin.com.tw/product/index/015999387",
+                "title": "台灣有事，世界有事：處在大國衝突第一線，台灣人必須理解的國際關係與戰略思維",
+                "url": "https://www.sanmin.com.tw/product/index/015106876",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "時代的脊梁：在紛亂時代，看清世界的誠信與風骨",
-              "author": "楊渡",
+              "title": "生態旅遊",
+              "author": "林連聰 ; 徐瓊信 ; 林高永 ; 張樑治 ; 陳淯婷-編著",
               "rank": 2,
               "position": 2,
-              "url": "https://www.sanmin.com.tw/product/index/015846976",
+              "url": "https://www.sanmin.com.tw/product/index/015794969",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626444980.jpg",
-              "workKey": "時代的脊梁|楊渡",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626795704.jpg",
+              "workKey": "生態旅遊|林連聰徐瓊信林高永張樑治陳淯婷編著",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "時代的脊梁：在紛亂時代，看清世界的誠信與風骨",
-                "url": "https://www.sanmin.com.tw/product/index/015846976",
+                "title": "生態旅遊",
+                "url": "https://www.sanmin.com.tw/product/index/015794969",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "原子習慣：細微改變帶來巨大成就的實證法則",
-              "author": "詹姆斯‧克利爾",
+              "title": "Amazing Machines (共10本)(附音檔QRcode)廖彩杏老師推薦有聲書第2年第15-16週",
+              "author": "Tony Mitton ; Ant Parker",
               "rank": 3,
               "position": 3,
-              "url": "https://www.sanmin.com.tw/product/index/007221735",
+              "url": "https://www.sanmin.com.tw/product/index/010532961",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/986/986175526.jpg",
-              "workKey": "原子習慣|詹姆斯克利爾",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/075/075344853.jpg",
+              "workKey": "amazingmachines|tonymittonantparker",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "原子習慣：細微改變帶來巨大成就的實證法則",
-                "url": "https://www.kingstone.com.tw/basic/2011760319040/?lid=book_ranking_shops_04",
+                "title": "Amazing Machines (共10本)(附音檔QRcode)廖彩杏老師推薦有聲書第2年第15-16週",
+                "url": "https://www.sanmin.com.tw/product/index/010532961",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "The View from Saturday 紐伯瑞得獎書",
-              "author": "E. L. Konigsburg",
+              "title": "三國演義(上/下)(三版)",
+              "author": "羅貫中-撰 ; 毛宗崗-批 ; 饒彬-校注",
               "rank": 4,
               "position": 4,
-              "url": "https://www.sanmin.com.tw/product/index/003847379",
+              "url": "https://www.sanmin.com.tw/product/index/008645128",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/068/068981721.jpg",
-              "workKey": "theviewfromsaturday紐伯瑞得獎書|elkonigsburg",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/957/957147054.jpg",
+              "workKey": "三國演義|羅貫中撰毛宗崗批饒彬校注",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "The View from Saturday 紐伯瑞得獎書",
-                "url": "https://www.sanmin.com.tw/product/index/003847379",
+                "title": "三國演義(上/下)(三版)",
+                "url": "https://www.sanmin.com.tw/product/index/008645128",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "Christmas Street (硬頁翻翻書)",
-              "author": "Jonathan Emmett ; Ingela P. Arrhenius",
+              "title": "石坡品畫：藝術賞析與實踐",
+              "author": "黃光男",
               "rank": 5,
               "position": 5,
-              "url": "https://www.sanmin.com.tw/product/index/009020647",
+              "url": "https://www.sanmin.com.tw/product/index/016020851",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/183/183994312.jpg",
-              "workKey": "christmasstreet|jonathanemmettingelaparrhenius",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/957/957148049.jpg",
+              "workKey": "石坡品畫|黃光男",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "Christmas Street (硬頁翻翻書)",
-                "url": "https://www.sanmin.com.tw/product/index/009020647",
+                "title": "石坡品畫：藝術賞析與實踐",
+                "url": "https://www.sanmin.com.tw/product/index/016020851",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "2027羊年開財運賺大錢：奇門遁甲易經論股鎖定最佳獲利點，奇門基因風水造吉財運滾滾來【隨書附贈陶文老師開光加持「銀錢龜」開運擺件】",
-              "author": "陶文",
+              "title": "16個教案．不一樣的歷史課",
+              "author": "林慈淑-編著",
               "rank": 6,
               "position": 6,
-              "url": "https://www.sanmin.com.tw/product/index/015999354",
+              "url": "https://www.sanmin.com.tw/product/index/016020853",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626474091.jpg",
-              "workKey": "2027羊年開財運賺大錢|陶文",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/957/957148095.jpg",
+              "workKey": "16個教案不一樣的歷史課|林慈淑編著",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "2027羊年開財運賺大錢：奇門遁甲易經論股鎖定最佳獲利點，奇門基因風水造吉財運滾滾來【隨書附贈陶文老師開光加持「銀錢龜」開運擺件】",
-                "url": "https://www.sanmin.com.tw/product/index/015999354",
+                "title": "16個教案．不一樣的歷史課",
+                "url": "https://www.sanmin.com.tw/product/index/016020853",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "請允許一切發生：請相信一切都將有利於你。",
-              "author": "黃山料",
+              "title": "買在跌不下去的地方：老余教你用位置、慣性、標準圖，讀懂價格行為",
+              "author": "余宗任(老余)",
               "rank": 7,
               "position": 7,
-              "url": "https://www.sanmin.com.tw/product/index/015963692",
+              "url": "https://www.sanmin.com.tw/product/index/016023980",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626466123.jpg",
-              "workKey": "請允許一切發生|黃山料",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/986/986136785.jpg",
+              "workKey": "買在跌不下去的地方|余宗任老余",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "請允許一切發生：請相信一切都將有利於你。",
-                "url": "https://www.sanmin.com.tw/product/index/015963692",
+                "title": "買在跌不下去的地方：老余教你用位置、慣性、標準圖，讀懂價格行為",
+                "url": "https://www.sanmin.com.tw/product/index/016023980",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "決策2.0",
-              "author": "毛治國",
+              "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
+              "author": "艾瑞克‧喬根森-作 ; 傑克‧布徹-繪",
               "rank": 8,
               "position": 8,
-              "url": "https://www.sanmin.com.tw/product/index/015981713",
+              "url": "https://www.sanmin.com.tw/product/index/013911736",
               "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/957/957148087.jpg",
-              "workKey": "決策20|毛治國",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/721/721103757.jpg",
+              "workKey": "納瓦爾寶典珍藏版|艾瑞克喬根森作傑克布徹繪",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "決策2.0",
-                "url": "https://www.sanmin.com.tw/product/index/015981713",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "15天抖掉內臟脂肪【獨家影片版】： 64歲，血管年齡28、體脂率10%，心血管名醫的終極鏟油手段，一動作讓外表年輕10歲。",
-              "author": "池谷敏郎",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.sanmin.com.tw/product/index/016000287",
-              "isbn": "",
-              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626776294.jpg",
-              "workKey": "15天抖掉內臟脂肪|池谷敏郎",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "15天抖掉內臟脂肪【獨家影片版】： 64歲，血管年齡28、體脂率10%，心血管名醫的終極鏟油手段，一動作讓外表年輕10歲。",
-                "url": "https://www.sanmin.com.tw/product/index/016000287",
+                "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
+                "url": "https://www.sanmin.com.tw/product/index/013911736",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "Listen to the Christmas Songs (音效書)",
               "author": "Marion Billet",
-              "rank": 10,
-              "position": 10,
+              "rank": 9,
+              "position": 9,
               "url": "https://www.sanmin.com.tw/product/index/012047521",
               "isbn": "",
               "cover": "https://cdnec.sanmin.com.tw/product_images/183/183994845.jpg",
@@ -173,13 +157,29 @@
                 "url": "https://www.sanmin.com.tw/product/index/012047521",
                 "language": "中文；版次以官方書頁為準"
               }
+            },
+            {
+              "title": "打台灣不如騙台灣：中國對台灣認知作戰的Q&A",
+              "author": "沈伯洋 ; 吳銘軒 ; 台灣民主實驗室",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.sanmin.com.tw/product/index/013367614",
+              "isbn": "",
+              "cover": "https://cdnec.sanmin.com.tw/product_images/626/626748321.jpg",
+              "workKey": "打台灣不如騙台灣|沈伯洋吳銘軒台灣民主實驗室",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "打台灣不如騙台灣：中國對台灣認知作戰的Q&A",
+                "url": "https://www.sanmin.com.tw/product/index/013367614",
+                "language": "中文；版次以官方書頁為準"
+              }
             }
           ],
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-21",
-      "lastSuccess": "2026-12-21",
+      "lastAttempt": "2026-12-22",
+      "lastSuccess": "2026-12-22",
       "status": "ok",
       "error": ""
     },
@@ -1694,8 +1694,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-21",
-      "lastSuccess": "2026-12-21",
+      "lastAttempt": "2026-12-22",
+      "lastSuccess": "2026-12-22",
       "status": "ok",
       "error": ""
     },
@@ -1710,7 +1710,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月14日 ～ 12月20日のベストセラー（來源未標年份，擷取日 2026-12-21）",
+          "period": "12月15日 ～ 12月21日のベストセラー（來源未標年份，擷取日 2026-12-22）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1804,27 +1804,27 @@
               }
             },
             {
-              "title": "ＧＯＡＴ 〈Ｗｉｎｔｅｒ　２０２７〉 ｓｈｏｇａｋｕｋａｎ　ｓｅｌｅｃｔ　ｍｏｏｋ",
-              "author": "背筋/町田そのこ",
+              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
+              "author": "齋藤ジン",
               "rank": 8,
               "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784098021239",
-              "isbn": "9784098021239",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40980/4098021234.jpg",
-              "workKey": "goatwinter2027shogakukanselectmook|背筋町田そのこ",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
+              "isbn": "9784166615537",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
+              "workKey": "逆流するマネーと日本の勝ち筋世界秩序が変わるとき2文春新書|齋藤ジン",
               "chinese": {
                 "status": "中文版本待核實"
               }
             },
             {
-              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
-              "author": "齋藤ジン",
+              "title": "全部ホンモノの宝石！　ダイヤモンド　ルビー　エメラルド　サファイア　パール・・・ 〈２〉 ［バラエティ］",
+              "author": "",
               "rank": 9,
               "position": 9,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
-              "isbn": "9784166615537",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
-              "workKey": "逆流するマネーと日本の勝ち筋世界秩序が変わるとき2文春新書|齋藤ジン",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299081933",
+              "isbn": "9784299081933",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299081935.jpg",
+              "workKey": "全部ホンモノの宝石ダイヤモンドルビーエメラルドサファイアパール2バラエティ|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1845,8 +1845,8 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-21",
-      "lastSuccess": "2026-12-21",
+      "lastAttempt": "2026-12-22",
+      "lastSuccess": "2026-12-22",
       "status": "ok",
       "error": ""
     },
@@ -1996,7 +1996,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-21",
+      "lastAttempt": "2026-12-22",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2151,7 +2151,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-21",
+      "lastAttempt": "2026-12-22",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
