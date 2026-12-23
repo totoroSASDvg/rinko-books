@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-22",
+  "lastAttempt": "2026-12-23",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -26,7 +26,7 @@
               "chinese": {
                 "status": "中文書目已核實",
                 "title": "台灣有事，世界有事：處在大國衝突第一線，台灣人必須理解的國際關係與戰略思維",
-                "url": "https://www.sanmin.com.tw/product/index/015106876",
+                "url": "https://www.kingstone.com.tw/basic/2015780102583/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -122,7 +122,7 @@
               "chinese": {
                 "status": "中文書目已核實",
                 "title": "買在跌不下去的地方：老余教你用位置、慣性、標準圖，讀懂價格行為",
-                "url": "https://www.sanmin.com.tw/product/index/016023980",
+                "url": "https://www.kingstone.com.tw/basic/2015630859445/?lid=book_ranking_shops_05",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "lastAttempt": "2026-12-23",
+      "lastSuccess": "2026-12-23",
       "status": "ok",
       "error": ""
     },
@@ -196,10 +196,42 @@
           "category": "華文文學",
           "items": [
             {
-              "title": "臺灣漫遊錄",
-              "author": "楊双子",
+              "title": "請允許一切發生：請相信一切都將有利於你。",
+              "author": "黃山料",
               "rank": 1,
               "position": 1,
+              "url": "https://www.kingstone.com.tw/basic/2018631026793/?lid=book_ranking_shops_01",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/3ed8c481045c693e4426f49403d35a092a4fb045d403427d2397dd83c98fc43bm.jpg",
+              "workKey": "請允許一切發生|黃山料",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "請允許一切發生：請相信一切都將有利於你。",
+                "url": "https://www.kingstone.com.tw/basic/2018631026793/?lid=book_ranking_shops_01",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "微詭畫事件簿",
+              "author": "微疼",
+              "rank": 2,
+              "position": 2,
+              "url": "https://www.kingstone.com.tw/basic/2019461022276/?lid=book_ranking_shops_01",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20194/2019461022276/2019461022276m.jpg?v=fbcd3",
+              "workKey": "微詭畫事件簿|微疼",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "微詭畫事件簿",
+                "url": "https://www.kingstone.com.tw/basic/2019461022276/?lid=book_ranking_shops_01",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "臺灣漫遊錄",
+              "author": "楊双子",
+              "rank": 3,
+              "position": 3,
               "url": "https://www.kingstone.com.tw/basic/2018630164700/?lid=book_ranking_shops_01",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20186/2018630164700/2018630164700m.jpg?v=7343b",
@@ -214,8 +246,8 @@
             {
               "title": "我的黑道姑姑：教我的99件事",
               "author": "黃山料",
-              "rank": 2,
-              "position": 2,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kingstone.com.tw/basic/2018630959191/?lid=book_ranking_shops_01",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/2f3c7_4e75362d16fe3877057c211b75a4e1m.jpg",
@@ -224,38 +256,6 @@
                 "status": "中文書目已核實",
                 "title": "我的黑道姑姑：教我的99件事",
                 "url": "https://www.kingstone.com.tw/basic/2018630959191/?lid=book_ranking_shops_01",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "山海經：看見遠古的神話世界（金石堂獨家首發 隨書附贈插圖手札）",
-              "author": "郭璞",
-              "rank": 3,
-              "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2018563572771/?lid=book_ranking_shops_01",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20185/2018563572771/2018563572771m.jpg?v=949d4",
-              "workKey": "山海經|郭璞",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "山海經：看見遠古的神話世界（金石堂獨家首發 隨書附贈插圖手札）",
-                "url": "https://www.kingstone.com.tw/basic/2018563572771/?lid=book_ranking_shops_01",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "微詭畫事件簿",
-              "author": "微疼",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2019461022276/?lid=book_ranking_shops_01",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20194/2019461022276/2019461022276m.jpg?v=fbcd3",
-              "workKey": "微詭畫事件簿|微疼",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "微詭畫事件簿",
-                "url": "https://www.kingstone.com.tw/basic/2019461022276/?lid=book_ranking_shops_01",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -276,10 +276,58 @@
               }
             },
             {
-              "title": "搜神記：探索古人奇幻世界的起源（金石堂獨家發售燙金珍藏版）",
-              "author": "干寶",
+              "title": "山海經：看見遠古的神話世界（金石堂獨家首發 隨書附贈插圖手札）",
+              "author": "郭璞",
               "rank": 6,
               "position": 6,
+              "url": "https://www.kingstone.com.tw/basic/2018563572771/?lid=book_ranking_shops_01",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20185/2018563572771/2018563572771m.jpg?v=949d4",
+              "workKey": "山海經|郭璞",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "山海經：看見遠古的神話世界（金石堂獨家首發 隨書附贈插圖手札）",
+                "url": "https://www.kingstone.com.tw/basic/2018563572771/?lid=book_ranking_shops_01",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "036037【首刷限定臺北首爾雙人小卡贈品版】",
+              "author": "陳思宏",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2018631035238/?lid=book_ranking_shops_01",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/11d0d65024f764907ced722d110ff58a12391ce4592c5fcf4fbe6c13a9963161m.jpg",
+              "workKey": "036037|陳思宏",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "036037【首刷限定臺北首爾雙人小卡贈品版】",
+                "url": "https://www.kingstone.com.tw/basic/2018631035238/?lid=book_ranking_shops_01",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "夢想微微疼（夢想新裝版）",
+              "author": "微疼",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kingstone.com.tw/basic/2011771596218/?lid=book_ranking_shops_01",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771596218/2011771596218m.jpg?v=30ffd",
+              "workKey": "夢想微微疼|微疼",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "夢想微微疼（夢想新裝版）",
+                "url": "https://www.kingstone.com.tw/basic/2011771596218/?lid=book_ranking_shops_01",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "搜神記：探索古人奇幻世界的起源（金石堂獨家發售燙金珍藏版）",
+              "author": "干寶",
+              "rank": 9,
+              "position": 9,
               "url": "https://www.kingstone.com.tw/basic/2018563986950/?lid=book_ranking_shops_01",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/8bb5b_9ad0197f8c9c2f3d75e4ef5f7ee403m.jpg",
@@ -294,8 +342,8 @@
             {
               "title": "賣瓜的人【文壇年度耀眼新星】",
               "author": "洪倪",
-              "rank": 7,
-              "position": 7,
+              "rank": 10,
+              "position": 10,
               "url": "https://www.kingstone.com.tw/basic/2018630949864/?lid=book_ranking_shops_01",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/86158_ee80a7fbff6309a2c36075f24e783bm.jpg",
@@ -306,54 +354,6 @@
                 "url": "https://www.kingstone.com.tw/basic/2018630949864/?lid=book_ranking_shops_01",
                 "language": "中文；版次以官方書頁為準"
               }
-            },
-            {
-              "title": "都市傳說第三部3：密室逃脫",
-              "author": "笭菁",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2018564028291/?lid=book_ranking_shops_01",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/55562_ac6aa098260741f18d590dfa362354m.jpg",
-              "workKey": "都市傳說第三部3|笭菁",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "都市傳說第三部3：密室逃脫",
-                "url": "https://www.kingstone.com.tw/basic/2018564028291/?lid=book_ranking_shops_01",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "百鬼夜行誌【詭笑卷】",
-              "author": "阿慢",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2018630993027/?lid=book_ranking_shops_01",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_22a4817f828c8f0a631ed5f6405732m.jpg",
-              "workKey": "百鬼夜行誌|阿慢",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "百鬼夜行誌【詭笑卷】",
-                "url": "https://www.kingstone.com.tw/basic/2018630993027/?lid=book_ranking_shops_01",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "不用明天，無須下次，沒有以後（無敵可愛插畫書）：拋開讓你內疚的瞬間，大大方方的喜歡自己！【首刷限量贈「多巴胺系」好事發生4格彩色書籤】",
-              "author": "林小仙",
-              "rank": 10,
-              "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2011771653225/?lid=book_ranking_shops_01",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6221b90234cda8d872304dc52c2e429e18eb3895f9a3d5fbd80012e04257ad12m.jpg",
-              "workKey": "不用明天無須下次沒有以後|林小仙",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "不用明天，無須下次，沒有以後（無敵可愛插畫書）：拋開讓你內疚的瞬間，大大方方的喜歡自己！【首刷限量贈「多巴胺系」好事發生4格彩色書籤】",
-                "url": "https://www.kingstone.com.tw/basic/2011771653225/?lid=book_ranking_shops_01",
-                "language": "中文；版次以官方書頁為準"
-              }
             }
           ],
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
@@ -362,18 +362,18 @@
           "category": "翻譯文學",
           "items": [
             {
-              "title": "日本恐怖傳說(124則發生在身邊的詭異故事)",
-              "author": "朝里樹(監修)",
+              "title": "一個人去遠足：高木直子隨興走走微旅行",
+              "author": "高木直子",
               "rank": 1,
               "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2015390176622/?lid=book_ranking_shops_02",
+              "url": "https://www.kingstone.com.tw/basic/2017310274005/?lid=book_ranking_shops_02",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/7e8da_f3b38cd359df4989e684149048be1bm.jpg",
-              "workKey": "日本恐怖傳說|朝里樹監修",
+              "cover": "https://assets.kingstone.com.tw/prodassets/1521a7cb55ff68ef18f9446f6705aa24b683464cd6a4889c2194a3eea85bcc3cm.jpg",
+              "workKey": "一個人去遠足|高木直子",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "日本恐怖傳說(124則發生在身邊的詭異故事)",
-                "url": "https://www.kingstone.com.tw/basic/2015390176622/?lid=book_ranking_shops_02",
+                "title": "一個人去遠足：高木直子隨興走走微旅行",
+                "url": "https://www.kingstone.com.tw/basic/2017310274005/?lid=book_ranking_shops_02",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -394,10 +394,74 @@
               }
             },
             {
-              "title": "我是如此幸運",
-              "author": "克里斯欽．華森Christian Watson",
+              "title": "日本恐怖傳說(124則發生在身邊的詭異故事)",
+              "author": "朝里樹(監修)",
               "rank": 3,
               "position": 3,
+              "url": "https://www.kingstone.com.tw/basic/2015390176622/?lid=book_ranking_shops_02",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/7e8da_f3b38cd359df4989e684149048be1bm.jpg",
+              "workKey": "日本恐怖傳說|朝里樹監修",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "日本恐怖傳說(124則發生在身邊的詭異故事)",
+                "url": "https://www.kingstone.com.tw/basic/2015390176622/?lid=book_ranking_shops_02",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "世界上最透明的故事【夏季限量版】：全新封面×透明書衣×燙銀加工，售完即絕版",
+              "author": "杉井光",
+              "rank": 4,
+              "position": 4,
+              "url": "https://www.kingstone.com.tw/basic/2018612681973/?lid=book_ranking_shops_02",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/55451_7a1b330c4961166cd9c8085d154dffm.jpg",
+              "workKey": "世界上最透明的故事|杉井光",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "世界上最透明的故事【夏季限量版】：全新封面×透明書衣×燙銀加工，售完即絕版",
+                "url": "https://www.kingstone.com.tw/basic/2018612681973/?lid=book_ranking_shops_02",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "傲慢與偏見(200週年經典重譯紀念版)",
+              "author": "珍．奧斯汀",
+              "rank": 5,
+              "position": 5,
+              "url": "https://www.kingstone.com.tw/basic/2018730441947/?lid=book_ranking_shops_02",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20187/2018730441947/2018730441947m.jpg?Q=19e9e",
+              "workKey": "傲慢與偏見|珍奧斯汀",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "傲慢與偏見(200週年經典重譯紀念版)",
+                "url": "https://www.kingstone.com.tw/basic/2018730441947/?lid=book_ranking_shops_02",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "見證都市傳說的恐怖照片： 第一眼看不出來？請再看一眼。當你知道照片拍攝前後發生什麼，會希望自己從來沒看過。",
+              "author": "狐歪野ツッコ",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kingstone.com.tw/basic/2019462321705/?lid=book_ranking_shops_02",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/c3217d81fba53fcd67bfb856c98c5ddb4f7a99a08c686edaa36362ab168f6d76m.jpg",
+              "workKey": "見證都市傳說的恐怖照片|狐歪野ツッコ",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "見證都市傳說的恐怖照片： 第一眼看不出來？請再看一眼。當你知道照片拍攝前後發生什麼，會希望自己從來沒看過。",
+                "url": "https://www.kingstone.com.tw/basic/2019462321705/?lid=book_ranking_shops_02",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "我是如此幸運",
+              "author": "克里斯欽．華森Christian Watson",
+              "rank": 7,
+              "position": 7,
               "url": "https://www.kingstone.com.tw/basic/2021910298484/?lid=book_ranking_shops_02",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_3f2dca7efd2e6032f10d4401d62494m.jpg",
@@ -412,8 +476,8 @@
             {
               "title": "死了，就能好好休息了【70位書店員絕讚，超極限社畜推理小說】",
               "author": "遠坂八重",
-              "rank": 4,
-              "position": 4,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kingstone.com.tw/basic/2018612739995/?lid=book_ranking_shops_02",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_a037d25c7c53fac0d3afc6c94ce190m.jpg",
@@ -426,100 +490,35 @@
               }
             },
             {
-              "title": "廚房（文庫本）",
-              "author": "吉本芭娜娜",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2018612750631/?lid=book_ranking_shops_02",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/2d1af56ca72649de67423d75cb1e1922d79624381d55137bcf33266a4178bf64m.jpg",
-              "workKey": "廚房|吉本芭娜娜",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "廚房（文庫本）",
-                "url": "https://www.kingstone.com.tw/basic/2018612750631/?lid=book_ranking_shops_02",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "傲慢與偏見(200週年經典重譯紀念版)",
-              "author": "珍．奧斯汀",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2018730441947/?lid=book_ranking_shops_02",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20187/2018730441947/2018730441947m.jpg?Q=19e9e",
-              "workKey": "傲慢與偏見|珍奧斯汀",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "傲慢與偏見(200週年經典重譯紀念版)",
-                "url": "https://www.kingstone.com.tw/basic/2018730441947/?lid=book_ranking_shops_02",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "世界上最透明的故事【夏季限量版】：全新封面×透明書衣×燙銀加工，售完即絕版",
-              "author": "杉井光",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kingstone.com.tw/basic/2018612681973/?lid=book_ranking_shops_02",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/55451_7a1b330c4961166cd9c8085d154dffm.jpg",
-              "workKey": "世界上最透明的故事|杉井光",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "世界上最透明的故事【夏季限量版】：全新封面×透明書衣×燙銀加工，售完即絕版",
-                "url": "https://www.kingstone.com.tw/basic/2018612681973/?lid=book_ranking_shops_02",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "嫌疑犯X的獻身【繁體中文20週年紀念版】：東野圭吾最受歡迎的不朽神作！",
-              "author": "東野圭吾",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2018612747488/?lid=book_ranking_shops_02",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/d7c3289d6c151603a5b9a696f9bea15b2e7369f29fd667aaca959633bfe0b72cm.jpg",
-              "workKey": "嫌疑犯x的獻身|東野圭吾",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "嫌疑犯X的獻身【繁體中文20週年紀念版】：東野圭吾最受歡迎的不朽神作！",
-                "url": "https://www.kingstone.com.tw/basic/2018612747488/?lid=book_ranking_shops_02",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "奧德賽（諾蘭史詩鉅片原著，暢銷80年英譯全本，不朽中譯珍藏經典）",
-              "author": "荷馬",
+              "title": "我想吃掉你的胰臟【劇場動畫特典版】",
+              "author": "住野夜",
               "rank": 9,
               "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2018710027505/?lid=book_ranking_shops_02",
+              "url": "https://www.kingstone.com.tw/basic/2018611740886/?lid=book_ranking_shops_02",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/d034a_b79ab20a707bb79f4f09a13f2e3ddfm.jpg",
-              "workKey": "奧德賽|荷馬",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20186/2018611740886/2018611740886m.jpg",
+              "workKey": "我想吃掉你的胰臟|住野夜",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "奧德賽（諾蘭史詩鉅片原著，暢銷80年英譯全本，不朽中譯珍藏經典）",
-                "url": "https://www.kingstone.com.tw/basic/2018710027505/?lid=book_ranking_shops_02",
+                "title": "我想吃掉你的胰臟【劇場動畫特典版】",
+                "url": "https://www.kingstone.com.tw/basic/2018611740886/?lid=book_ranking_shops_02",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "寫信的人【台灣獨家獻禮：致讀者心形郵簡】",
-              "author": "維吉尼亞．伊凡斯（Virginia Evans）",
+              "title": "奇岩館殺人案",
+              "author": "高野結史",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2018741205491/?lid=book_ranking_shops_02",
+              "url": "https://www.kingstone.com.tw/basic/2018612507068/?lid=book_ranking_shops_02",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_178cea12f93bb433169192369ea19am.jpg",
-              "workKey": "evans-correspondent",
+              "cover": "https://assets.kingstone.com.tw/prodassets/a15f9_a357457e555e8bb7f034d4cdbd68d9m.jpg",
+              "workKey": "奇岩館殺人案|高野結史",
               "chinese": {
-                "status": "中文版本已核實",
-                "title": "寫信的人",
-                "language": "繁體中文",
-                "url": "https://www.kingstone.com.tw/basic/2018741205491/?lid=book_ranking_shops_02",
-                "evidence": "金石堂翻譯文學暢銷榜，作者 Virginia Evans"
+                "status": "中文書目已核實",
+                "title": "奇岩館殺人案",
+                "url": "https://www.kingstone.com.tw/basic/2018612507068/?lid=book_ranking_shops_02",
+                "language": "中文；版次以官方書頁為準"
               }
             }
           ],
@@ -529,10 +528,26 @@
           "category": "童書/青少年",
           "items": [
             {
-              "title": "X尋寶探險隊57 離島的巨人：騙局．復活節島．摩艾石像",
-              "author": "李國權",
+              "title": "世界最高的地方",
+              "author": "曾格爾",
               "rank": 1,
               "position": 1,
+              "url": "https://www.kingstone.com.tw/basic/2029920587246/?lid=book_ranking_shops_10",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/980d1e1240c021973d2420eb02ad2cf768eb1c0fac610912aa530e0b521c8462m.jpg",
+              "workKey": "世界最高的地方|曾格爾",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "世界最高的地方",
+                "url": "https://www.kingstone.com.tw/basic/2029920587246/?lid=book_ranking_shops_10",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "X尋寶探險隊57 離島的巨人：騙局．復活節島．摩艾石像",
+              "author": "李國權",
+              "rank": 2,
+              "position": 2,
               "url": "https://www.kingstone.com.tw/basic/2018594179383/?lid=book_ranking_shops_10",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/85089_84cf93653f27d4a598c1b2ea29189fm.jpg",
@@ -545,90 +560,10 @@
               }
             },
             {
-              "title": "山崎達也的臺灣車車100",
-              "author": "山崎達也",
-              "rank": 2,
-              "position": 2,
-              "url": "https://www.kingstone.com.tw/basic/2024470132052/?lid=book_ranking_shops_10",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/d5156f71f4a5c349dae2c5235cf44990181a9c4e2afcefe72b0633a40d037a21m.jpg",
-              "workKey": "山崎達也的臺灣車車100|山崎達也",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "山崎達也的臺灣車車100",
-                "url": "https://www.kingstone.com.tw/basic/2024470132052/?lid=book_ranking_shops_10",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "神奇柑仔店之吉凶街道1+2套書(首刷贈限量吉霸分祝福卡套組)",
-              "author": "廣嶋玲子",
-              "rank": 3,
-              "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2018612743350/?lid=book_ranking_shops_10",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/724f6fa13e005e8476bcd400009c2d650caf9140a51ab23db83ec3d0eb6524e0m.jpg",
-              "workKey": "神奇柑仔店之吉凶街道12套書|廣嶋玲子",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "神奇柑仔店之吉凶街道1+2套書(首刷贈限量吉霸分祝福卡套組)",
-                "url": "https://www.kingstone.com.tw/basic/2018612743350/?lid=book_ranking_shops_10",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "成語不只是四個字：親子共讀最佳教材教法",
-              "author": "台元科技幼兒園園長 陳育慧",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2018020634882/?lid=book_ranking_shops_10",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/d75dc_c9ff531daa590e9c61dcfbd381163am.jpg",
-              "workKey": "成語不只是四個字|台元科技幼兒園園長陳育慧",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "成語不只是四個字：親子共讀最佳教材教法",
-                "url": "https://www.kingstone.com.tw/basic/2018020634882/?lid=book_ranking_shops_10",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "楓之谷大冒險51：神祕的幽靈船",
-              "author": "宋道樹",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2019462300489/?lid=book_ranking_shops_10",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/0e29cb23634d0b3901ec5ee9ce787cd0d71f6d9fad4dd162b9649d2939fb32e3m.jpg",
-              "workKey": "楓之谷大冒險51|宋道樹",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "楓之谷大冒險51：神祕的幽靈船",
-                "url": "https://www.kingstone.com.tw/basic/2019462300489/?lid=book_ranking_shops_10",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "屁屁偵探動畫漫畫15 噗噗 怪盜U與蝴蝶夫人【首刷特贈屁屁偵探生日快樂貼紙】",
-              "author": "原作／Troll、動畫製作／東映動畫株式會社",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2019462292425/?lid=book_ranking_shops_10",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/86158_93f00c530e43c66d9096f3072700a6m.jpg",
-              "workKey": "屁屁偵探動畫漫畫15噗噗怪盜u與蝴蝶夫人|原作troll動畫製作東映動畫株式會社",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "屁屁偵探動畫漫畫15 噗噗 怪盜U與蝴蝶夫人【首刷特贈屁屁偵探生日快樂貼紙】",
-                "url": "https://www.kingstone.com.tw/basic/2019462292425/?lid=book_ranking_shops_10",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
               "title": "如果西遊是一群喵(2)",
               "author": "肥志",
-              "rank": 7,
-              "position": 7,
+              "rank": 3,
+              "position": 3,
               "url": "https://www.kingstone.com.tw/basic/2018563987612/?lid=book_ranking_shops_10",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/a15f9_fb24d78802fb356c0f376c4cb12a32m.jpg",
@@ -643,8 +578,8 @@
             {
               "title": "Let‘s Go！有感筆電從不會缺席的120款Roblox最極限遊戲",
               "author": "有感筆電Daptoper",
-              "rank": 8,
-              "position": 8,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kingstone.com.tw/basic/2019970454285/?lid=book_ranking_shops_10",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/39185_3d5ee03d462548cc81452e3e8e4902m.jpg",
@@ -657,34 +592,98 @@
               }
             },
             {
-              "title": "麵包小偷5：熱呼呼的麵包車",
-              "author": "柴田啓子",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2028612443150/?lid=book_ranking_shops_10",
+              "title": "屁屁偵探動畫漫畫15 噗噗 怪盜U與蝴蝶夫人【首刷特贈屁屁偵探生日快樂貼紙】",
+              "author": "原作／Troll、動畫製作／東映動畫株式會社",
+              "rank": 5,
+              "position": 5,
+              "url": "https://www.kingstone.com.tw/basic/2019462292425/?lid=book_ranking_shops_10",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20286/2028612443150/2028612443150m.jpg?v=2cf63",
-              "workKey": "麵包小偷5|柴田啓子",
+              "cover": "https://assets.kingstone.com.tw/prodassets/86158_93f00c530e43c66d9096f3072700a6m.jpg",
+              "workKey": "屁屁偵探動畫漫畫15噗噗怪盜u與蝴蝶夫人|原作troll動畫製作東映動畫株式會社",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "麵包小偷5：熱呼呼的麵包車",
-                "url": "https://www.kingstone.com.tw/basic/2028612443150/?lid=book_ranking_shops_10",
+                "title": "屁屁偵探動畫漫畫15 噗噗 怪盜U與蝴蝶夫人【首刷特贈屁屁偵探生日快樂貼紙】",
+                "url": "https://www.kingstone.com.tw/basic/2019462292425/?lid=book_ranking_shops_10",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "幻獸&妖怪闇黑戰隊最強王圖鑑",
-              "author": "監修／木下昌美",
-              "rank": 10,
-              "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2012980019246/?lid=book_ranking_shops_10",
+              "title": "葛瑞的囧日記21：弱雞大反撲",
+              "author": "傑夫．肯尼",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kingstone.com.tw/basic/2018741212512/?lid=book_ranking_shops_10",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/7e8da_7575617b8e012a94c343435bddee94m.jpg",
-              "workKey": "幻獸妖怪闇黑戰隊最強王圖鑑|監修木下昌美",
+              "cover": "https://assets.kingstone.com.tw/prodassets/a9f21eb8e604640d7e67720e523be34563eb90e69d56649ce2b224c9e4c4ea59m.jpg",
+              "workKey": "葛瑞的囧日記21|傑夫肯尼",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "幻獸&妖怪闇黑戰隊最強王圖鑑",
-                "url": "https://www.kingstone.com.tw/basic/2012980019246/?lid=book_ranking_shops_10",
+                "title": "葛瑞的囧日記21：弱雞大反撲",
+                "url": "https://www.kingstone.com.tw/basic/2018741212512/?lid=book_ranking_shops_10",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "神奇柑仔店之吉凶街道1+2套書(首刷贈限量吉霸分祝福卡套組)",
+              "author": "廣嶋玲子",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2018612743350/?lid=book_ranking_shops_10",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/724f6fa13e005e8476bcd400009c2d650caf9140a51ab23db83ec3d0eb6524e0m.jpg",
+              "workKey": "神奇柑仔店之吉凶街道12套書|廣嶋玲子",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "神奇柑仔店之吉凶街道1+2套書(首刷贈限量吉霸分祝福卡套組)",
+                "url": "https://www.kingstone.com.tw/basic/2018612743350/?lid=book_ranking_shops_10",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "楓之谷大冒險51：神祕的幽靈船",
+              "author": "宋道樹",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kingstone.com.tw/basic/2019462300489/?lid=book_ranking_shops_10",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/0e29cb23634d0b3901ec5ee9ce787cd0d71f6d9fad4dd162b9649d2939fb32e3m.jpg",
+              "workKey": "楓之谷大冒險51|宋道樹",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "楓之谷大冒險51：神祕的幽靈船",
+                "url": "https://www.kingstone.com.tw/basic/2019462300489/?lid=book_ranking_shops_10",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "屁屁偵探讀本13+14「對決！怪盜學院」（套書／共2冊）",
+              "author": "Troll",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kingstone.com.tw/basic/2028612666382/?lid=book_ranking_shops_10",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/86158_bb3bff3d0163cd7b7d43774ad99fd3m.jpg",
+              "workKey": "屁屁偵探讀本1314對決怪盜學院|troll",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "屁屁偵探讀本13+14「對決！怪盜學院」（套書／共2冊）",
+                "url": "https://www.kingstone.com.tw/basic/2028612666382/?lid=book_ranking_shops_10",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "山崎達也的臺灣車車100",
+              "author": "山崎達也",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kingstone.com.tw/basic/2024470132052/?lid=book_ranking_shops_10",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/d5156f71f4a5c349dae2c5235cf44990181a9c4e2afcefe72b0633a40d037a21m.jpg",
+              "workKey": "山崎達也的臺灣車車100|山崎達也",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "山崎達也的臺灣車車100",
+                "url": "https://www.kingstone.com.tw/basic/2024470132052/?lid=book_ranking_shops_10",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -695,26 +694,10 @@
           "category": "輕小說",
           "items": [
             {
-              "title": "為怪談點燈 4",
-              "author": "醉琉璃",
-              "rank": 1,
-              "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2018631020531/?lid=book_ranking_shops_03",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/e4ba3_0d452c7627f0985a8176b5b54aab18m.jpg",
-              "workKey": "為怪談點燈4|醉琉璃",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "為怪談點燈 4",
-                "url": "https://www.kingstone.com.tw/basic/2018631020531/?lid=book_ranking_shops_03",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
               "title": "請解開故事謎底 05",
               "author": "花於景",
-              "rank": 2,
-              "position": 2,
+              "rank": 1,
+              "position": 1,
               "url": "https://www.kingstone.com.tw/basic/2018630914473/?lid=book_ranking_shops_03",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/e4ba3_6da939a53be5dc45e461627a8e93b9m.jpg",
@@ -723,6 +706,22 @@
                 "status": "中文書目已核實",
                 "title": "請解開故事謎底 05",
                 "url": "https://www.kingstone.com.tw/basic/2018630914473/?lid=book_ranking_shops_03",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "為怪談點燈 4",
+              "author": "醉琉璃",
+              "rank": 2,
+              "position": 2,
+              "url": "https://www.kingstone.com.tw/basic/2018631020531/?lid=book_ranking_shops_03",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/e4ba3_0d452c7627f0985a8176b5b54aab18m.jpg",
+              "workKey": "為怪談點燈4|醉琉璃",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "為怪談點燈 4",
+                "url": "https://www.kingstone.com.tw/basic/2018631020531/?lid=book_ranking_shops_03",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -743,34 +742,34 @@
               }
             },
             {
-              "title": "我培育的S級們【1+2 限定輕裝版】",
-              "author": "根序",
+              "title": "你如流星般墜落(橫掃2024POPO原創小說大賞五大獎項！)",
+              "author": "騎月",
               "rank": 4,
               "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2018620226449/?lid=book_ranking_shops_03",
+              "url": "https://www.kingstone.com.tw/basic/2018630810324/?lid=book_ranking_shops_03",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/70aba_2982b0d041910d1fdc53a8b58f9a54m.jpg",
-              "workKey": "我培育的s級們|根序",
+              "cover": "https://assets.kingstone.com.tw/prodassets/55562_7c5be91b4052e9b12ff9452e2c76bem.jpg",
+              "workKey": "你如流星般墜落|騎月",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "我培育的S級們【1+2 限定輕裝版】",
-                "url": "https://www.kingstone.com.tw/basic/2018620226449/?lid=book_ranking_shops_03",
+                "title": "你如流星般墜落(橫掃2024POPO原創小說大賞五大獎項！)",
+                "url": "https://www.kingstone.com.tw/basic/2018630810324/?lid=book_ranking_shops_03",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "就算是文科生，到異世界也不必感到抱歉6【第一部★大結局】",
-              "author": "Jeong Su Uil",
+              "title": "反派NPC求攻略(上)",
+              "author": "雷雷夥伴",
               "rank": 5,
               "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2018620228283/?lid=book_ranking_shops_03",
+              "url": "https://www.kingstone.com.tw/basic/2018630189154/?lid=book_ranking_shops_03",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a66e20d2074959bcc2bd82e3d8a994162fefee2ee96db2c8a6d9268b3ed7424dm.jpg",
-              "workKey": "就算是文科生到異世界也不必感到抱歉6|jeongsuuil",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20186/2018630189154/2018630189154m.jpg",
+              "workKey": "反派npc求攻略|雷雷夥伴",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "就算是文科生，到異世界也不必感到抱歉6【第一部★大結局】",
-                "url": "https://www.kingstone.com.tw/basic/2018620228283/?lid=book_ranking_shops_03",
+                "title": "反派NPC求攻略(上)",
+                "url": "https://www.kingstone.com.tw/basic/2018630189154/?lid=book_ranking_shops_03",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -781,26 +780,10 @@
           "category": "商業企管",
           "items": [
             {
-              "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
-              "author": "艾瑞克．喬根森",
-              "rank": 1,
-              "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2011771554706/?lid=book_ranking_shops_04",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771554706/2011771554706m.jpg?v=ff075",
-              "workKey": "納瓦爾寶典珍藏版|艾瑞克喬根森",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
-                "url": "https://www.kingstone.com.tw/basic/2011771554706/?lid=book_ranking_shops_04",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
               "title": "原子習慣：細微改變帶來巨大成就的實證法則",
               "author": "詹姆斯．克利爾",
-              "rank": 2,
-              "position": 2,
+              "rank": 1,
+              "position": 1,
               "url": "https://www.kingstone.com.tw/basic/2011760319040/?lid=book_ranking_shops_04",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_93ca7c8c3d13cdb081d91cee42dcdcm.jpg",
@@ -813,34 +796,50 @@
               }
             },
             {
-              "title": "拿出辦法來：三維電晶體之父胡正明改變半導體世界的科學人生與科技思索",
-              "author": "胡正明",
-              "rank": 3,
-              "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2027850168900/?lid=book_ranking_shops_04",
+              "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
+              "author": "艾瑞克．喬根森",
+              "rank": 2,
+              "position": 2,
+              "url": "https://www.kingstone.com.tw/basic/2011771554706/?lid=book_ranking_shops_04",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/07f61_a950561ea3e9cc44c2905d8b4d6ec0m.jpg",
-              "workKey": "拿出辦法來|胡正明",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771554706/2011771554706m.jpg?v=ff075",
+              "workKey": "納瓦爾寶典珍藏版|艾瑞克喬根森",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "拿出辦法來：三維電晶體之父胡正明改變半導體世界的科學人生與科技思索",
-                "url": "https://www.kingstone.com.tw/basic/2027850168900/?lid=book_ranking_shops_04",
+                "title": "納瓦爾寶典珍藏版：從白手起家到財務自由，矽谷傳奇創投家的投資哲學與人生智慧",
+                "url": "https://www.kingstone.com.tw/basic/2011771554706/?lid=book_ranking_shops_04",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "底層邏輯：看清這個世界的底牌【底層邏輯思維系列紀念透卡限量版】",
+              "title": "底層邏輯：看清這個世界的底牌",
               "author": "劉潤",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2011771652693/?lid=book_ranking_shops_04",
+              "rank": 3,
+              "position": 3,
+              "url": "https://www.kingstone.com.tw/basic/2011771385157/?lid=book_ranking_shops_04",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/0d6306083c3e99a80065eaa9565540774c375d8e32ef8feaae79954db1e3f67em.jpg",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771385157/2011771385157m.jpg",
               "workKey": "底層邏輯|劉潤",
               "chinese": {
                 "status": "中文書目已核實",
                 "title": "底層邏輯：看清這個世界的底牌",
                 "url": "https://www.kingstone.com.tw/basic/2011771385157/?lid=book_ranking_shops_04",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "墨菲定律：如果有可能出錯，那就一定會出錯！（令人深思的行為背後，藏著好玩古怪的心理效應！暢銷百萬冊的日常行為心理指南）",
+              "author": "張文成",
+              "rank": 4,
+              "position": 4,
+              "url": "https://www.kingstone.com.tw/basic/2011771379088/?lid=book_ranking_shops_04",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771379088/2011771379088m.jpg",
+              "workKey": "墨菲定律|張文成",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "墨菲定律：如果有可能出錯，那就一定會出錯！（令人深思的行為背後，藏著好玩古怪的心理效應！暢銷百萬冊的日常行為心理指南）",
+                "url": "https://www.kingstone.com.tw/basic/2011771379088/?lid=book_ranking_shops_04",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -861,26 +860,10 @@
               }
             },
             {
-              "title": "底層邏輯：看清這個世界的底牌",
-              "author": "劉潤",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2011771385157/?lid=book_ranking_shops_04",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771385157/2011771385157m.jpg",
-              "workKey": "底層邏輯|劉潤",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "底層邏輯：看清這個世界的底牌",
-                "url": "https://www.kingstone.com.tw/basic/2011771385157/?lid=book_ranking_shops_04",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
               "title": "窮查理的普通常識【紀念典藏慶功版】（限量贈送「蒙格典藏金句2027年曆卡」）(１組２張)",
               "author": "查理．蒙格",
-              "rank": 7,
-              "position": 7,
+              "rank": 6,
+              "position": 6,
               "url": "https://www.kingstone.com.tw/basic/2015630853443/?lid=book_ranking_shops_04",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/1fa93_033070bb64711a997633c53f3d1540m.jpg",
@@ -893,42 +876,26 @@
               }
             },
             {
-              "title": "墨菲定律：如果有可能出錯，那就一定會出錯！（令人深思的行為背後，藏著好玩古怪的心理效應！暢銷百萬冊的日常行為心理指南）",
-              "author": "張文成",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2011771379088/?lid=book_ranking_shops_04",
+              "title": "探索蛻變(2)天賦事務所",
+              "author": "吳軒廣、李靜怡、李佳穎、鄭凱瑋、林有輝",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2011910301895/?lid=book_ranking_shops_04",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771379088/2011771379088m.jpg",
-              "workKey": "墨菲定律|張文成",
+              "cover": "https://assets.kingstone.com.tw/prodassets/124e3b38860e91dc043a2b93fdfa98436df8e62902d8dc01f5be6d780e8c2891m.jpg",
+              "workKey": "探索蛻變|吳軒廣李靜怡李佳穎鄭凱瑋林有輝",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "墨菲定律：如果有可能出錯，那就一定會出錯！（令人深思的行為背後，藏著好玩古怪的心理效應！暢銷百萬冊的日常行為心理指南）",
-                "url": "https://www.kingstone.com.tw/basic/2011771379088/?lid=book_ranking_shops_04",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "投資10年就退休：給台灣人的退休現金流全指南──用對提領策略，讓你少工作好幾年！",
-              "author": "陳逸朴（小資YP）",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2015630854365/?lid=book_ranking_shops_04",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/86158_57d87e1496a14e119dfe180abb11cem.jpg",
-              "workKey": "投資10年就退休|陳逸朴小資yp",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "投資10年就退休：給台灣人的退休現金流全指南──用對提領策略，讓你少工作好幾年！",
-                "url": "https://www.kingstone.com.tw/basic/2015630854365/?lid=book_ranking_shops_04",
+                "title": "探索蛻變(2)天賦事務所",
+                "url": "https://www.kingstone.com.tw/basic/2011910301895/?lid=book_ranking_shops_04",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "邏輯學入門：88個邏輯學常識，提升思辨能力，辨識思維謬誤，清晰思考，理性生活",
               "author": "格桑",
-              "rank": 10,
-              "position": 10,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kingstone.com.tw/basic/2011500017847/?lid=book_ranking_shops_04",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20115/2011500017847/2011500017847m.jpg?Q=1271f",
@@ -939,6 +906,38 @@
                 "url": "https://www.kingstone.com.tw/basic/2011500017847/?lid=book_ranking_shops_04",
                 "language": "中文；版次以官方書頁為準"
               }
+            },
+            {
+              "title": "拿出辦法來：三維電晶體之父胡正明改變半導體世界的科學人生與科技思索",
+              "author": "胡正明",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kingstone.com.tw/basic/2027850168900/?lid=book_ranking_shops_04",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/07f61_a950561ea3e9cc44c2905d8b4d6ec0m.jpg",
+              "workKey": "拿出辦法來|胡正明",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "拿出辦法來：三維電晶體之父胡正明改變半導體世界的科學人生與科技思索",
+                "url": "https://www.kingstone.com.tw/basic/2027850168900/?lid=book_ranking_shops_04",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "投資10年就退休：給台灣人的退休現金流全指南──用對提領策略，讓你少工作好幾年！",
+              "author": "陳逸朴（小資YP）",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kingstone.com.tw/basic/2015630854365/?lid=book_ranking_shops_04",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/86158_57d87e1496a14e119dfe180abb11cem.jpg",
+              "workKey": "投資10年就退休|陳逸朴小資yp",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "投資10年就退休：給台灣人的退休現金流全指南──用對提領策略，讓你少工作好幾年！",
+                "url": "https://www.kingstone.com.tw/basic/2015630854365/?lid=book_ranking_shops_04",
+                "language": "中文；版次以官方書頁為準"
+              }
             }
           ],
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
@@ -947,18 +946,18 @@
           "category": "投資理財",
           "items": [
             {
-              "title": "阿甘的退休寶典：全方位理財第五堂課，破解退休焦慮，兼顧健康與人生的全方位藍圖",
-              "author": "闕又上",
+              "title": "買在跌不下去的地方：老余教你用位置、慣性、標準圖，讀懂價格行為",
+              "author": "余宗任（老余）",
               "rank": 1,
               "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2015630858073/?lid=book_ranking_shops_05",
+              "url": "https://www.kingstone.com.tw/basic/2015630859445/?lid=book_ranking_shops_05",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/5fcdd2e499630fca8a609d41544829b8ab9b6e2f1fd2a4c1c62ff2dc470cca19m.jpg",
-              "workKey": "阿甘的退休寶典|闕又上",
+              "cover": "https://assets.kingstone.com.tw/prodassets/966192c6eb704eb1d39ab40a6f5b185020f4d3116a149defa6877932bbe8d193m.jpg",
+              "workKey": "買在跌不下去的地方|余宗任老余",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "阿甘的退休寶典：全方位理財第五堂課，破解退休焦慮，兼顧健康與人生的全方位藍圖",
-                "url": "https://www.kingstone.com.tw/basic/2015630858073/?lid=book_ranking_shops_05",
+                "title": "買在跌不下去的地方：老余教你用位置、慣性、標準圖，讀懂價格行為",
+                "url": "https://www.kingstone.com.tw/basic/2015630859445/?lid=book_ranking_shops_05",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -979,18 +978,18 @@
               }
             },
             {
-              "title": "AI概念股致富地圖 【隨書贈送兆豐證券、國泰證券開戶大禮包】： 跟著黃仁勳的「五層蛋糕」理論，看懂晶片、伺服器、資料中心到機器人的台股完整供應鏈，抓住下一輪大飆股。",
-              "author": "蔡明翰",
+              "title": "長期買進：財金教授周冠男的42堂自制力投資課",
+              "author": "周冠男",
               "rank": 3,
               "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2015630856819/?lid=book_ranking_shops_05",
+              "url": "https://www.kingstone.com.tw/basic/2015630792308/?lid=book_ranking_shops_05",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a8695_ed24d6024acd4a4b852745d89c1386m.jpg",
-              "workKey": "ai概念股致富地圖|蔡明翰",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630792308/2015630792308m.jpg?v=3ee29",
+              "workKey": "長期買進|周冠男",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "AI概念股致富地圖 【隨書贈送兆豐證券、國泰證券開戶大禮包】： 跟著黃仁勳的「五層蛋糕」理論，看懂晶片、伺服器、資料中心到機器人的台股完整供應鏈，抓住下一輪大飆股。",
-                "url": "https://www.kingstone.com.tw/basic/2015630856819/?lid=book_ranking_shops_05",
+                "title": "長期買進：財金教授周冠男的42堂自制力投資課",
+                "url": "https://www.kingstone.com.tw/basic/2015630792308/?lid=book_ranking_shops_05",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -1011,10 +1010,26 @@
               }
             },
             {
-              "title": "持續買進：資料科學家的投資終極解答，存錢及致富的實證方法",
-              "author": "尼克．馬朱利",
+              "title": "給存股族的ETF實驗筆記：從金融股、高股息ETF出發，以錢養錢，晉升買房族的完整分享",
+              "author": "小車X存股實驗",
               "rank": 5,
               "position": 5,
+              "url": "https://www.kingstone.com.tw/basic/2015630775820/?lid=book_ranking_shops_05",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630775820/2015630775820m.jpg?Q=800e3",
+              "workKey": "給存股族的etf實驗筆記|小車x存股實驗",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "給存股族的ETF實驗筆記：從金融股、高股息ETF出發，以錢養錢，晉升買房族的完整分享",
+                "url": "https://www.kingstone.com.tw/basic/2015630775820/?lid=book_ranking_shops_05",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "持續買進：資料科學家的投資終極解答，存錢及致富的實證方法",
+              "author": "尼克．馬朱利",
+              "rank": 6,
+              "position": 6,
               "url": "https://www.kingstone.com.tw/basic/2015630756508/?lid=book_ranking_shops_05",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630756508/2015630756508m.jpg",
@@ -1027,26 +1042,42 @@
               }
             },
             {
-              "title": "別把你的錢留到死：懂得花錢，是最好的投資—理想人生的9大財務思維",
-              "author": "比爾．柏金斯",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2015630764831/?lid=book_ranking_shops_05",
+              "title": "你所應該擁有的財富，絕對不是只有金錢而已",
+              "author": "劉依沛",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2015630776612/?lid=book_ranking_shops_05",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630764831/2015630764831m.jpg",
-              "workKey": "別把你的錢留到死|比爾柏金斯",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630776612/2015630776612m.jpg?Q=b97e7",
+              "workKey": "你所應該擁有的財富絕對不是只有金錢而已|劉依沛",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "別把你的錢留到死：懂得花錢，是最好的投資—理想人生的9大財務思維",
-                "url": "https://www.kingstone.com.tw/basic/2015630764831/?lid=book_ranking_shops_05",
+                "title": "你所應該擁有的財富，絕對不是只有金錢而已",
+                "url": "https://www.kingstone.com.tw/basic/2015630776612/?lid=book_ranking_shops_05",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "AI概念股致富地圖 【隨書贈送兆豐證券、國泰證券開戶大禮包】： 跟著黃仁勳的「五層蛋糕」理論，看懂晶片、伺服器、資料中心到機器人的台股完整供應鏈，抓住下一輪大飆股。",
+              "author": "蔡明翰",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kingstone.com.tw/basic/2015630856819/?lid=book_ranking_shops_05",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/a8695_ed24d6024acd4a4b852745d89c1386m.jpg",
+              "workKey": "ai概念股致富地圖|蔡明翰",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "AI概念股致富地圖 【隨書贈送兆豐證券、國泰證券開戶大禮包】： 跟著黃仁勳的「五層蛋糕」理論，看懂晶片、伺服器、資料中心到機器人的台股完整供應鏈，抓住下一輪大飆股。",
+                "url": "https://www.kingstone.com.tw/basic/2015630856819/?lid=book_ranking_shops_05",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "I人理財：不看盤、不盲從的財富階梯實戰法則",
               "author": "愛瑞克",
-              "rank": 7,
-              "position": 7,
+              "rank": 9,
+              "position": 9,
               "url": "https://www.kingstone.com.tw/basic/2015630856949/?lid=book_ranking_shops_05",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/42e7fcc690c366bcf1e8ffb19198564c31fa33573d36a764ff23b38ff1d7dad0m.jpg",
@@ -1059,50 +1090,18 @@
               }
             },
             {
-              "title": "長期買進：財金教授周冠男的42堂自制力投資課",
-              "author": "周冠男",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2015630792308/?lid=book_ranking_shops_05",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20156/2015630792308/2015630792308m.jpg?v=3ee29",
-              "workKey": "長期買進|周冠男",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "長期買進：財金教授周冠男的42堂自制力投資課",
-                "url": "https://www.kingstone.com.tw/basic/2015630792308/?lid=book_ranking_shops_05",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "漲停8招：實戰背書！選股冠軍教你掌握起漲前的關鍵訊號",
-              "author": "趙彭博、鄭琬馨",
-              "rank": 9,
-              "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2015630856529/?lid=book_ranking_shops_05",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_9c25f9eb6104a8b16b4f3891306d26m.jpg",
-              "workKey": "漲停8招|趙彭博鄭琬馨",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "漲停8招：實戰背書！選股冠軍教你掌握起漲前的關鍵訊號",
-                "url": "https://www.kingstone.com.tw/basic/2015630856529/?lid=book_ranking_shops_05",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "余博教你用200張圖學會K線算價：5分鐘算出買進與賣出的價位，下單會更賺(暢銷限定版)",
-              "author": "余適安",
+              "title": "財商：不費力才會贏",
+              "author": "吳淡如",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2015630855577/?lid=book_ranking_shops_05",
+              "url": "https://www.kingstone.com.tw/basic/2015630833889/?lid=book_ranking_shops_05",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/f8c2c_27c4b8005d34002cbbdc3cfe7390b6m.jpg",
-              "workKey": "余博教你用200張圖學會k線算價|余適安",
+              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_167299de592edae0b173e96cb437bfm.jpg",
+              "workKey": "財商|吳淡如",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "余博教你用200張圖學會K線算價：5分鐘算出買進與賣出的價位，下單會更賺(暢銷限定版)",
-                "url": "https://www.kingstone.com.tw/basic/2015630855577/?lid=book_ranking_shops_05",
+                "title": "財商：不費力才會贏",
+                "url": "https://www.kingstone.com.tw/basic/2015630833889/?lid=book_ranking_shops_05",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -1113,50 +1112,50 @@
           "category": "心理勵志",
           "items": [
             {
-              "title": "金剛經白話講座 : 放下的人生修行",
-              "author": "王思迅",
+              "title": "承認事實的練習：古道家心法的現代實踐",
+              "author": "王信凱（大凱老師）",
               "rank": 1,
               "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2012210178873/?lid=book_ranking_shops_06",
+              "url": "https://www.kingstone.com.tw/basic/2011920827484/?lid=book_ranking_shops_06",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/9a4b9_3e6419b47e92f172ac3cea737c659bm.jpg",
-              "workKey": "金剛經白話講座|王思迅",
+              "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_2ecb8be9cb129e879364473b12d7f2m.jpg",
+              "workKey": "承認事實的練習|王信凱大凱老師",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "金剛經白話講座 : 放下的人生修行",
-                "url": "https://www.kingstone.com.tw/basic/2012210178873/?lid=book_ranking_shops_06",
+                "title": "承認事實的練習：古道家心法的現代實踐",
+                "url": "https://www.kingstone.com.tw/basic/2011920827484/?lid=book_ranking_shops_06",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆【隨書加贈：宗天上古祕法神符＋防小人盜賊祝融入侵靈符＋吉羊招財防漏錢母存摺套】",
-              "author": "王崇禮",
+              "title": "認識你自己",
+              "author": "歐青鷹",
               "rank": 2,
               "position": 2,
-              "url": "https://www.kingstone.com.tw/basic/2012930446085/?lid=book_ranking_shops_06",
+              "url": "https://www.kingstone.com.tw/basic/2011771656981/?lid=book_ranking_shops_06",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/2665245da34c09c34e81727f1769abea2c6e48bf1bef1ec2254248c3054638c5m.jpg",
-              "workKey": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆|王崇禮",
+              "cover": "https://assets.kingstone.com.tw/prodassets/2f7cd285b9032047b3a8d37159c2dd8ce232e63b2839d15a93632810840e8d92m.jpg",
+              "workKey": "認識你自己|歐青鷹",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆【隨書加贈：宗天上古祕法神符＋防小人盜賊祝融入侵靈符＋吉羊招財防漏錢母存摺套】",
-                "url": "https://www.kingstone.com.tw/basic/2012930446085/?lid=book_ranking_shops_06",
+                "title": "認識你自己",
+                "url": "https://www.kingstone.com.tw/basic/2011771656981/?lid=book_ranking_shops_06",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "記得浪漫",
-              "author": "曾之喬",
+              "title": "丁未羊2027年運程全攻略",
+              "author": "曼樺",
               "rank": 3,
               "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2011771654727/?lid=book_ranking_shops_06",
+              "url": "https://www.kingstone.com.tw/basic/2012900111067/?lid=book_ranking_shops_06",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/5412bb927fe173f926453c028a08fa27e5641be519213fee036ac190f3908366m.jpg",
-              "workKey": "記得浪漫|曾之喬",
+              "cover": "https://assets.kingstone.com.tw/prodassets/abd7c89deb04a254dd23c375e069e61f47abb8d88539de0942274ff3ba2bedebm.jpg",
+              "workKey": "丁未羊2027年運程全攻略|曼樺",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "記得浪漫",
-                "url": "https://www.kingstone.com.tw/basic/2011771654727/?lid=book_ranking_shops_06",
+                "title": "丁未羊2027年運程全攻略",
+                "url": "https://www.kingstone.com.tw/basic/2012900111067/?lid=book_ranking_shops_06",
                 "language": "中文；版次以官方書頁為準"
               }
             },
@@ -1177,10 +1176,42 @@
               }
             },
             {
-              "title": "Rewire-神經可塑性：用神經科學突破行為模式迴圈，終結焦慮、恐慌和憂鬱，實現最佳的心理健康",
-              "author": "妮可．維諾拉",
+              "title": "金剛經白話講座 : 放下的人生修行",
+              "author": "王思迅",
               "rank": 5,
               "position": 5,
+              "url": "https://www.kingstone.com.tw/basic/2012210178873/?lid=book_ranking_shops_06",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/9a4b9_3e6419b47e92f172ac3cea737c659bm.jpg",
+              "workKey": "金剛經白話講座|王思迅",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "金剛經白話講座 : 放下的人生修行",
+                "url": "https://www.kingstone.com.tw/basic/2012210178873/?lid=book_ranking_shops_06",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "2027羊年開財運賺大錢：奇門遁甲易經論股鎖定最佳獲利點，奇門基因風水造吉財運滾滾來",
+              "author": "陶文",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kingstone.com.tw/basic/2012930446245/?lid=book_ranking_shops_06",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/66d733b5d3b706627757cec2af8af64560f2f1951af35b7ea8f3121564bc533dm.jpg",
+              "workKey": "2027羊年開財運賺大錢|陶文",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "2027羊年開財運賺大錢：奇門遁甲易經論股鎖定最佳獲利點，奇門基因風水造吉財運滾滾來",
+                "url": "https://www.kingstone.com.tw/basic/2012930446245/?lid=book_ranking_shops_06",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "Rewire-神經可塑性：用神經科學突破行為模式迴圈，終結焦慮、恐慌和憂鬱，實現最佳的心理健康",
+              "author": "妮可．維諾拉",
+              "rank": 7,
+              "position": 7,
               "url": "https://www.kingstone.com.tw/basic/2011720046030/?lid=book_ranking_shops_06",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011720046030/2011720046030m.jpg?Q=bc217",
@@ -1195,8 +1226,8 @@
             {
               "title": "蛤蟆先生去看心理師(暢銷300萬冊！英國心理諮商經典，附《蛤蟆先生勇氣藏書卡》組)",
               "author": "羅伯．狄保德",
-              "rank": 6,
-              "position": 6,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kingstone.com.tw/basic/2011780098857/?lid=book_ranking_shops_06",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011780098857/2011780098857m.jpg",
@@ -1209,66 +1240,34 @@
               }
             },
             {
-              "title": "金剛習慣：金剛經X原子習慣的100個人生練習",
-              "author": "吳若權",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kingstone.com.tw/basic/2012250182960/?lid=book_ranking_shops_06",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/cd940_87349e6ca3938518098a94a96083a8m.jpg",
-              "workKey": "金剛習慣|吳若權",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "金剛習慣：金剛經X原子習慣的100個人生練習",
-                "url": "https://www.kingstone.com.tw/basic/2012250182960/?lid=book_ranking_shops_06",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "記錄你的每一天：不論好心情、壞心情，都是美好的一天",
-              "author": "朵蘿．奧特曼",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2018760167244/?lid=book_ranking_shops_06",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20187/2018760167244/2018760167244m.jpg",
-              "workKey": "記錄你的每一天|朵蘿奧特曼",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "記錄你的每一天：不論好心情、壞心情，都是美好的一天",
-                "url": "https://www.kingstone.com.tw/basic/2018760167244/?lid=book_ranking_shops_06",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "解答之書【銀白豪華限定典藏版】：專屬於你的人生答案，一本比你還了解自己的書",
-              "author": "卡羅．波特",
+              "title": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆【隨書加贈：宗天上古祕法神符＋防小人盜賊祝融入侵靈符＋吉羊招財防漏錢母存摺套】",
+              "author": "王崇禮",
               "rank": 9,
               "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2021910300156/?lid=book_ranking_shops_06",
+              "url": "https://www.kingstone.com.tw/basic/2012930446085/?lid=book_ranking_shops_06",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/2f3c7_55fd55cfe0655aa4086c49e76eb1c4m.jpg",
-              "workKey": "解答之書|卡羅波特",
+              "cover": "https://assets.kingstone.com.tw/prodassets/2665245da34c09c34e81727f1769abea2c6e48bf1bef1ec2254248c3054638c5m.jpg",
+              "workKey": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆|王崇禮",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "解答之書【銀白豪華限定典藏版】：專屬於你的人生答案，一本比你還了解自己的書",
-                "url": "https://www.kingstone.com.tw/basic/2021910300156/?lid=book_ranking_shops_06",
+                "title": "2027問神達人王崇禮金羊吉兆生肖運籤農民曆【隨書加贈：宗天上古祕法神符＋防小人盜賊祝融入侵靈符＋吉羊招財防漏錢母存摺套】",
+                "url": "https://www.kingstone.com.tw/basic/2012930446085/?lid=book_ranking_shops_06",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
-              "author": "岸見一郎",
+              "title": "謝沅瑾羊年生肖運勢大解析",
+              "author": "謝沅瑾",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2011771016167/?lid=book_ranking_shops_06",
+              "url": "https://www.kingstone.com.tw/basic/2012950064047/?lid=book_ranking_shops_06",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20117/2011771016167/2011771016167m.jpg",
-              "workKey": "被討厭的勇氣|岸見一郎",
+              "cover": "https://assets.kingstone.com.tw/prodassets/486d8e92a5d545bb3ba8fc3562642e5608a93f068cfd4da0ba209b6b65700579m.jpg",
+              "workKey": "謝沅瑾羊年生肖運勢大解析|謝沅瑾",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "被討厭的勇氣：自我啟發之父「阿德勒」的教導",
-                "url": "https://www.kingstone.com.tw/basic/2011771016167/?lid=book_ranking_shops_06",
+                "title": "謝沅瑾羊年生肖運勢大解析",
+                "url": "https://www.kingstone.com.tw/basic/2012950064047/?lid=book_ranking_shops_06",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -1279,26 +1278,42 @@
           "category": "社會人文",
           "items": [
             {
-              "title": "向上流動：重塑慣習，打破出身與資源限制的行動策略",
-              "author": "朵莉絲．馬爾汀（Doris Märtin）",
+              "title": "打台灣不如騙台灣：中國對台灣認知作戰的Q&A",
+              "author": "沈伯洋、吳銘軒、台灣民主實",
               "rank": 1,
               "position": 1,
-              "url": "https://www.kingstone.com.tw/basic/2014941950391/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2015730247722/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/fd32b_f8a2f3dcc508ec878de9817021923fm.jpg",
-              "workKey": "向上流動|朵莉絲馬爾汀dorismärtin",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20157/2015730247722/2015730247722m.jpg?v=d1247",
+              "workKey": "打台灣不如騙台灣|沈伯洋吳銘軒台灣民主實",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "向上流動：重塑慣習，打破出身與資源限制的行動策略",
-                "url": "https://www.kingstone.com.tw/basic/2014941950391/?lid=book_ranking_shops_07",
+                "title": "打台灣不如騙台灣：中國對台灣認知作戰的Q&A",
+                "url": "https://www.kingstone.com.tw/basic/2015730247722/?lid=book_ranking_shops_07",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "台灣有事，世界有事：處在大國衝突第一線，台灣人必須理解的國際關係與戰略思維",
+              "author": "王立、沈伯洋",
+              "rank": 2,
+              "position": 2,
+              "url": "https://www.kingstone.com.tw/basic/2015780102583/?lid=book_ranking_shops_07",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/07f61_480b3c7dd743f8d190b26f01c83128m.jpg",
+              "workKey": "台灣有事世界有事|王立沈伯洋",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "台灣有事，世界有事：處在大國衝突第一線，台灣人必須理解的國際關係與戰略思維",
+                "url": "https://www.kingstone.com.tw/basic/2015780102583/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "如果歷史是一群喵(15)：大清風雲篇【萌貓漫畫學歷史】",
               "author": "肥志",
-              "rank": 2,
-              "position": 2,
+              "rank": 3,
+              "position": 3,
               "url": "https://www.kingstone.com.tw/basic/2016100213620/?lid=book_ranking_shops_07",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/a15f9_18d07eaca94691b06e42da68630b2cm.jpg",
@@ -1311,74 +1326,42 @@
               }
             },
             {
-              "title": "古人比你更會玩4【民間神獸篇】",
-              "author": "黃桑",
-              "rank": 3,
-              "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2016300048787/?lid=book_ranking_shops_07",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_f36b83e80f07f52d63922494ebfef0m.jpg",
-              "workKey": "古人比你更會玩4|黃桑",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "古人比你更會玩4【民間神獸篇】",
-                "url": "https://www.kingstone.com.tw/basic/2016300048787/?lid=book_ranking_shops_07",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "推理要在下課後：臺大法醫所教授的十堂真實案件思辨課",
-              "author": "翁德怡",
+              "title": "阿共打來怎麼辦：你以為知道但實際一無所知的台海軍事常識",
+              "author": "王立、沈伯洋",
               "rank": 4,
               "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2015860070085/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2015730236153/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/dda0c_43e0c10322170d3a2d7abebd2f53eam.jpg",
-              "workKey": "推理要在下課後|翁德怡",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20157/2015730236153/2015730236153m.jpg",
+              "workKey": "阿共打來怎麼辦|王立沈伯洋",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "推理要在下課後：臺大法醫所教授的十堂真實案件思辨課",
-                "url": "https://www.kingstone.com.tw/basic/2015860070085/?lid=book_ranking_shops_07",
+                "title": "阿共打來怎麼辦：你以為知道但實際一無所知的台海軍事常識",
+                "url": "https://www.kingstone.com.tw/basic/2015730236153/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "「辱華」的真相：被誤解的中國與世界秩序",
-              "author": "公子沈",
+              "title": "法醫才知道的科學知識：從人體解剖、刑偵現場，到凶器鑑識，92堂講座，滿足你對法醫學的好奇心",
+              "author": "法醫門徒",
               "rank": 5,
               "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2015000072979/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2015860068884/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a4de232561824c130f933e5b53c0e2a96c30e062a5ca540a0338ee165aa2d43am.jpg",
-              "workKey": "辱華的真相|公子沈",
+              "cover": "https://assets.kingstone.com.tw/prodassets/a06ed_9224dbd3fc17419d9467118bad6846m.jpg",
+              "workKey": "法醫才知道的科學知識|法醫門徒",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "「辱華」的真相：被誤解的中國與世界秩序",
-                "url": "https://www.kingstone.com.tw/basic/2015000072979/?lid=book_ranking_shops_07",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "法槌下的仁慈：最暖法官如何用慈悲、尊重與理解扭轉人生",
-              "author": "法蘭克．卡普里歐法官",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2017850166433/?lid=book_ranking_shops_07",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_b68cb469e476874d483208d2e4bd76m.jpg",
-              "workKey": "法槌下的仁慈|法蘭克卡普里歐法官",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "法槌下的仁慈：最暖法官如何用慈悲、尊重與理解扭轉人生",
-                "url": "https://www.kingstone.com.tw/basic/2017850166433/?lid=book_ranking_shops_07",
+                "title": "法醫才知道的科學知識：從人體解剖、刑偵現場，到凶器鑑識，92堂講座，滿足你對法醫學的好奇心",
+                "url": "https://www.kingstone.com.tw/basic/2015860068884/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "漫畫易經(全新書衣版)",
               "author": "周春才",
-              "rank": 7,
-              "position": 7,
+              "rank": 6,
+              "position": 6,
               "url": "https://www.kingstone.com.tw/basic/2011210316094/?lid=book_ranking_shops_07",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20112/2011210316094/2011210316094m.jpg?v=aa2bd",
@@ -1391,50 +1374,66 @@
               }
             },
             {
-              "title": "唯紅花綻放：習近平時代的認同與歸屬",
-              "author": "馮哲芸",
+              "title": "遠方而來的光：那些把一生奉獻給臺灣的人",
+              "author": "謝其濬採訪撰文",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2012460005905/?lid=book_ranking_shops_07",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/93965455139ca9281a79fa640211a604d870aae1387b942257a8e25406a5033em.jpg",
+              "workKey": "遠方而來的光|謝其濬採訪撰文",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "遠方而來的光：那些把一生奉獻給臺灣的人",
+                "url": "https://www.kingstone.com.tw/basic/2012460005905/?lid=book_ranking_shops_07",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "推理要在下課後：臺大法醫所教授的十堂真實案件思辨課",
+              "author": "翁德怡",
               "rank": 8,
               "position": 8,
-              "url": "https://www.kingstone.com.tw/basic/2015790031699/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2015860070085/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a15f9_6bf188eb32da0fe016d0b506808079m.jpg",
-              "workKey": "唯紅花綻放|馮哲芸",
+              "cover": "https://assets.kingstone.com.tw/prodassets/dda0c_43e0c10322170d3a2d7abebd2f53eam.jpg",
+              "workKey": "推理要在下課後|翁德怡",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "唯紅花綻放：習近平時代的認同與歸屬",
-                "url": "https://www.kingstone.com.tw/basic/2015790031699/?lid=book_ranking_shops_07",
+                "title": "推理要在下課後：臺大法醫所教授的十堂真實案件思辨課",
+                "url": "https://www.kingstone.com.tw/basic/2015860070085/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "易經白話講座：64卦，卦卦讓你找到內在真實的力量",
-              "author": "王思迅",
+              "title": "古人比你更會玩4【民間神獸篇】",
+              "author": "黃桑",
               "rank": 9,
               "position": 9,
-              "url": "https://www.kingstone.com.tw/basic/2011210296549/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2016300048787/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20112/2011210296549/2011210296549m.jpg",
-              "workKey": "易經白話講座|王思迅",
+              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_f36b83e80f07f52d63922494ebfef0m.jpg",
+              "workKey": "古人比你更會玩4|黃桑",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "易經白話講座：64卦，卦卦讓你找到內在真實的力量",
-                "url": "https://www.kingstone.com.tw/basic/2011210296549/?lid=book_ranking_shops_07",
+                "title": "古人比你更會玩4【民間神獸篇】",
+                "url": "https://www.kingstone.com.tw/basic/2016300048787/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "高雄，緊緊緊：2314天極限轉型",
-              "author": "陳其邁feat. 行政團隊口述／蘇芳禾、李珮綺、高哲暉採訪撰文",
+              "title": "法槌下的仁慈：最暖法官如何用慈悲、尊重與理解扭轉人生",
+              "author": "法蘭克．卡普里歐法官",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2015760039311/?lid=book_ranking_shops_07",
+              "url": "https://www.kingstone.com.tw/basic/2017850166433/?lid=book_ranking_shops_07",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/07f61_53132d9b510e9e30f0977a88db2ec5m.jpg",
-              "workKey": "高雄緊緊緊|陳其邁feat行政團隊口述蘇芳禾李珮綺高哲暉採訪撰文",
+              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_b68cb469e476874d483208d2e4bd76m.jpg",
+              "workKey": "法槌下的仁慈|法蘭克卡普里歐法官",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "高雄，緊緊緊：2314天極限轉型",
-                "url": "https://www.kingstone.com.tw/basic/2015760039311/?lid=book_ranking_shops_07",
+                "title": "法槌下的仁慈：最暖法官如何用慈悲、尊重與理解扭轉人生",
+                "url": "https://www.kingstone.com.tw/basic/2017850166433/?lid=book_ranking_shops_07",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -1445,10 +1444,26 @@
           "category": "語言科普",
           "items": [
             {
-              "title": "一手掌握7000單字【108課綱版】(線膠裝+「Youtor App」內含VRP虛擬點讀筆+防水書套)",
-              "author": "外國語研究發展中心",
+              "title": "這次不遲到！有感筆電超激推100款ROBLOX絕讚遊戲",
+              "author": "有感筆電Daptoper",
               "rank": 1,
               "position": 1,
+              "url": "https://www.kingstone.com.tw/basic/2019970425186/?lid=book_ranking_shops_08",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20199/2019970425186/2019970425186m.jpg",
+              "workKey": "這次不遲到有感筆電超激推100款roblox絕讚遊戲|有感筆電daptoper",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "這次不遲到！有感筆電超激推100款ROBLOX絕讚遊戲",
+                "url": "https://www.kingstone.com.tw/basic/2019970425186/?lid=book_ranking_shops_08",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "一手掌握7000單字【108課綱版】(線膠裝+「Youtor App」內含VRP虛擬點讀筆+防水書套)",
+              "author": "外國語研究發展中心",
+              "rank": 2,
+              "position": 2,
               "url": "https://www.kingstone.com.tw/basic/2018053169856/?lid=book_ranking_shops_08",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/prodassets/3a5ddd84df255561874f332ff400390c8895660ee5c5c00e6fa5e6f6f51691dfm.jpg",
@@ -1461,26 +1476,26 @@
               }
             },
             {
-              "title": "抄寫英語的奇蹟：1天10分鐘，英語和人生都起飛",
-              "author": "林熙 Brett Lindsay",
-              "rank": 2,
-              "position": 2,
-              "url": "https://www.kingstone.com.tw/basic/2018053082995/?lid=book_ranking_shops_08",
+              "title": "超蝦趴！K-pop追星韓語（附QR Code線上音檔）",
+              "author": "宍戶奈美",
+              "rank": 3,
+              "position": 3,
+              "url": "https://www.kingstone.com.tw/basic/2018031134463/?lid=book_ranking_shops_08",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20180/2018053082995/2018053082995m.jpg?Q=2e687",
-              "workKey": "抄寫英語的奇蹟|林熙brettlindsay",
+              "cover": "https://assets.kingstone.com.tw/prodassets/b586e_d29f41d7ecfe99d4a846e38d38e3fcm.jpg",
+              "workKey": "超蝦趴kpop追星韓語|宍戶奈美",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "抄寫英語的奇蹟：1天10分鐘，英語和人生都起飛",
-                "url": "https://www.kingstone.com.tw/basic/2018053082995/?lid=book_ranking_shops_08",
+                "title": "超蝦趴！K-pop追星韓語（附QR Code線上音檔）",
+                "url": "https://www.kingstone.com.tw/basic/2018031134463/?lid=book_ranking_shops_08",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "日文自學ALL IN ONE全攻略【初級】(附100分鐘老師真人教學文法影片＋100分鐘單字學習影片＋50音筆順練習表＋「Youtor App」內含VRP虛擬點讀筆)",
               "author": "金子祐己Yumi",
-              "rank": 3,
-              "position": 3,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kingstone.com.tw/basic/2018031101236/?lid=book_ranking_shops_08",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20180/2018031101236/2018031101236m.jpg?v=6ff86",
@@ -1493,34 +1508,18 @@
               }
             },
             {
-              "title": "7000單字走著瞧【108課綱新編版】(附「Youtor App」內含VRP虛擬點讀筆＋防水書套)",
-              "author": "江葳",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2018053102570/?lid=book_ranking_shops_08",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20180/2018053102570/2018053102570m.jpg?v=98a3d",
-              "workKey": "7000單字走著瞧|江葳",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "7000單字走著瞧【108課綱新編版】(附「Youtor App」內含VRP虛擬點讀筆＋防水書套)",
-                "url": "https://www.kingstone.com.tw/basic/2018053102570/?lid=book_ranking_shops_08",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "怪物講師的TOEIC多益文法8小時影音版：8小時影片線上課+多益文法課本=最強多益應考攻略(附45堂文法考點速學影片+100題多益題速解影片+「Youtor App」內含VRP虛擬點讀筆+防水書套)",
-              "author": "宋凱琳",
+              "title": "抄寫英語的奇蹟：1天10分鐘，英語和人生都起飛",
+              "author": "林熙 Brett Lindsay",
               "rank": 5,
               "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2018053162352/?lid=book_ranking_shops_08",
+              "url": "https://www.kingstone.com.tw/basic/2018053082995/?lid=book_ranking_shops_08",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/30dff_80d3c546ad8fbac9ecfcf2ec356a33m.jpg",
-              "workKey": "怪物講師的toeic多益文法8小時影音版|宋凱琳",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20180/2018053082995/2018053082995m.jpg?Q=2e687",
+              "workKey": "抄寫英語的奇蹟|林熙brettlindsay",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "怪物講師的TOEIC多益文法8小時影音版：8小時影片線上課+多益文法課本=最強多益應考攻略(附45堂文法考點速學影片+100題多益題速解影片+「Youtor App」內含VRP虛擬點讀筆+防水書套)",
-                "url": "https://www.kingstone.com.tw/basic/2018053162352/?lid=book_ranking_shops_08",
+                "title": "抄寫英語的奇蹟：1天10分鐘，英語和人生都起飛",
+                "url": "https://www.kingstone.com.tw/basic/2018053082995/?lid=book_ranking_shops_08",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -1547,106 +1546,58 @@
               }
             },
             {
-              "title": "台鐵客貨運車站完全圖鑑：243個營業車站完整收錄",
-              "author": "翁惠平/莫正中/顏贊成，總編審鄧志忠，策劃杜微",
+              "title": "麻吉太郎，可愛是一種超能力：一隻癱瘓貓如何療癒了全世界？",
+              "author": "捏捏",
               "rank": 2,
               "position": 2,
-              "url": "https://www.kingstone.com.tw/basic/2015570147275/?lid=book_ranking_shops_09",
+              "url": "https://www.kingstone.com.tw/basic/2013800063586/?lid=book_ranking_shops_09",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/c4cf5419595f9196dd42ea6d88b3c46906fc729af670036e7d5837a7736b7699m.jpg",
-              "workKey": "台鐵客貨運車站完全圖鑑|翁惠平莫正中顏贊成總編審鄧志忠策劃杜微",
+              "cover": "https://assets.kingstone.com.tw/prodassets/55562_2bdd1386ef59e4d143ce5a8004f16bm.jpg",
+              "workKey": "麻吉太郎可愛是一種超能力|捏捏",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "台鐵客貨運車站完全圖鑑：243個營業車站完整收錄",
-                "url": "https://www.kingstone.com.tw/basic/2015570147275/?lid=book_ranking_shops_09",
+                "title": "麻吉太郎，可愛是一種超能力：一隻癱瘓貓如何療癒了全世界？",
+                "url": "https://www.kingstone.com.tw/basic/2013800063586/?lid=book_ranking_shops_09",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "每天破一起謀殺案（1）＋每天破一起謀殺案系列：聖誕謀殺案",
-              "author": "G.T.卡柏",
+              "title": "柯比．布萊恩用籃球挑戰人生：從童年到退休，超越極限和成就團隊的24種態度",
+              "author": "HBK（林聖淵）",
               "rank": 3,
               "position": 3,
-              "url": "https://www.kingstone.com.tw/basic/2019970464062/?lid=book_ranking_shops_09",
+              "url": "https://www.kingstone.com.tw/basic/2017850141119/?lid=book_ranking_shops_09",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a8695_2380493c6bd7c399dd679ea0820e9dm.jpg",
-              "workKey": "每天破一起謀殺案|gt卡柏",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20178/2017850141119/2017850141119m.jpg",
+              "workKey": "柯比布萊恩用籃球挑戰人生|hbk林聖淵",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "每天破一起謀殺案（1）＋每天破一起謀殺案系列：聖誕謀殺案",
-                "url": "https://www.kingstone.com.tw/basic/2019970464062/?lid=book_ranking_shops_09",
+                "title": "柯比．布萊恩用籃球挑戰人生：從童年到退休，超越極限和成就團隊的24種態度",
+                "url": "https://www.kingstone.com.tw/basic/2017850141119/?lid=book_ranking_shops_09",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
-              "title": "每天15分鐘描一描就會了：Q版動漫人物超神速繪畫本",
-              "author": "噠噠貓",
+              "title": "訓練，把自己變強壯：何立安博士寫給每個人的訓練心路歷程——遠離靜態生活、提升身體能力、深化人生經驗，活出更強版本的人生",
+              "author": "何立安",
               "rank": 4,
               "position": 4,
-              "url": "https://www.kingstone.com.tw/basic/2014713688309/?lid=book_ranking_shops_09",
+              "url": "https://www.kingstone.com.tw/basic/2014110959835/?lid=book_ranking_shops_09",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/8954b_756ccd88f34c8a7cc97bd3577d8eadm.jpg",
-              "workKey": "每天15分鐘描一描就會了|噠噠貓",
+              "cover": "https://assets.kingstone.com.tw/prodassets/dc325d99842bcf36b6fdd869d50d08f952e0367d05fa8dc578c54a5747cbadf5m.jpg",
+              "workKey": "訓練把自己變強壯|何立安",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "每天15分鐘描一描就會了：Q版動漫人物超神速繪畫本",
-                "url": "https://www.kingstone.com.tw/basic/2014713688309/?lid=book_ranking_shops_09",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "心動蕾達：夏蕾寫真（隨書附贈海報1張：共2款，隨機投入1款）",
-              "author": "夏蕾",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kingstone.com.tw/basic/2019910060972/?lid=book_ranking_shops_09",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/6eb88_cbdfab66a1117b769b2ac1b254b752m.jpg",
-              "workKey": "心動蕾達|夏蕾",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "心動蕾達：夏蕾寫真（隨書附贈海報1張：共2款，隨機投入1款）",
-                "url": "https://www.kingstone.com.tw/basic/2019910060972/?lid=book_ranking_shops_09",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "喬漢娜的聖誕節",
-              "author": "喬漢娜．貝斯福",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kingstone.com.tw/basic/2019478355190/?lid=book_ranking_shops_09",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/book/images/product/20194/2019478355190/2019478355190m.jpg",
-              "workKey": "喬漢娜的聖誕節|喬漢娜貝斯福",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "喬漢娜的聖誕節",
-                "url": "https://www.kingstone.com.tw/basic/2019478355190/?lid=book_ranking_shops_09",
-                "language": "中文；版次以官方書頁為準"
-              }
-            },
-            {
-              "title": "每天破一起謀殺案系列：聖誕謀殺案 26道推理謎題等你破解，犀利的你永遠直指真相。",
-              "author": "G.T.卡柏",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kingstone.com.tw/basic/2019970463980/?lid=book_ranking_shops_09",
-              "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/a8695_5ab9db4351cc2f3cb8408cabbb7d29m.jpg",
-              "workKey": "每天破一起謀殺案系列|gt卡柏",
-              "chinese": {
-                "status": "中文書目已核實",
-                "title": "每天破一起謀殺案系列：聖誕謀殺案 26道推理謎題等你破解，犀利的你永遠直指真相。",
-                "url": "https://www.kingstone.com.tw/basic/2019970463980/?lid=book_ranking_shops_09",
+                "title": "訓練，把自己變強壯：何立安博士寫給每個人的訓練心路歷程——遠離靜態生活、提升身體能力、深化人生經驗，活出更強版本的人生",
+                "url": "https://www.kingstone.com.tw/basic/2014110959835/?lid=book_ranking_shops_09",
                 "language": "中文；版次以官方書頁為準"
               }
             },
             {
               "title": "NBA絕殺75式：用圖看懂改變NBA的偉大球員和其神技的精采瞬間(附NBA手繪球星書衣海報)",
               "author": "紀坪",
-              "rank": 8,
-              "position": 8,
+              "rank": 5,
+              "position": 5,
               "url": "https://www.kingstone.com.tw/basic/2015280813859/?lid=book_ranking_shops_09",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20152/2015280813859/2015280813859m.jpg",
@@ -1659,10 +1610,42 @@
               }
             },
             {
+              "title": "冠軍之路：2024世界棒球12強賽感動全紀錄【聯名電影書】",
+              "author": "曾文誠、陳祖安",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kingstone.com.tw/basic/2015280885382/?lid=book_ranking_shops_09",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/86158_05f3a9321fb38764e76de3908a1d9em.jpg",
+              "workKey": "冠軍之路|曾文誠陳祖安",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "冠軍之路：2024世界棒球12強賽感動全紀錄【聯名電影書】",
+                "url": "https://www.kingstone.com.tw/basic/2015280885382/?lid=book_ranking_shops_09",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "每天破一起謀殺案（1）＋每天破一起謀殺案系列：聖誕謀殺案",
+              "author": "G.T.卡柏",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kingstone.com.tw/basic/2019970464062/?lid=book_ranking_shops_09",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/a8695_2380493c6bd7c399dd679ea0820e9dm.jpg",
+              "workKey": "每天破一起謀殺案|gt卡柏",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "每天破一起謀殺案（1）＋每天破一起謀殺案系列：聖誕謀殺案",
+                "url": "https://www.kingstone.com.tw/basic/2019970464062/?lid=book_ranking_shops_09",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
               "title": "動漫遊戲人物繪畫超入門",
               "author": "噠噠貓",
-              "rank": 9,
-              "position": 9,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kingstone.com.tw/basic/2014713671868/?lid=book_ranking_shops_09",
               "isbn": "",
               "cover": "https://assets.kingstone.com.tw/book/images/product/20147/2014713671868/2014713671868m.jpg?Q=08ef1",
@@ -1675,18 +1658,34 @@
               }
             },
             {
-              "title": "我愛CORTIS：跳脫框架！創作型風格男團",
-              "author": "Miss Banana",
-              "rank": 10,
-              "position": 10,
-              "url": "https://www.kingstone.com.tw/basic/2019910060392/?lid=book_ranking_shops_09",
+              "title": "柯瑞平凡中的不一樣：NBA神射手的30段勇氣人生",
+              "author": "周汶昊",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kingstone.com.tw/basic/2017850127137/?lid=book_ranking_shops_09",
               "isbn": "",
-              "cover": "https://assets.kingstone.com.tw/prodassets/d26f2_6176e0b7b706453c598d06b412e507m.jpg",
-              "workKey": "我愛cortis|missbanana",
+              "cover": "https://assets.kingstone.com.tw/book/images/product/20178/2017850127137/2017850127137m.jpg",
+              "workKey": "柯瑞平凡中的不一樣|周汶昊",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "我愛CORTIS：跳脫框架！創作型風格男團",
-                "url": "https://www.kingstone.com.tw/basic/2019910060392/?lid=book_ranking_shops_09",
+                "title": "柯瑞平凡中的不一樣：NBA神射手的30段勇氣人生",
+                "url": "https://www.kingstone.com.tw/basic/2017850127137/?lid=book_ranking_shops_09",
+                "language": "中文；版次以官方書頁為準"
+              }
+            },
+            {
+              "title": "每天15分鐘描一描就會了：Q版動漫人物超神速繪畫本",
+              "author": "噠噠貓",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kingstone.com.tw/basic/2014713688309/?lid=book_ranking_shops_09",
+              "isbn": "",
+              "cover": "https://assets.kingstone.com.tw/prodassets/8954b_756ccd88f34c8a7cc97bd3577d8eadm.jpg",
+              "workKey": "每天15分鐘描一描就會了|噠噠貓",
+              "chinese": {
+                "status": "中文書目已核實",
+                "title": "每天15分鐘描一描就會了：Q版動漫人物超神速繪畫本",
+                "url": "https://www.kingstone.com.tw/basic/2014713688309/?lid=book_ranking_shops_09",
                 "language": "中文；版次以官方書頁為準"
               }
             }
@@ -1694,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "lastAttempt": "2026-12-23",
+      "lastSuccess": "2026-12-23",
       "status": "ok",
       "error": ""
     },
@@ -1845,10 +1844,10 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastSuccess": "2026-12-22",
-      "status": "ok",
-      "error": ""
+      "status": "failed",
+      "error": "ValueError: Incomplete or invalid top ten: [1, 2, 3, 4, 5, 6, 7, 7, 9, 10]"
     },
     {
       "id": "bam",
@@ -1996,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2151,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-22",
+      "lastAttempt": "2026-12-23",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
