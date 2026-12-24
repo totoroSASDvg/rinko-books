@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-23",
+  "lastAttempt": "2026-12-24",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-23",
-      "lastSuccess": "2026-12-23",
+      "lastAttempt": "2026-12-24",
+      "lastSuccess": "2026-12-24",
       "status": "ok",
       "error": ""
     },
@@ -528,7 +528,7 @@
           "category": "童書/青少年",
           "items": [
             {
-              "title": "世界最高的地方",
+              "title": "世界最高的地方：14座8,000公尺的勇氣課",
               "author": "曾格爾",
               "rank": 1,
               "position": 1,
@@ -538,7 +538,7 @@
               "workKey": "世界最高的地方|曾格爾",
               "chinese": {
                 "status": "中文書目已核實",
-                "title": "世界最高的地方",
+                "title": "世界最高的地方：14座8,000公尺的勇氣課",
                 "url": "https://www.kingstone.com.tw/basic/2029920587246/?lid=book_ranking_shops_10",
                 "language": "中文；版次以官方書頁為準"
               }
@@ -1693,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-23",
-      "lastSuccess": "2026-12-23",
+      "lastAttempt": "2026-12-24",
+      "lastSuccess": "2026-12-24",
       "status": "ok",
       "error": ""
     },
@@ -1709,26 +1709,13 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月15日 ～ 12月21日のベストセラー（來源未標年份，擷取日 2026-12-22）",
+          "period": "12月17日 ～ 12月23日のベストセラー（來源未標年份，擷取日 2026-12-24）",
           "items": [
-            {
-              "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
-              "author": "尾田栄一郎",
-              "rank": 1,
-              "position": 1,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784081024414",
-              "isbn": "9784081024414",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40810/4081024413.jpg",
-              "workKey": "onepiecemagazineカード付き同梱版021特集|尾田栄一郎",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
             {
               "title": "立石俊樹フォトブック「Ｆｒｏｍ・・・」 ＴＯＫＹＯ　ＮＥＷＳ　ＭＯＯＫ　ＴＶガイドＶＯＩＣＥ　ＳＴＡ",
               "author": "",
-              "rank": 2,
-              "position": 2,
+              "rank": 1,
+              "position": 1,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784868361251",
               "isbn": "9784868361251",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48683/4868361252.jpg",
@@ -1738,53 +1725,14 @@
               }
             },
             {
-              "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
-              "author": "",
-              "rank": 3,
-              "position": 3,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
-              "isbn": "9784838758586",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
-              "workKey": "ananspecialeditionno2524magazinehousemook|",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "萩原利久　３ｒｄ写真集「Ｃ」",
-              "author": "萩原利久/コザイリサ",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784401623099",
-              "isbn": "9784401623099",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/44016/4401623096.jpg",
-              "workKey": "萩原利久3rd写真集c|萩原利久コザイリサ",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "がんばれパンチ - 子ザルの成長物語",
-              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
-              "isbn": "9784052064289",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
-              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "ボンボンドロップシールパーフェクトＢＯＯＫ公式ファンブック 〈２〉 - 限定いちごチョコボンボンつき ＡＳＡＨＩ　ＯＲＩＧＩＮＡＬ",
-              "author": "朝日新聞出版",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784022727718",
-              "isbn": "9784022727718",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40227/4022727713.jpg",
-              "workKey": "ボンボンドロップシールパーフェクトbook公式ファンブック2限定いちごチョコボンボンつきasahioriginal|朝日新聞出版",
+              "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
+              "author": "尾田栄一郎",
+              "rank": 2,
+              "position": 2,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784081024414",
+              "isbn": "9784081024414",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40810/4081024413.jpg",
+              "workKey": "onepiecemagazineカード付き同梱版021特集|尾田栄一郎",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1792,8 +1740,8 @@
             {
               "title": "パンどろぼうとさすらいラーメン",
               "author": "柴田 ケイコ【著】",
-              "rank": 7,
-              "position": 7,
+              "rank": 3,
+              "position": 3,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
               "isbn": "9784041174951",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
@@ -1805,8 +1753,8 @@
             {
               "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
               "author": "齋藤ジン",
-              "rank": 8,
-              "position": 8,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
               "isbn": "9784166615537",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
@@ -1818,8 +1766,8 @@
             {
               "title": "全部ホンモノの宝石！　ダイヤモンド　ルビー　エメラルド　サファイア　パール・・・ 〈２〉 ［バラエティ］",
               "author": "",
-              "rank": 9,
-              "position": 9,
+              "rank": 5,
+              "position": 5,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299081933",
               "isbn": "9784299081933",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299081935.jpg",
@@ -1829,14 +1777,66 @@
               }
             },
             {
-              "title": "ポケットモンスター　ビジュアルアートブック　３０ｔｈ　ａｎｎｉｖｅｒｓａｒｙ　Ａ 〈ＢＯＯＫ１〉 ポケモン",
-              "author": "ポケモン/ゲームフリーク【監修】/元宮 秀介【責任編集】",
+              "title": "がんばれパンチ - 子ザルの成長物語",
+              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
+              "isbn": "9784052064289",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
+              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "タッチペンで音が聞ける！はじめてずかん１０００ - 英語つき ［バラエティ］",
+              "author": "",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784099416775",
+              "isbn": "9784099416775",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40994/4099416771.jpg",
+              "workKey": "タッチペンで音が聞けるはじめてずかん1000英語つきバラエティ|",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "ａｎａｎ　Ｓｐｅｃｉａｌ　Ｅｄｉｔｉｏｎ 〈Ｎｏ．２５２４〉 ＭＡＧＡＺＩＮＥ　ＨＯＵＳＥ　ＭＯＯＫ",
+              "author": "",
+              "rank": 8,
+              "position": 8,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784838758586",
+              "isbn": "9784838758586",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48387/4838758588.jpg",
+              "workKey": "ananspecialeditionno2524magazinehousemook|",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "あっという間にかんたん年賀状 〈２０２７年版〉",
+              "author": "",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784297158620",
+              "isbn": "9784297158620",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42971/4297158620.jpg",
+              "workKey": "あっという間にかんたん年賀状2027年版|",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "雨穴の家",
+              "author": "雨穴【著】",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784824018731",
-              "isbn": "9784824018731",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48240/4824018730.jpg",
-              "workKey": "ポケットモンスタービジュアルアートブック30thanniversaryabook1ポケモン|ポケモンゲームフリーク監修元宮秀介責任編集",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
+              "isbn": "9784575249347",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
+              "workKey": "雨穴の家|雨穴著",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1844,10 +1844,10 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-23",
-      "lastSuccess": "2026-12-22",
-      "status": "failed",
-      "error": "ValueError: Incomplete or invalid top ten: [1, 2, 3, 4, 5, 6, 7, 7, 9, 10]"
+      "lastAttempt": "2026-12-24",
+      "lastSuccess": "2026-12-24",
+      "status": "ok",
+      "error": ""
     },
     {
       "id": "bam",
@@ -1995,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-24",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2150,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-23",
+      "lastAttempt": "2026-12-24",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
