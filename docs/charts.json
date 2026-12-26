@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-25",
+  "lastAttempt": "2026-12-26",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-25",
-      "lastSuccess": "2026-12-25",
+      "lastAttempt": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "status": "ok",
       "error": ""
     },
@@ -1693,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-25",
-      "lastSuccess": "2026-12-25",
+      "lastAttempt": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "status": "ok",
       "error": ""
     },
@@ -1709,7 +1709,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月18日 ～ 12月24日のベストセラー（來源未標年份，擷取日 2026-12-25）",
+          "period": "12月19日 ～ 12月25日のベストセラー（來源未標年份，擷取日 2026-12-26）",
           "items": [
             {
               "title": "立石俊樹フォトブック「Ｆｒｏｍ・・・」 ＴＯＫＹＯ　ＮＥＷＳ　ＭＯＯＫ　ＴＶガイドＶＯＩＣＥ　ＳＴＡ",
@@ -1751,23 +1751,10 @@
               }
             },
             {
-              "title": "全部ホンモノの宝石！　ダイヤモンド　ルビー　エメラルド　サファイア　パール・・・ 〈２〉 ［バラエティ］",
+              "title": "タッチペンで音が聞ける！はじめてずかん１０００ - 英語つき ［バラエティ］",
               "author": "",
               "rank": 4,
               "position": 4,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299081933",
-              "isbn": "9784299081933",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299081935.jpg",
-              "workKey": "全部ホンモノの宝石ダイヤモンドルビーエメラルドサファイアパール2バラエティ|",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "タッチペンで音が聞ける！はじめてずかん１０００ - 英語つき ［バラエティ］",
-              "author": "",
-              "rank": 5,
-              "position": 5,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784099416775",
               "isbn": "9784099416775",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40994/4099416771.jpg",
@@ -1777,14 +1764,14 @@
               }
             },
             {
-              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
-              "author": "齋藤ジン",
-              "rank": 6,
-              "position": 6,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
-              "isbn": "9784166615537",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
-              "workKey": "逆流するマネーと日本の勝ち筋世界秩序が変わるとき2文春新書|齋藤ジン",
+              "title": "全部ホンモノの宝石！　ダイヤモンド　ルビー　エメラルド　サファイア　パール・・・ 〈２〉 ［バラエティ］",
+              "author": "",
+              "rank": 5,
+              "position": 5,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299081933",
+              "isbn": "9784299081933",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299081935.jpg",
+              "workKey": "全部ホンモノの宝石ダイヤモンドルビーエメラルドサファイアパール2バラエティ|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1792,8 +1779,8 @@
             {
               "title": "あっという間にかんたん年賀状 〈２０２７年版〉",
               "author": "",
-              "rank": 7,
-              "position": 7,
+              "rank": 6,
+              "position": 6,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784297158620",
               "isbn": "9784297158620",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42971/4297158620.jpg",
@@ -1803,14 +1790,14 @@
               }
             },
             {
-              "title": "がんばれパンチ - 子ザルの成長物語",
-              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
-              "isbn": "9784052064289",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
-              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
+              "title": "ふしぎなとろけるスクイーズ！メルぷにＢＯＯＫ 〈２〉 ［バラエティ］",
+              "author": "",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299082961",
+              "isbn": "9784299082961",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299082966.jpg",
+              "workKey": "ふしぎなとろけるスクイーズメルぷにbook2バラエティ|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1818,8 +1805,8 @@
             {
               "title": "雨穴の家",
               "author": "雨穴【著】",
-              "rank": 9,
-              "position": 9,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
               "isbn": "9784575249347",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
@@ -1829,14 +1816,27 @@
               }
             },
             {
-              "title": "ふしぎなとろけるスクイーズ！メルぷにＢＯＯＫ 〈２〉 ［バラエティ］",
-              "author": "",
+              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
+              "author": "齋藤 ジン【著】",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
+              "isbn": "9784166615537",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
+              "workKey": "逆流するマネーと日本の勝ち筋世界秩序が変わるとき2文春新書|齋藤ジン著",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "がんばれパンチ - 子ザルの成長物語",
+              "author": "今泉 忠明【監修】/市川市動植物園/市進ホールディングス【協力】",
               "rank": 10,
               "position": 10,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299082961",
-              "isbn": "9784299082961",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299082966.jpg",
-              "workKey": "ふしぎなとろけるスクイーズメルぷにbook2バラエティ|",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784052064289",
+              "isbn": "9784052064289",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40520/4052064283.jpg",
+              "workKey": "がんばれパンチ子ザルの成長物語|今泉忠明監修市川市動植物園市進ホールディングス協力",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1844,8 +1844,8 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-25",
-      "lastSuccess": "2026-12-25",
+      "lastAttempt": "2026-12-26",
+      "lastSuccess": "2026-12-26",
       "status": "ok",
       "error": ""
     },
@@ -1995,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2150,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-25",
+      "lastAttempt": "2026-12-26",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
