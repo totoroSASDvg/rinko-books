@@ -27,6 +27,19 @@ class SourceParsingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             c.gates_page('<div id="__next"></div>', 'https://www.gatesnotes.com/', 2026, '年終書單')
 
+    def test_gates_numbered_list_keeps_author_outside_link(self):
+        rows = c.gates_page('<main><h1>2012</h1><ol><li><a>Moonwalking with Einstein</a> by Joshua Foer</li></ol></main>', 'https://www.gatesnotes.com/my-top-reads-in-2012', 2012, '年度十大推薦')
+        self.assertEqual(rows[0]['author'], 'Joshua Foer')
+
+    def test_public_article_uses_publication_year_and_excludes_self(self):
+        body = '''<script type="application/ld+json">{"@type":"Article","author":{"name":"Adam Grant"},"datePublished":"2015-12-21T12:54:50Z"}</script>
+          <div class="article-main__content"><p>1. Grit by Angela Duckworth (May 3)</p><p>2. Originals by Adam Grant (February 2)</p></div>
+          <aside><p>3. Fake Title by Fake Author</p></aside>'''
+        rows = c.grant_public_article(body, 'https://www.linkedin.com/pulse/example')
+        self.assertEqual([(r['original'], r['year']) for r in rows], [('Grit', 2015)])
+        with self.assertRaises(ValueError):
+            c.grant_public_article(body.replace('Adam Grant', 'Someone Else'), 'https://www.linkedin.com/pulse/example')
+
     def test_grant_classifies_own_book(self):
         rows = c.numbered_books('<p>1. Noise by Daniel Kahneman (May)</p><p>2. Vibe by Some Bald Guy</p>', 'https://adamgrant.substack.com/p/example', 2026)
         self.assertEqual(rows[0]['kind'], '新書推薦')
@@ -91,3 +104,4 @@ class SourceParsingTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

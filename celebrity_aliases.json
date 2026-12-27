@@ -594,5 +594,46 @@
     "bookId": 591,
     "evidence": "https://weread.qq.com/web/bookDetail/d6232430716aec97d620a10",
     "editionNote": "已核對中文書名、作者與出版社；推薦對應作品，不表示推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "The Better Angels of our Nature: Why Violence has Declined"
+    ],
+    "bookId": 455,
+    "authorMatch": "Steven Pinker",
+    "evidence": "https://www.sanmin.com.tw/product/index/007229440",
+    "editionNote": "三民出版書目列明原文書名、平克及中信出版社；沿用455號中文作品。推薦對應作品，不代表推薦者讀過此中文版。"
+  },
+  {
+    "originals": [
+      "Deng Xiaoping"
+    ],
+    "bookId": 596,
+    "evidence": "https://weread.qq.com/web/bookDetail/00f325d05a490000f72bda9",
+    "editionNote": "已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "This Time is Different: Eight Centuries of Financial Folly"
+    ],
+    "bookId": 597,
+    "evidence": "https://weread.qq.com/web/bookDetail/c4032490813ab9065g0142b4",
+    "editionNote": "已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "Grit"
+    ],
+    "bookId": 598,
+    "evidence": "https://weread.qq.com/web/bookDetail/143325005ddb7c1437e9c8d",
+    "editionNote": "已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+  },
+  {
+    "originals": [
+      "TED Talks"
+    ],
+    "bookId": 599,
+    "evidence": "https://weread.qq.com/web/bookDetail/1b5329305cc7881b5f2da82",
+    "editionNote": "已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
   }
 ]

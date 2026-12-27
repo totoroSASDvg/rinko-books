@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-27",
   "people": [
     {
       "id": "gates",
       "name": "比爾蓋茲",
       "about": "科學、科技、歷史與社會",
       "url": "https://www.gatesnotes.com/books/reading-lists",
-      "coverage": "2018–2025 夏季與年終書單；另補核的季節選書見全部原文紀錄，未涵蓋全部歷年單篇書評"
+      "coverage": "2012年度十大及2018–2025夏季與年終書單；2026季節與其他補核選書見全部原文紀錄，不代表連續歷年已齊"
     },
     {
       "id": "buffett",
@@ -134,6 +134,14 @@
           "source": "波克夏2003年度股東信",
           "url": "https://www.berkshirehathaway.com/letters/2003ltr.pdf",
           "note": "2003年度股東信於2004年發布；PDF第20頁提到此書"
+        },
+        {
+          "person": "buffett",
+          "year": 1996,
+          "kind": "股東會推薦",
+          "source": "原始推薦書單",
+          "url": "https://buffett.cnbc.com/video/1996/05/06/afternoon-session---1996-berkshire-hathaway-annual-meeting.html",
+          "note": "1996-05-06下午場原始錄影／逐字稿；核對WARREN BUFFETT明確推薦Graham及Fisher的三本。CNBC原始電子報亦重刊同段：https://link.cnbc.com/public/48427535；不歸為蒙格推薦。"
         }
       ]
     },
@@ -1885,6 +1893,81 @@
           "source": "Gates Notes 2022夏季書單",
           "url": "https://www.gatesnotes.com/summer-books-2022",
           "note": ""
+        }
+      ]
+    },
+    {
+      "bookId": 455,
+      "original": "The Better Angels of our Nature: Why Violence has Declined",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2012,
+          "kind": "年度十大推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.gatesnotes.com/my-top-reads-in-2012",
+          "note": "本人Gates Notes原文2012-12-17，Ten Books that Made Me Think的10本；補核此具體清單，不代表2012至2017所有季節書單已齊。 三民出版書目列明原文書名、平克及中信出版社；沿用455號中文作品。推薦對應作品，不代表推薦者讀過此中文版。"
+        }
+      ]
+    },
+    {
+      "bookId": 596,
+      "original": "Deng Xiaoping",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2012,
+          "kind": "年度十大推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.gatesnotes.com/my-top-reads-in-2012",
+          "note": "本人Gates Notes原文2012-12-17，Ten Books that Made Me Think的10本；補核此具體清單，不代表2012至2017所有季節書單已齊。 已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+        }
+      ]
+    },
+    {
+      "bookId": 597,
+      "original": "This Time is Different: Eight Centuries of Financial Folly",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "gates",
+          "year": 2012,
+          "kind": "年度十大推薦",
+          "source": "原始推薦書單",
+          "url": "https://www.gatesnotes.com/my-top-reads-in-2012",
+          "note": "本人Gates Notes原文2012-12-17，Ten Books that Made Me Think的10本；補核此具體清單，不代表2012至2017所有季節書單已齊。 已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+        }
+      ]
+    },
+    {
+      "bookId": 599,
+      "original": "TED Talks",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "grant",
+          "year": 2015,
+          "kind": "2016新書推薦（2015發表）",
+          "source": "原始推薦書單",
+          "url": "https://www.linkedin.com/pulse/10-new-books-read-2016-adam-grant",
+          "note": "本人LinkedIn原文發表2015-12-21，清單主題為2016新書；推薦年份記2015。10項中第10項Originals為本人著作，不列為對其他作者的推薦。 已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
+        }
+      ]
+    },
+    {
+      "bookId": 598,
+      "original": "Grit",
+      "why": "可開啟原推薦來源了解選書理由。",
+      "mentions": [
+        {
+          "person": "grant",
+          "year": 2015,
+          "kind": "2016新書推薦（2015發表）",
+          "source": "原始推薦書單",
+          "url": "https://www.linkedin.com/pulse/10-new-books-read-2016-adam-grant",
+          "note": "本人LinkedIn原文發表2015-12-21，清單主題為2016新書；推薦年份記2015。10項中第10項Originals為本人著作，不列為對其他作者的推薦。 已核對官方中文書名、作者及出版社；推薦對應作品，不代表推薦者閱讀此中文版或此版次。"
         }
       ]
     }

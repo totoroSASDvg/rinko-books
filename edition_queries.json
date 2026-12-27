@@ -522,5 +522,41 @@
     "category": "投資",
     "region": "美國",
     "originalLanguage": "英語"
+  },
+  {
+    "original": "Deng Xiaoping",
+    "aliases": [
+      "邓小平时代"
+    ],
+    "authorMatch": "傅高义|Vogel",
+    "category": "歷史",
+    "region": "美國"
+  },
+  {
+    "original": "This Time is Different: Eight Centuries of Financial Folly",
+    "aliases": [
+      "这次不一样"
+    ],
+    "authorMatch": "莱因哈特|罗格夫|Reinhart|Rogoff",
+    "category": "經濟",
+    "region": "美國"
+  },
+  {
+    "original": "Grit",
+    "aliases": [
+      "坚毅"
+    ],
+    "authorMatch": "达克沃|Duckworth",
+    "category": "學習",
+    "region": "美國"
+  },
+  {
+    "original": "TED Talks",
+    "aliases": [
+      "演讲的力量"
+    ],
+    "authorMatch": "安德森|Anderson",
+    "category": "學習",
+    "region": "英國"
   }
 ]

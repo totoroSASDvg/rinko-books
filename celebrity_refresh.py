@@ -103,6 +103,22 @@ def numbered_books(body,link,year):
     '推薦者自己的著作，不當作對其他作者的獨立推薦。' if own else ''))
  return rows
 
+def grant_public_article(body,link):
+ """Parse a registered author-owned public LinkedIn page, not its comments."""
+ s=BeautifulSoup(body,'html.parser');meta=None
+ for node in s.select('script[type="application/ld+json"]'):
+  try:data=json.loads(node.string or '')
+  except (ValueError,TypeError):continue
+  if isinstance(data,dict) and data.get('@type')=='Article':meta=data;break
+ if not meta or meta.get('author',{}).get('name')!='Adam Grant':raise ValueError('文章署名不符Adam Grant')
+ date=meta.get('datePublished','')
+ if not re.match(r'^20\d{2}-\d{2}-\d{2}',date):raise ValueError('缺少原始發表日期')
+ main=s.select_one('.article-main__content')
+ if not main:raise ValueError('缺少可界定的文章正文')
+ rows=numbered_books(str(main),link,int(date[:4]))
+ # A self-authored book is not a recommendation of another author.
+ return [r for r in rows if r['kind']!='作者本人新作']
+
 def grant(url):
  import xml.etree.ElementTree as ET
  rows=[];errors=[];links=set()
@@ -132,6 +148,16 @@ def grant(url):
     if not body or year is None:raise ValueError('缺少文章正文或發表年份')
     rows.extend(numbered_books(str(body),link,year))
    except Exception as e:errors.append(link+': '+str(e))
+ if not rows:
+  # Retry only manually verified, registered public posts belonging to this author.
+  seed=json.loads((ROOT/'celebrity_history_seed.json').read_text())
+  public_links={r['url'] for r in seed if r['person']=='grant' and r['url'].startswith('https://www.linkedin.com/pulse/')}
+  for link in sorted(public_links):
+   try:
+    parsed=grant_public_article(fetch(link),link)
+    if not parsed:raise ValueError('公開文章無可辨識的他人書籍推薦')
+    rows.extend(parsed)
+   except Exception as e:errors.append('已核實公開文章: '+str(e))
  if not rows:raise ValueError('; '.join(errors)[:600] or 'No numbered book recommendations')
  if errors:WARNINGS['grant']=errors
  return rows
@@ -169,7 +195,7 @@ def gates_page(body,link,year,kind):
   if not m:
    # Official seasonal lists put title + author together in the leading link.
    a=p.find('a',recursive=False) or p.find('strong',recursive=False)
-   lead=txt(a) if a else text if p.name in ['h2','h3'] else ''
+   lead=text if p.name=='li' and p.parent.name=='ol' else txt(a) if a else text if p.name in ['h2','h3'] else ''
    m=re.match(r'(?:\d+[.)]\s*)?(.+?),?\s+by\s+(.+?)\.?$',lead,re.I)
   if m:rows.append(record(m[1].rstrip(','),m[2],link,year,kind))
  if not rows:raise ValueError('No explicitly identified book title/author lines')
@@ -195,13 +221,13 @@ def gates(url):
  return rows
 
 SOURCES=[
- dict(id='gates',url='https://www.gatesnotes.com/books/reading-lists',scope='2018–2025 季節書單及已核實的2026夏季3本／年終5本；動態入口失敗保留人工核實資料',parser=gates),
- dict(id='buffett',url='https://www.berkshirehathaway.com/letters/letters.html',scope='已核對股東信、出版社及2004股東會具體推薦；未涵蓋全部歷年股東會',parser=None),
+ dict(id='gates',url='https://www.gatesnotes.com/books/reading-lists',scope='2012年度十大、2018–2025季節及2026夏季3本／年終5本；2013–2017仍待補核，動態頁失敗保留資料',parser=gates),
+ dict(id='buffett',url='https://www.berkshirehathaway.com/letters/letters.html',scope='已核對股東信、出版社及1996／2004股東會具體推薦；未涵蓋全部歷年股東會',parser=None),
  dict(id='munger',url='https://stripe.press/poor-charlies-almanack/recommended-reading',scope='出版社推薦閱讀附錄；另保留已核對演講推薦',parser=munger),
  dict(id='obama',url='https://www.obama.org/stories/obama-picks/',scope='基金會入口所列夏季與年度書單；不含入口未連結的舊年',parser=obama),
  dict(id='oprah',url='https://www.oprahdaily.com/entertainment/books/g23067476/oprah-book-club-list/',scope='官方書會總表；以逐本成功擷取數為準',parser=oprah),
  dict(id='naval',url='https://www.navalmanack.com/navals-recommended-reading',scope='公開版「Books」區；不包含 Blogs／Other Recommendations',parser=naval),
- dict(id='grant',url='https://adamgrant.substack.com/feed',scope='公開RSS及archive備援；另核實2021本人署名書單，未涵蓋付費或全部歷年文章',parser=grant),
+ dict(id='grant',url='https://adamgrant.substack.com/feed',scope='公開RSS及archive備援；另核實2015發表的2016新書清單與2021本人署名書單，不涵蓋全部歷年文章',parser=grant),
  dict(id='waki',url='https://readingoutpost.com/tag/yearly-favorite/',scope='年度最愛選書分類；其他專家受訪推薦不歸到瓦基本人',parser=waki)]
 
 def run(force=False, refresh_sources=True):
@@ -280,4 +306,5 @@ def run(force=False, refresh_sources=True):
  data.update(lastAttempt=TODAY if refresh_sources else data.get('lastAttempt'),schedule='每週檢查公開來源；失敗保留前次紀錄',books=allrows,sources=[s for s,_ in results])
  p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':run()
+
 
