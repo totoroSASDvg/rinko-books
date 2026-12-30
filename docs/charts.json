@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-29",
+  "lastAttempt": "2026-12-30",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "lastAttempt": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "status": "ok",
       "error": ""
     },
@@ -1693,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "lastAttempt": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "status": "ok",
       "error": ""
     },
@@ -1709,7 +1709,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月22日 ～ 12月28日のベストセラー（來源未標年份，擷取日 2026-12-29）",
+          "period": "12月23日 ～ 12月29日のベストセラー（來源未標年份，擷取日 2026-12-30）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1725,10 +1725,23 @@
               }
             },
             {
-              "title": "未来宗教の使命 - 地球ユートピアの建設に向けて",
-              "author": "大川 隆法【著】",
+              "title": "雨穴の家",
+              "author": "雨穴【著】",
               "rank": 2,
               "position": 2,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
+              "isbn": "9784575249347",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
+              "workKey": "雨穴の家|雨穴著",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "未来宗教の使命 - 地球ユートピアの建設に向けて",
+              "author": "大川 隆法【著】",
+              "rank": 3,
+              "position": 3,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784823304934",
               "isbn": "9784823304934",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48233/4823304934.jpg",
@@ -1740,8 +1753,8 @@
             {
               "title": "パンどろぼうとさすらいラーメン",
               "author": "柴田 ケイコ【著】",
-              "rank": 3,
-              "position": 3,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
               "isbn": "9784041174951",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
@@ -1753,25 +1766,12 @@
             {
               "title": "逆賊の幕臣前編 ＮＨＫ大河ドラマ・ガイド",
               "author": "安達奈緒子/ＮＨＫドラマ制作班",
-              "rank": 4,
-              "position": 4,
+              "rank": 5,
+              "position": 5,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784149234052",
               "isbn": "9784149234052",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41492/4149234051.jpg",
               "workKey": "逆賊の幕臣前編nhk大河ドラマガイド|安達奈緒子nhkドラマ制作班",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "あっという間にかんたん年賀状 〈２０２７年版〉",
-              "author": "",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784297158620",
-              "isbn": "9784297158620",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42971/4297158620.jpg",
-              "workKey": "あっという間にかんたん年賀状2027年版|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1790,14 +1790,14 @@
               }
             },
             {
-              "title": "雨穴の家",
-              "author": "雨穴【著】",
+              "title": "あっという間にかんたん年賀状 〈２０２７年版〉",
+              "author": "",
               "rank": 7,
               "position": 7,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784575249347",
-              "isbn": "9784575249347",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/45752/4575249343.jpg",
-              "workKey": "雨穴の家|雨穴著",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784297158620",
+              "isbn": "9784297158620",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42971/4297158620.jpg",
+              "workKey": "あっという間にかんたん年賀状2027年版|",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1816,10 +1816,23 @@
               }
             },
             {
-              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
-              "author": "齋藤 ジン【著】",
+              "title": "ふしぎなとろけるスクイーズ！メルぷにＢＯＯＫ 〈２〉 ［バラエティ］",
+              "author": "",
               "rank": 9,
               "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299082961",
+              "isbn": "9784299082961",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299082966.jpg",
+              "workKey": "ふしぎなとろけるスクイーズメルぷにbook2バラエティ|",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
+              "author": "齋藤 ジン【著】",
+              "rank": 10,
+              "position": 10,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
               "isbn": "9784166615537",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
@@ -1827,25 +1840,12 @@
               "chinese": {
                 "status": "中文版本待核實"
               }
-            },
-            {
-              "title": "明るい暮らしの家計簿 〈２０２７年版〉",
-              "author": "ときわ総合サービス",
-              "rank": 10,
-              "position": 10,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784887860940",
-              "isbn": "9784887860940",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48878/4887860943.jpg",
-              "workKey": "明るい暮らしの家計簿2027年版|ときわ総合サービス",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
             }
           ]
         }
       ],
-      "lastAttempt": "2026-12-29",
-      "lastSuccess": "2026-12-29",
+      "lastAttempt": "2026-12-30",
+      "lastSuccess": "2026-12-30",
       "status": "ok",
       "error": ""
     },
@@ -1995,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-29",
+      "lastAttempt": "2026-12-30",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2150,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-29",
+      "lastAttempt": "2026-12-30",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
