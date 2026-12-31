@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-30",
+  "lastAttempt": "2026-12-31",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-30",
-      "lastSuccess": "2026-12-30",
+      "lastAttempt": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "status": "ok",
       "error": ""
     },
@@ -1693,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-30",
-      "lastSuccess": "2026-12-30",
+      "lastAttempt": "2026-12-31",
+      "lastSuccess": "2026-12-31",
       "status": "ok",
       "error": ""
     },
@@ -1844,10 +1844,10 @@
           ]
         }
       ],
-      "lastAttempt": "2026-12-30",
+      "lastAttempt": "2026-12-31",
       "lastSuccess": "2026-12-30",
-      "status": "ok",
-      "error": ""
+      "status": "failed",
+      "error": "ValueError: Incomplete or invalid top ten: [1, 2, 3, 4, 5, 5, 7, 8, 9, 10]"
     },
     {
       "id": "bam",
@@ -1995,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-30",
+      "lastAttempt": "2026-12-31",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2150,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-30",
+      "lastAttempt": "2026-12-31",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
