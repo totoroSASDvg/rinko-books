@@ -1,5 +1,5 @@
 {
-  "lastAttempt": "2026-12-31",
+  "lastAttempt": "2027-01-01",
   "schedule": "每日台灣時間 07:17 排程檢查；實際執行可能延遲",
   "sources": [
     {
@@ -178,8 +178,8 @@
           "period": "榜期未公開；依官方當次頁面"
         }
       ],
-      "lastAttempt": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastAttempt": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "status": "ok",
       "error": ""
     },
@@ -593,7 +593,7 @@
             },
             {
               "title": "屁屁偵探動畫漫畫15 噗噗 怪盜U與蝴蝶夫人【首刷特贈屁屁偵探生日快樂貼紙】",
-              "author": "原作／Troll、動畫製作／東映動畫株式會社",
+              "author": "原作／Troll；動畫製作／東映動畫株式會社",
               "rank": 5,
               "position": 5,
               "url": "https://www.kingstone.com.tw/basic/2019462292425/?lid=book_ranking_shops_10",
@@ -609,7 +609,7 @@
             },
             {
               "title": "名偵探柯南 空想科學讀本",
-              "author": "柳田理科雄 著、青山剛昌 角色原作",
+              "author": "柳田理科雄 著；青山剛昌 角色原作",
               "rank": 6,
               "position": 6,
               "url": "https://www.kingstone.com.tw/basic/2013070105603/?lid=book_ranking_shops_10",
@@ -1693,8 +1693,8 @@
           "period": "門市＋網路銷售，雙週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-31",
-      "lastSuccess": "2026-12-31",
+      "lastAttempt": "2027-01-01",
+      "lastSuccess": "2027-01-01",
       "status": "ok",
       "error": ""
     },
@@ -1709,7 +1709,7 @@
       "charts": [
         {
           "category": "綜合週榜",
-          "period": "12月23日 ～ 12月29日のベストセラー（來源未標年份，擷取日 2026-12-30）",
+          "period": "12月25日 ～ 12月31日のベストセラー（來源未標年份，擷取日 2027-01-01）",
           "items": [
             {
               "title": "ＯＮＥ　ＰＩＥＣＥ　ｍａｇａｚｉｎｅ　カード付き同梱版 〈０２１〉 特集：ヒロインズ ＳＨＵＥＩＳＨＡ　ＭＯＯＫ",
@@ -1738,40 +1738,14 @@
               }
             },
             {
-              "title": "未来宗教の使命 - 地球ユートピアの建設に向けて",
-              "author": "大川 隆法【著】",
+              "title": "共通テスト実戦パッケージ問題 〈２０２７〉 - 青パック 駿台大学入試完全対策シリーズ",
+              "author": "駿台文庫",
               "rank": 3,
               "position": 3,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784823304934",
-              "isbn": "9784823304934",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48233/4823304934.jpg",
-              "workKey": "未来宗教の使命地球ユートピアの建設に向けて|大川隆法著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "パンどろぼうとさすらいラーメン",
-              "author": "柴田 ケイコ【著】",
-              "rank": 4,
-              "position": 4,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784041174951",
-              "isbn": "9784041174951",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/40411/4041174953.jpg",
-              "workKey": "パンどろぼうとさすらいラーメン|柴田ケイコ著",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "逆賊の幕臣前編 ＮＨＫ大河ドラマ・ガイド",
-              "author": "安達奈緒子/ＮＨＫドラマ制作班",
-              "rank": 5,
-              "position": 5,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784149234052",
-              "isbn": "9784149234052",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41492/4149234051.jpg",
-              "workKey": "逆賊の幕臣前編nhk大河ドラマガイド|安達奈緒子nhkドラマ制作班",
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784796165204",
+              "isbn": "9784796165204",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/47961/4796165207.jpg",
+              "workKey": "共通テスト実戦パッケージ問題2027青パック駿台大学入試完全対策シリーズ|駿台文庫",
               "chinese": {
                 "status": "中文版本待核實"
               }
@@ -1779,8 +1753,8 @@
             {
               "title": "全部ホンモノの宝石！　ダイヤモンド　ルビー　エメラルド　サファイア　パール・・・ 〈２〉 ［バラエティ］",
               "author": "",
-              "rank": 6,
-              "position": 6,
+              "rank": 4,
+              "position": 4,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299081933",
               "isbn": "9784299081933",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299081935.jpg",
@@ -1790,36 +1764,10 @@
               }
             },
             {
-              "title": "あっという間にかんたん年賀状 〈２０２７年版〉",
-              "author": "",
-              "rank": 7,
-              "position": 7,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784297158620",
-              "isbn": "9784297158620",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42971/4297158620.jpg",
-              "workKey": "あっという間にかんたん年賀状2027年版|",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
-              "title": "決定版　笑いの芸能史　談志・たけし・太田と伴走した男 幻冬舎新書",
-              "author": "高田 文夫【著】/松野 大介【聞き手】",
-              "rank": 8,
-              "position": 8,
-              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784344988316",
-              "isbn": "9784344988316",
-              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/43449/4344988310.jpg",
-              "workKey": "決定版笑いの芸能史談志たけし太田と伴走した男幻冬舎新書|高田文夫著松野大介聞き手",
-              "chinese": {
-                "status": "中文版本待核實"
-              }
-            },
-            {
               "title": "ふしぎなとろけるスクイーズ！メルぷにＢＯＯＫ 〈２〉 ［バラエティ］",
               "author": "",
-              "rank": 9,
-              "position": 9,
+              "rank": 5,
+              "position": 5,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784299082961",
               "isbn": "9784299082961",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/42990/4299082966.jpg",
@@ -1829,10 +1777,36 @@
               }
             },
             {
+              "title": "共通テスト対策問題パック 〈２０２７〉 河合塾ＳＥＲＩＥＳ",
+              "author": "河合出版編集部",
+              "rank": 6,
+              "position": 6,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784777231164",
+              "isbn": "9784777231164",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/47772/477723116X.jpg",
+              "workKey": "共通テスト対策問題パック2027河合塾series|河合出版編集部",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "明るい暮らしの家計簿 〈２０２７年版〉",
+              "author": "ときわ総合サービス",
+              "rank": 7,
+              "position": 7,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784887860940",
+              "isbn": "9784887860940",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/48878/4887860943.jpg",
+              "workKey": "明るい暮らしの家計簿2027年版|ときわ総合サービス",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
               "title": "逆流するマネーと日本の勝ち筋 - 世界秩序が変わるとき　２ 文春新書",
               "author": "齋藤 ジン【著】",
-              "rank": 10,
-              "position": 10,
+              "rank": 8,
+              "position": 8,
               "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784166615537",
               "isbn": "9784166615537",
               "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41666/416661553X.jpg",
@@ -1840,14 +1814,40 @@
               "chinese": {
                 "status": "中文版本待核實"
               }
+            },
+            {
+              "title": "逆賊の幕臣前編 ＮＨＫ大河ドラマ・ガイド",
+              "author": "安達奈緒子/ＮＨＫドラマ制作班",
+              "rank": 9,
+              "position": 9,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784149234052",
+              "isbn": "9784149234052",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/41492/4149234051.jpg",
+              "workKey": "逆賊の幕臣前編nhk大河ドラマガイド|安達奈緒子nhkドラマ制作班",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
+            },
+            {
+              "title": "決定版　笑いの芸能史　談志・たけし・太田と伴走した男 幻冬舎新書",
+              "author": "高田 文夫【著】/松野 大介【聞き手】",
+              "rank": 10,
+              "position": 10,
+              "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784344988316",
+              "isbn": "9784344988316",
+              "cover": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/43449/4344988310.jpg",
+              "workKey": "決定版笑いの芸能史談志たけし太田と伴走した男幻冬舎新書|高田文夫著松野大介聞き手",
+              "chinese": {
+                "status": "中文版本待核實"
+              }
             }
           ]
         }
       ],
-      "lastAttempt": "2026-12-31",
-      "lastSuccess": "2026-12-30",
-      "status": "failed",
-      "error": "ValueError: Incomplete or invalid top ten: [1, 2, 3, 4, 5, 5, 7, 8, 9, 10]"
+      "lastAttempt": "2027-01-01",
+      "lastSuccess": "2027-01-01",
+      "status": "ok",
+      "error": ""
     },
     {
       "id": "bam",
@@ -1995,7 +1995,7 @@
           "period": "官方每週更新；起訖日未公開"
         }
       ],
-      "lastAttempt": "2026-12-31",
+      "lastAttempt": "2027-01-01",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2150,7 +2150,7 @@
           "period": "即時頁面；統計期間未公開"
         }
       ],
-      "lastAttempt": "2026-12-31",
+      "lastAttempt": "2027-01-01",
       "lastSuccess": "2026-12-17",
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden"
